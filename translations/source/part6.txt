@@ -1,0 +1,495 @@
+119|Blockchain|Bitquery|Onchain GraphQL APIs & DEX APIs
+120|Blockchain|Bitview|Bitcoin on-chain metrics, blocks, mempool, fees and mining
+121|Blockchain|Blockscout|Multichain block explorer REST API (with Etherscan-compatible JSON-RPC)
+122|Blockchain|Carbium|Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint
+123|Blockchain|Chainlink|Build hybrid smart contracts with Chainlink
+124|Blockchain|Chainpoint|Chainpoint is a global network for anchoring data to the Bitcoin blockchain
+125|Blockchain|ClearTrace|Cross-frontend DEX attribution and execution quality data across Ethereum and L2s
+126|Blockchain|Covalent|Multi-blockchain data aggregator platform
+127|Blockchain|Dwellir|RPC endpoints for 150+ blockchain networks, including Ethereum, Solana, Polkadot and Hyperliquid
+128|Blockchain|ErgoScan|Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool
+129|Blockchain|Etherscan|Ethereum explorer API
+130|Blockchain|FreeRPC|Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains
+131|Blockchain|Get Started with Web3|Bilingual Web3 lessons, glossary search and role-based learning paths
+132|Blockchain|Helium|Helium is a global, distributed network of Hotspots that create public, long-range wireless coverage
+133|Blockchain|HEY Research Lab|Builder activity for Robinhood Chain tokens and projects: who is shipping, each ship with its source
+134|Blockchain|MELEK|Graphene social blockchain (Steem family) with a keyless condenser_api JSON-RPC
+135|Blockchain|Nownodes|Blockchain-as-a-service solution that provides high-quality connection via API
+136|Blockchain|Steem|Blockchain-based blogging and social media website
+137|Blockchain|SwiftNodes|Multi-chain blockchain RPC nodes (Ethereum, Solana and 75+ networks)
+138|Blockchain|TWZRD Agent Intel|Solana on-chain agent trust scoring via MCP; 4 free tools to score, resolve and verify AI agent wallets
+139|Blockchain|The Graph|Indexing protocol for querying networks like Ethereum with GraphQL
+140|Blockchain|Verifyum|File timestamp proofs anchored on Solana from a locally computed commitment, no file upload
+141|Blockchain|Walltime|To retrieve Walltime's market info
+142|Blockchain|Watchdata|Provide simple and reliable API access to Ethereum blockchain
+143|Blockchain|ZecBlock|Zcash blocks, transactions, addresses, mempool and shielded pool balances
+297|Cloud Storage & File Sharing|Box|File Sharing and Storage
+298|Cloud Storage & File Sharing|ddownload|File Sharing and Storage
+299|Cloud Storage & File Sharing|Deed|Publish an HTML file or folder to a permanent public URL with one PUT, no account
+300|Cloud Storage & File Sharing|Dropbox|File Sharing and Storage
+301|Cloud Storage & File Sharing|File.io|Super simple file sharing, convenient, anonymous and secure
+302|Cloud Storage & File Sharing|Filestack|Filestack File Uploader & File Upload API
+303|Cloud Storage & File Sharing|FileUp|Temporary file hosting with upload API, expiration times, and view limits
+304|Cloud Storage & File Sharing|GoFile|Unlimited size file uploads for free
+305|Cloud Storage & File Sharing|Google Drive|File Sharing and Storage
+306|Cloud Storage & File Sharing|Gyazo|Save & Share screen captures instantly
+307|Cloud Storage & File Sharing|imagg.cc|Image hosting with direct image links and a free API key
+308|Cloud Storage & File Sharing|Imgbb|Simple and quick private image sharing
+309|Cloud Storage & File Sharing|OneDrive|File Sharing and Storage
+310|Cloud Storage & File Sharing|Pantry|Free JSON storage for small projects
+311|Cloud Storage & File Sharing|Pastebin|Plain Text Storage
+312|Cloud Storage & File Sharing|Pinata|IPFS Pinning Services API
+313|Cloud Storage & File Sharing|Quip|File Sharing and Storage for groups
+314|Cloud Storage & File Sharing|Revdoku|Cloud file storage, version history, sharing and incoming email attachments
+315|Cloud Storage & File Sharing|Storj|Decentralized Open-Source Cloud Storage
+316|Cloud Storage & File Sharing|The Null Pointer|No-bullshit file hosting and URL shortening service
+317|Cloud Storage & File Sharing|Web3 Storage|File Sharing and Storage for Free with 1TB Space
+495|Data Validation|VATlayer|VAT number validation
+496|Data Validation|Attestwire|Validate EN 16931 e-invoices: XRechnung, ZUGFeRD, Factur-X, Peppol BIS
+497|Data Validation|CheckVAT|UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation
+498|Data Validation|EU B2B Compliance|Factur-X PDF/A-3, live OpenPeppol, 31 EU VAT & VIES, FR INSEE, SEPA pain.001 XML & EPC QR
+499|Data Validation|EU VAT Format Check|EU VAT format and check-digit checker for 11 countries (format only, not a registration check)
+500|Data Validation|invowerk|Validate e-invoices (ZUGFeRD, Factur-X, XRechnung, Peppol BIS) and get a validation report
+501|Data Validation|Lob.com|US Address Verification
+502|Data Validation|Postman Echo|Test api server to receive and return value from HTTP method
+503|Data Validation|PurgoMalum|Content validator against profanity & obscenity
+504|Data Validation|Qelka|Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN and LEI; free tier
+505|Data Validation|RevAddress|US address standardization, congressional and state legislative districts, Census data; free tier
+506|Data Validation|SchemaShield|Read-only preflight for breaking schema changes and downstream query impact
+507|Data Validation|sthan.io Address Autocomplete|Real-time US address suggestions as users type
+508|Data Validation|sthan.io Address Parser|Parse freeform US addresses into structured fields (house number, street, unit, city, state, ZIP)
+509|Data Validation|sthan.io Address Verification|Validate and standardize US addresses, with ZIP+4 and deliverability status
+510|Data Validation|Temsor|Validates Turkish national ID, tax number, IBAN, phone, plate and parses addresses
+511|Data Validation|US Autocomplete|Enter address data quickly with real-time address suggestions
+512|Data Validation|US Extract|Extract postal addresses from any text including emails
+513|Data Validation|US Street Address|Validate and append data for any US postal address
+514|Data Validation|VerifNow|Validates email, phone, IBAN, EU VAT against VIES, and Canadian, Spanish and US national IDs
+515|Data Validation|Veriport|EU VAT validation (VIES), VAT rates, IBAN validation, French company data
+821|Documents & Productivity|AgentPay Doc Tools|PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402
+822|Documents & Productivity|AI Form|Create forms, share a link and read responses as JSON or CSV
+823|Documents & Productivity|Airtable|Integrate with Airtable
+824|Documents & Productivity|Api2Convert|Online File Conversion API
+825|Documents & Productivity|apilayer pdflayer|HTML/URL to PDF
+826|Documents & Productivity|Asana|Programmatic access to all data in your asana system
+827|Documents & Productivity|Assinafy|Brazilian e-signature API with a free plan
+828|Documents & Productivity|BuildPDF|Convert HTML, images, and text to PDF
+829|Documents & Productivity|CleverUtils|Convert files between 200+ formats, free with no API key
+830|Documents & Productivity|ClickUp|ClickUp is a robust, cloud-based project management tool for boosting productivity
+831|Documents & Productivity|Clockify|Clockify's REST-based API can be used to push/pull data to/from it & integrate it with other systems
+832|Documents & Productivity|CloudConvert|Online file converter for audio, video, document, ebook, archive, image, spreadsheet, presentation
+833|Documents & Productivity|Cloudmersive Document and Data Conversion|HTML/URL to PDF/PNG, Office documents to PDF, image conversion
+834|Documents & Productivity|Code::Stats|Automatic time tracking for programmers
+835|Documents & Productivity|Convert Online|Online file converter for image, video, audio, document, ebook, font, archive and CAD formats
+836|Documents & Productivity|ConvertFly|Convert documents, images, audio, video, ebooks and archives between formats
+837|Documents & Productivity|CraftMyPDF|Generate PDF documents from templates with a drop-and-drop editor and a simple API
+838|Documents & Productivity|DocCheap|Read passports, ID cards and driver's licences into JSON, $0.01 per recognised document
+839|Documents & Productivity|DocMint|Fill Word, Excel and PowerPoint templates from JSON and get the Office file or a PDF back; free tier
+840|Documents & Productivity|DocSpring|Fill PDF forms, generate PDFs and Word documents, and collect e-signatures. Free plan
+841|Documents & Productivity|DocStruct|AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV
+842|Documents & Productivity|EditPDF Tools|Compress PDF files over HTTPS with 3 quality levels. Free tier: 30 files/month, up to 10 MB
+843|Documents & Productivity|Emboss|Make PDF forms fillable, fill them from JSON or documents, and read filled forms back
+844|Documents & Productivity|emissaoja|Issue Brazilian NFS-e service invoices via Emissor Nacional, no digital certificate; free sandbox
+845|Documents & Productivity|FaturaPDF|Generate Brazilian invoice/receipt PDFs with checksum-validated CPF/CNPJ and PIX QR
+846|Documents & Productivity|flatmark|Convert PDF, Word, PowerPoint, Excel and HTML documents to Markdown for RAG and agents
+847|Documents & Productivity|Flowdash|Automate business workflows
+848|Documents & Productivity|FormatJet|Convert images, PDFs, Office files, audio and video, and documents to Markdown, with a free tier
+849|Documents & Productivity|Formfeed|Render PDFs and images from HTML (Jinja2, Liquid, Handlebars) or Word templates, with a free tier
+850|Documents & Productivity|FynePDF|Compress, convert, OCR, redact, merge, split and generate PDFs, and read them with AI
+851|Documents & Productivity|Html2PDF|HTML/URL to PDF
+852|Documents & Productivity|iLovePDF|Convert, merge, split, extract text and add page numbers for PDFs. Free for 250 documents/month
+853|Documents & Productivity|JIRA|JIRA is a proprietary issue tracking product that allows bug tracking and agile project management
+854|Documents & Productivity|KaijuConverter|Convert 201+ file formats, OCR, PDF/A & exact KB compression
+855|Documents & Productivity|LightningPDF|HTML, Markdown and templates to PDF; ZUGFeRD and XRechnung e-invoices from JSON. Free tier
+856|Documents & Productivity|makesPDF|Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier
+857|Documents & Productivity|Mattermost|An open source platform for developer collaboration
+858|Documents & Productivity|Mercury|Web parser
+859|Documents & Productivity|MiConvert|File conversion for 140+ formats incl. 3D/CAD (STEP, IGES, STL), OFD to PDF and WEM; free tier
+860|Documents & Productivity|Monday|Programmatically access and update data inside a monday.com account
+861|Documents & Productivity|Notion|Integrate with Notion
+862|Documents & Productivity|OCR.Space|OCR text extraction from images and PDFs with a free tier
+863|Documents & Productivity|Optiic|OCR that extracts text from images and PDFs, with optional translation of the result
+864|Documents & Productivity|PagedPDF|Convert HTML to PDF in current Chrome, with repeating table headers and page numbers
+865|Documents & Productivity|PandaDoc|DocGen and eSignatures API
+866|Documents & Productivity|PDFDispatch|HTML, URLs, Markdown and Office files to PDF, plus merge, split and PDF/A. EU-hosted, free tier
+867|Documents & Productivity|PDFFleet|HTML and URL to PDF API with templates and a free tier
+868|Documents & Productivity|PDFMint|HTML, Markdown or a URL to PDF or PNG, with a no-key demo endpoint and a free tier
+869|Documents & Productivity|pdfrender|HTML and CSS to PDF with page headers, footers and page numbers, no headless browser
+870|Documents & Productivity|PenlyDoc|EU e-signature API: templates, embedded signing page, webhooks and sealed PDFs; free tier
+871|Documents & Productivity|Pocket|Bookmarking service
+872|Documents & Productivity|Podio|File sharing and productivity
+873|Documents & Productivity|PolyDoc|HTML/URL to PDF and screenshots, plus Factur-X/ZUGFeRD e-invoices; free tier
+874|Documents & Productivity|PrexView|Data from XML or JSON to PDF, HTML or Image
+875|Documents & Productivity|PrintSocket|Send PDFs, ZPL labels and ESC/POS receipts to your own printers from any language; free tier
+876|Documents & Productivity|Renderly|HTML to PDF conversion API built on Chromium
+877|Documents & Productivity|Rendex|Render HTML, Markdown, or URLs to PNG/JPEG/WebP/PDF, with extraction and templating
+878|Documents & Productivity|Rentley PDF|PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages
+879|Documents & Productivity|Restpack|Provides screenshot, HTML to PDF and content extraction APIs
+880|Documents & Productivity|Revecto|HTML or saved Mustache templates to tagged PDFs, with EU, US and APAC regions and a free tier
+881|Documents & Productivity|RunConvert|Convert video, audio, image, and document files programmatically
+882|Documents & Productivity|Sahifa|HTML/URL to PDF and screenshots with Arabic and right-to-left support; free tier
+883|Documents & Productivity|SameDayDesk|Read one public page as Markdown. Five free reads per IP per day
+884|Documents & Productivity|Shortcut|Manage stories, epics, iterations and objectives in a Shortcut workspace
+885|Documents & Productivity|SlashForms|Create forms and landing pages, publish them, and read responses and analytics
+886|Documents & Productivity|SlipKiln|Render HTML or JSON templates (invoice, receipt, certificate) to PDF
+887|Documents & Productivity|Taskade|Manage workspaces, projects, tasks, agents and automations with a bearer token or OAuth
+888|Documents & Productivity|TeamSort|Create a ranked-choice poll from a text prompt and get a shareable link
+889|Documents & Productivity|TexToolsAI|Convert Markdown to sanitized HTML
+890|Documents & Productivity|The Drive AI|Extract and analyze data from 107+ file types and URLs into structured JSON, with a free tier
+891|Documents & Productivity|Todoist|Todo Lists
+892|Documents & Productivity|Smart Image Enhancement|Performs image upscaling by adding detail to images through multiple super-resolution algorithms
+893|Documents & Productivity|staffSign|Digital employment contract API with QES/eIDAS support for HR and staffing
+894|Documents & Productivity|Thirds|Create branded PDFs and images from HTML or reusable templates
+895|Documents & Productivity|Vector Express v2.0|Free vector file converting API
+896|Documents & Productivity|VendID MRZ|Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified
+897|Documents & Productivity|WakaTime|Automated time tracking leaderboards for programmers
+898|Documents & Productivity|Webcite|Parse documents to Markdown with OCR and verify claims against sources with citations
+899|Documents & Productivity|Yople|Retrieve workflow steps, responsible roles and approval gates as JSON
+900|Documents & Productivity|Zube|Full stack project management
+901|Documents & Productivity|Zero Retention PDF|Zero-retention HTML to PDF conversion
+1349|Geocoding|17NAS|Free IP geolocation API with IPv4/IPv6 detection, ASN and country info, no auth required
+1350|Geocoding|IPstack|Locate and identify website visitors by IP address
+1351|Geocoding|ipapi.com|Real-time Geolocation & Reverse IP Lookup REST API
+1352|Geocoding|Actinia Grass GIS|Actinia is an open source REST API for geographical data that uses GRASS GIS
+1353|Geocoding|administrative-divisons-db|Get all administrative divisions of a country
+1354|Geocoding|ApogeoAPI|Bundled API for countries, states, cities, IP geolocation, and live exchange rates
+1355|Geocoding|adresse.data.gouv.fr|Address database of France, geocoding and reverse
+1356|Geocoding|Airtel IP|IP Geolocation API. Collecting data from multiple sources
+1357|Geocoding|Apiip|Get location information by IP address
+1358|Geocoding|AtlasFetch|Reverse geocode coordinates to country, region and municipality with ISO 3166 codes
+1359|Geocoding|Battuta|A (country/region/city) in-cascade location API
+1360|Geocoding|BdAPIs|Get divisions, districts, and upazzilas of Bangladesh
+1361|Geocoding|BigDataCloud|Provides fast and accurate IP geolocation APIs along with security checks and confidence area
+1362|Geocoding|Bing Maps|Create/customize digital maps based on Bing Maps data
+1363|Geocoding|bng2latlong|Convert British OSGB36 easting and northing (British National Grid) to WGS84 latitude and longitude
+1364|Geocoding|Cartes.io|Create maps and markers for anything
+1365|Geocoding|Cep.la|Brazil RESTful API to find information about streets, zip codes, neighborhoods, cities and states
+1366|Geocoding|CitySDK|Open APIs for select European cities
+1367|Geocoding|Country|Get your visitor's country from their IP
+1368|Geocoding|CountryStateCity|World countries, states, regions, provinces, cities & towns in JSON, SQL, XML, YAML, & CSV format
+1369|Geocoding|Danadresse|Danish addresses: autocomplete, lookup, reverse geocoding, cleansing (DAWA-compatible)
+1370|Geocoding|Ducks Unlimited|API explorer that gives a query URL with a JSON response of locations and cities
+1371|Geocoding|FindIP|IP geolocation with VPN, proxy, Tor, datacenter and malicious IP detection, free
+1372|Geocoding|Geloky|Worldwide geocoding and reverse geocoding in batches of 100, road distances and nearest locations
+1373|Geocoding|GeoApi|French geographical data
+1374|Geocoding|Geoapify|Forward and reverse geocoding, address autocomplete
+1375|Geocoding|Geocod.io|Address geocoding / reverse geocoding in bulk
+1376|Geocoding|Geocode.xyz|Provides worldwide forward/reverse geocoding, batch geocoding and geoparsing
+1377|Geocoding|Geocodify.com|Worldwide geocoding, geoparsing and autocomplete for addresses
+1378|Geocoding|Geocoding Info|Forward and reverse geocoding based on OpenStreetMap data
+1379|Geocoding|Geodata.gov.gr|Open geospatial data and API service for Greece
+1380|Geocoding|GeoDataSource|Geocoding of city name by using latitude and longitude coordinates
+1381|Geocoding|GeoDB Cities|Get global city, region, and country data
+1382|Geocoding|GeographQL|A Country, State, and City GraphQL API
+1383|Geocoding|GeoIPHub|IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score
+1384|Geocoding|GeoJS|IP geolocation with ChatOps integration
+1385|Geocoding|Geokeo|Geokeo geocoding service- with 2500 free api requests daily
+1386|Geocoding|GeoNames|Place names and other geographical data
+1387|Geocoding|geoPlugin|IP geolocation and currency conversion
+1388|Geocoding|GetParcelData|US parcel boundaries, owners and assessor values by APN, point or polygon
+1389|Geocoding|Google Earth Engine|A cloud-based platform for planetary-scale environmental data analysis
+1390|Geocoding|Google Maps|Create/customize digital maps based on Google Maps data
+1391|Geocoding|Graph Countries|Country-related data like currencies, languages, flags, regions+subregions and bordering countries
+1392|Geocoding|HackMyIP|IP geolocation, ISP and privacy/VPN scoring, email breach checks, DNS and WHOIS lookups
+1393|Geocoding|HelloSalut|Get hello translation following user language
+1394|Geocoding|HERE Maps|Create/customize digital maps based on HERE Maps data
+1395|Geocoding|Hirak IP to Country|Ip to location with country code, currency code & currency name, fast response, unlimited requests
+1396|Geocoding|Hong Kong GeoData Store|API for accessing geo-data of Hong Kong
+1397|Geocoding|IBGE|Aggregate services of IBGE (Brazilian Institute of Geography and Statistics)
+1398|Geocoding|IP 2 Country|Map an IP to a country
+1399|Geocoding|IP Address Details|Find geolocation with ip address
+1400|Geocoding|IP Vigilante|Free IP Geolocation API
+1401|Geocoding|ip-api|Find location with IP address or domain
+1402|Geocoding|IP-API.io|IP geolocation with VPN/proxy/Tor detection, reputation and risk score
+1403|Geocoding|IP Geolocation|Geolocate website visitors from their IPs
+1404|Geocoding|IP2Location|IP geolocation web service to get more than 55 parameters
+1405|Geocoding|IP2Proxy|Detect proxy and VPN using IP address
+1406|Geocoding|ip2geo.dev|Programmatically convert IP addresses into geolocation data
+1407|Geocoding|IP99|IP geolocation with proxy, VPN and datacenter risk and the age of the evidence
+1408|Geocoding|ipapi.co|Find IP address location information
+1409|Geocoding|IPDatum|IPv4/IPv6 geolocation, ASN, and VPN/proxy/Tor/cloud/anycast signals with confidence radius
+1410|Geocoding|IPGEO|Unlimited free IP Address API with useful information
+1411|Geocoding|ipgeolocation|IP Geolocation AP with free plan 30k requests per month
+1412|Geocoding|ipgeolocationapi|IP geolocation with ASN, timezone, currency and threat data, 5,000 keyless calls a day
+1413|Geocoding|IPIDB|IP geolocation, ASN, blacklist and MAC vendor lookup
+1414|Geocoding|IPInfoDB|Free Geolocation tools and APIs for country, region, city and time zone lookup by IP address
+1415|Geocoding|IPKit|IP lookup with location, ASN/ISP and VPN/proxy/Tor signals
+1416|Geocoding|iplore|IP location, network, VPN, proxy, Tor and risk, plus domains, companies and reverse DNS
+1417|Geocoding|IPSnapshot|IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6
+1418|Geocoding|ipstack|Locate and identify website visitors by IP address
+1419|Geocoding|ipwhois|IP geolocation with country, city, coordinates, ISP, timezone and flag data
+1420|Geocoding|Japan Places|Japan POI datasets and derived signals: municipality census, station catchments, chains, grants
+1421|Geocoding|Kakao Maps|Kakao Maps provide multiple APIs for Korean maps
+1422|Geocoding|keycdn IP Location Finder|Get the IP geolocation data through the simple REST API. All the responses are JSON encoded
+1423|Geocoding|Kiprio UK Postcode|UK postcode lookup with lat/lon, district, ward, constituency
+1424|Geocoding|LatLng|Geocoding, reverse geocoding, places, and static maps
+1425|Geocoding|LocationIQ|Provides forward/reverse geocoding and batch geocoding
+1426|Geocoding|Locio|Australian address autocomplete, validation and geocoding from the G-NAF national register
+1427|Geocoding|Longdo Map|Interactive map with detailed places and information portal in Thailand
+1428|Geocoding|Mapbox|Create/customize beautiful digital maps
+1429|Geocoding|Mapmira|Geocoding, reverse geocoding, routing and map matching with speed limits; free monthly tier
+1430|Geocoding|MapQuest|To access tools and resources to map the world
+1431|Geocoding|Mapricot|Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days
+1432|Geocoding|Mexico|Mexico RESTful zip codes API
+1433|Geocoding|Moradas|Portuguese address autocomplete and 7-digit postal codes (CP7)
+1434|Geocoding|MyPincode|Indian PIN code and postal office lookup
+1435|Geocoding|Network Data Labs|IP geolocation with accuracy radius, ASN, and flags for Tor exits, known VPN networks and hosting
+1436|Geocoding|Nominatim|Provides worldwide forward / reverse geocoding
+1437|Geocoding|One Map, Singapore|Singapore Land Authority REST API services for Singapore addresses
+1438|Geocoding|OnWater|Determine if a lat/lon is on water or land
+1439|Geocoding|Open Topo Data|Elevation and ocean depth for a latitude and longitude
+1440|Geocoding|OpenCage|Forward and reverse geocoding using open data
+1441|Geocoding|OpenGeocoding|Forward and reverse geocoding and address autocomplete on open data
+1442|Geocoding|openrouteservice.org|Directions, POIs, isochrones, geocoding (+reverse), elevation, and more
+1443|Geocoding|OpenStreetMap|Navigation, geolocation and geographical data
+1444|Geocoding|OpenTopography Catalog|Find lidar point clouds and raster elevation datasets within a geographic bounding box
+1445|Geocoding|Pandlens|Dutch property, building, energy label, 3D roof/solar, parcel and neighbourhood data by postal code
+1446|Geocoding|ParcelGPS|European cadastral parcels by reference or point: coordinates, area, land use and geometry
+1447|Geocoding|ParseAddr|Split free-text postal addresses into structured fields
+1448|Geocoding|Pinball Map|A crowdsourced map of public pinball machines
+1449|Geocoding|PontoFato|Brazilian postal codes (CEP) with IBGE coordinates, addresses and the companies registered there
+1450|Geocoding|positionstack|Forward & Reverse Batch Geocoding REST API
+1451|Geocoding|PostalCodeCheck|City, region and coordinates for 887,000+ postal codes across 95 countries
+1452|Geocoding|PostalCR|Costa Rica postal codes for every province, canton and district, plus towns and beaches
+1453|Geocoding|Postali|Mexico Zip Codes API
+1454|Geocoding|PostcodeData.nl|Provide geolocation data based on postcode for Dutch addresses
+1455|Geocoding|Postcodes.io|Postcode lookup & Geolocation for the UK
+1456|Geocoding|PostalCodes|Postal code search, country exports, and address validation data
+1457|Geocoding|Queimadas INPE|Access to heat focus data (probable wildfire)
+1458|Geocoding|REST Countries|Get information about countries via a RESTful API
+1459|Geocoding|RoadGoat Cities|Cities content & photos API
+1460|Geocoding|Rwanda Locations|Rwanda Provences, Districts, Cities, Capital City, Sector, cells, villages and streets
+1461|Geocoding|SearchPinCode|Indian postal PIN code lookup, post office locator and district data
+1462|Geocoding|SLF|German city, country, river, database
+1463|Geocoding|SpotSense|Add location based interactions to your mobile app
+1464|Geocoding|sthan.io India PIN Code Autocomplete|Autocomplete Indian PIN codes as users type
+1465|Geocoding|sthan.io IP Geolocation|Look up the geographic location of any IPv4 or IPv6 address
+1466|Geocoding|sthan.io Reverse Geocoding|Convert latitude and longitude to the nearest US street address
+1467|Geocoding|Telize|Telize offers location information from any IP address
+1468|Geocoding|TomTom|Maps, Directions, Places and Traffic APIs
+1469|Geocoding|TrustyData|French address checks, INSEE company search and routing on official open data
+1470|Geocoding|Uebermaps|Discover and share maps with friends
+1471|Geocoding|Unblock Master IP|IP geolocation plus datacenter and VPN detection for any IPv4 or IPv6 address
+1472|Geocoding|US ZipCode|Validate and append data for any US ZipCode
+1473|Geocoding|Utah AGRC|Utah Web API for geocoding Utah addresses
+1474|Geocoding|ViaCep|Brazil RESTful zip codes API
+1475|Geocoding|What3Words|Three words as rememberable and unique coordinates worldwide
+1476|Geocoding|WhatIsMyIPer|IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date
+1477|Geocoding|Which District India|Indian PIN codes to post offices, district and state; towns and villages to districts
+1478|Geocoding|Yandex.Maps Geocoder|Use geocoding to get an object's coordinates from its address
+1479|Geocoding|ZipCodeAPI|US zip code distance, radius and location API
+1480|Geocoding|Zippopotam.us|Get information about place such as country, city, state, etc
+1481|Geocoding|Ziptastic|Get the country, state, and city of any US zip-code
+1482|Geocoding|Zornade|Cadastral parcels, geocoding, OMI valuations, risk and demographics for Italy (88M parcels)
+1873|News|Mediastack|Free, Simple REST API for Live News & Blog Articles
+1874|News|Associated Press|Search for news and metadata from Associated Press
+1875|News|Chronicling America|Provides access to millions of pages of historic US newspapers from the Library of Congress
+1876|News|Currents|Real-time and historical global news with multilingual support
+1877|News|Daily Digest|News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines
+1878|News|daily.dev|Developer news feeds, posts, bookmarks, tags and search from daily.dev
+1879|News|DataCube AI|Daily curated AI industry news, funding rounds and trends in 8 languages
+1880|News|Feedbin|RSS reader
+1881|News|Florida Man|Static JSON dataset of 10,000+ Florida Man headlines by date
+1882|News|GNews|Search for news from various sources
+1883|News|Graphs for Coronavirus|Each Country separately and Worldwide Graphs for Coronavirus. Daily updates
+1884|News|Inshorts News|Provides news from inshorts
+1885|News|MarketAux|Live stock market news with tagged tickers + sentiment and stats JSON API
+1886|News|Monitor the Situation|Live world events geolocated from news, agencies and X posts, with severity and sources
+1887|News|New York Times|The New York Times Developer Network
+1888|News|News|Headlines currently published on a range of news sources and blogs
+1889|News|NewsData|News data API for live-breaking news and headlines from reputed  news sources
+1890|News|Newsflash|Deduplicated news events from 260+ sources with corroboration/confidence scores for AI agents
+1891|News|NewsMesh|Premium news data from thousands of sources
+1892|News|NewsX|Get or Search Latest Breaking News with ML Powered Summaries 🤖
+1893|News|Noozra|Free news headlines from 200+ curated RSS sources
+1894|News|NPR One|Personalized news listening experience from NPR
+1895|News|Scoopkit|AI-industry news deduplicated into structured events with a versioned category taxonomy
+1896|News|Spaceflight News|Spaceflight related news 🚀
+1897|News|The Guardian|Access all the content the Guardian creates, categorised by tags and section
+1898|News|The Old Reader|RSS reader
+1899|News|TheNews|Aggregated headlines, top story and live news JSON API
+1900|News|Trove|Search through the National Library of Australia collection of 1000s of digitised newspapers
+2025|Open Source Projects|Countly|Countly web analytics
+2026|Open Source Projects|Creative Commons Catalog|Search among openly licensed and public domain works
+2027|Open Source Projects|Datamuse|Word-finding query engine
+2028|Open Source Projects|Drupal.org|Drupal.org
+2029|Open Source Projects|Evil Insult Generator|Evil Insults
+2030|Open Source Projects|GitHub Contribution Chart Generator|Create an image of your GitHub contributions
+2031|Open Source Projects|GitHub ReadMe Stats|Add dynamically generated statistics to your GitHub profile ReadMe
+2032|Open Source Projects|Libraries.io|Metadata, dependencies and release history for open-source packages across 30+ managers
+2033|Open Source Projects|Metabase|An open source Business Intelligence server to share data and analytics inside your company
+2034|Open Source Projects|Neuronto ARD Registry|Search index of MCP servers, agents and APIs, with the tools each server actually exposes
+2035|Open Source Projects|Shields|Concise, consistent, and legible badges in SVG and raster format
+2073|Phone|AreaCodeCheck|Country and dialling code for any phone number, plus area code and timezone for +1 numbers
+2074|Phone|Numlookup|Phone number validation and carrier lookup API with global coverage
+2075|Phone|Numverify|Phone number validation
+2076|Phone|Cloudmersive Validate|Validate international phone numbers
+2077|Phone|Fax for Agents|Fax API, hosted MCP server and SDKs so AI agents send and receive faxes, free sandbox
+2078|Phone|Phone Specification|Rest Api for Phone specifications
+2079|Phone|Phone Validation|Validate phone numbers globally
+2080|Phone|PlaceCall|AI agent places phone calls to US businesses and returns the outcome, transcript and recording
+2081|Phone|prefixkit Phone Lookup|Country, number type, operator and region for any phone number from world numbering plans
+2082|Phone|ProWebLook|Phone, WhatsApp, email, caller ID & IP verification APIs with free starter tier
+2083|Phone|TextKit|Send and receive SMS, verify phones and buy US and Canada numbers; free sandbox
+2084|Phone|Veriphone|Phone number validation & carrier lookup
+2085|Phone|VeriRoute Intel|CNAM caller ID, carrier/LRN lookup and spam scoring for North American phone numbers
+2138|Science & Math|arcsecond.io|Multiple astronomy data sources
+2139|Science & Math|arXiv|Curated research-sharing platform: physics, mathematics, quantitative finance, and economics
+2140|Science & Math|Astroletra|Moon phase and sign, aspects, retrogrades and next lunation by time zone
+2141|Science & Math|AuroraOval|Live NOAA SWPC solar wind, Kp index and aurora cloud-cover forecasts for 500+ viewing hubs
+2142|Science & Math|Botlero|Sourced, quoted specs for humanoid robots
+2143|Science & Math|Cazimi|Planetary retrograde stations, shadows and cazimi to the minute (JPL DE421)
+2144|Science & Math|Chempirical|Chemical compounds with physical data, reactions and substructure search
+2145|Science & Math|CodeCogs|Render LaTeX equations in PNG, GIF, SVG, EMF, PDF, JSON, or download formats with styling options
+2146|Science & Math|CORE|Access the world's Open Access research papers
+2147|Science & Math|CosmoDex|Galaxies, star systems, planets and moons with sizes, distances, atmospheres and sources
+2148|Science & Math|CycleCalcs|Interpreted astronomy: sun and moon times, moon phases, planets, eclipses, seasons
+2149|Science & Math|DataCite|Search and retrieve DOI metadata for research datasets and publications
+2150|Science & Math|ENA|Nucleotide sequences, genomes and raw reads archive
+2151|Science & Math|Europe PMC|Life-science literature search with abstracts, citations and full-text links
+2152|Science & Math|FeuTex|Convert units of measurement and look up supported conversion pairs
+2153|Science & Math|GBIF|Global Biodiversity Information Facility
+2154|Science & Math|Harvard Dataverse|Search public research datasets, files and collections in Harvard Dataverse
+2155|Science & Math|iDigBio|Access millions of museum specimens from organizations around the world
+2156|Science & Math|iNaturalist|Citizen-science wildlife observations with species identification and mapping
+2157|Science & Math|inspirehep.net|High Energy Physics info. system
+2158|Science & Math|isEven (humor)|Check if a number is even
+2159|Science & Math|ISRO|ISRO Space Crafts Information
+2160|Science & Math|ITIS|Integrated Taxonomic Information System
+2161|Science & Math|KEGG|Genes, pathways, compounds and reactions
+2162|Science & Math|Launch Library 2|Spaceflight launches and events database
+2163|Science & Math|Macrostrat|Geologic maps, rock columns and stratigraphy data
+2164|Science & Math|Materials Platform for Data Science|Curated experimental data for materials science
+2165|Science & Math|MathJS|Evaluate math expressions via GET or POST as JSON
+2166|Science & Math|Minor Planet Center|Asterank.com Information
+2167|Science & Math|Molicheck|Anonymous JSON lab/GMP calculators (molarity, dilution, ICH limits); no API key
+2168|Science & Math|MyGene.info|Gene annotation queries and ID lookup
+2169|Science & Math|NASA|NASA data, including imagery
+2170|Science & Math|NASA InSight|Mars weather data from InSight lander
+2171|Science & Math|NASA ADS|NASA Astrophysics Data System
+2172|Science & Math|NCBI E-utilities|Biomedical literature, sequences and gene databases
+2173|Science & Math|Newton|Symbolic and Arithmetic Math Calculator
+2174|Science & Math|Noctua|REST API used to access NoctuaSky features
+2175|Science & Math|Numbers|Number of the day, random number, number facts and anything else you want to do with numbers
+2176|Science & Math|OBIS|Global marine species occurrence and distribution data
+2177|Science & Math|Ocean Facts|Facts pertaining to the physical science of Oceanography
+2178|Science & Math|Oliver's mTOR Atlas|Curated mTOR research: studies by evidence type, pathway claims, open questions
+2179|Science & Math|Open Notify|ISS astronauts, current location, etc
+2180|Science & Math|Open Science Framework|Repository and archive for study designs, research materials, data, manuscripts, etc
+2181|Science & Math|OpenAlex|Open catalog of scholarly works, authors, institutions, sources, and concepts
+2182|Science & Math|Open Ephemeris|Sub-arcsecond planetary positions, natal charts, transits, and Human Design from NASA JPL DE440
+2183|Science & Math|OrbitalWiki|Catalog of 16,000+ satellites merging CelesTrak, GCAT, Wikidata; free tier included
+2184|Science & Math|Paleobiology Database|Search fossil occurrences, collections and taxonomic records by location and geological age
+2185|Science & Math|Purple Air|Real Time Air Quality Monitoring
+2186|Science & Math|RCSB PDB|3D structures of proteins and nucleic acids
+2187|Science & Math|Remote Calc|Decodes base64 encoding and parses it to return a solution to the calculation in JSON
+2188|Science & Math|SatNOGS|Satellite observations from open ground stations
+2189|Science & Math|Semantic Scholar|Academic search engine for papers, authors, and citations
+2190|Science & Math|SHARE|A free, open, dataset about research and scholarly activities
+2191|Science & Math|Solar System OpenData|Data and facts on solar system bodies and planets
+2192|Science & Math|SpaceX|Company, vehicle, launchpad and launch data
+2193|Science & Math|SpaceX|GraphQL, Company, Ships, launchpad and launch data
+2194|Science & Math|Starport|Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming
+2195|Science & Math|Sunrise and Sunset|Sunset and sunrise times for a given latitude and longitude
+2196|Science & Math|Tallytopia|Calculators for finance, health, math, space and sports with step-by-step results
+2197|Science & Math|Times Adder|With this API you can add each of the times introduced in the array sended
+2198|Science & Math|TLE|Satellite information
+2199|Science & Math|Toolalize|Unit and live currency conversion with NIST SI factors, no key needed
+2200|Science & Math|Unpaywall|Open-access status and legal full-text links for scholarly articles
+2201|Science & Math|USGS Earthquake Hazards Program|Earthquakes data real-time
+2202|Science & Math|USGS Water Services|Water quality and level info for rivers and lakes
+2203|Science & Math|VPS Scouter|Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0
+2204|Science & Math|World Bank|World Data
+2205|Science & Math|WoRMS|Marine species taxonomy, synonyms and distributions
+2206|Science & Math|xMath|Random mathematical expressions
+2540|Text Analysis|Code Detection|Detect, label, format and enrich the code in your app or in your data pipeline
+2541|Text Analysis|apilayer languagelayer|Language Detection JSON API supporting 173 languages
+2542|Text Analysis|Aylien Text Analysis|A collection of information retrieval and natural language APIs
+2543|Text Analysis|Cloudmersive Natural Language Processing|Natural language processing and text analysis
+2544|Text Analysis|Detect Language|Detects text language
+2545|Text Analysis|eidosSpeech|Free text-to-speech API with 1,200+ neural voices in 75+ languages
+2546|Text Analysis|ELI|Natural Language Processing Tools for Thai Language
+2547|Text Analysis|Google Cloud Natural|Natural language understanding technology, including sentiment, entity and syntax analysis
+2548|Text Analysis|GeoScore|Score content for AI search citation readiness with a 0-100 GEO score and 8 structural metrics
+2549|Text Analysis|Hirak OCR|Image to text -text recognition- from image more than 100 language, accurate, unlimited requests
+2550|Text Analysis|Hirak Translation|Translate between 21 of most used languages, accurate, unlimited requests
+2551|Text Analysis|Kiprio Translate|Free text translation with language detection, supports 50+ languages
+2552|Text Analysis|Langbly|Context-aware text translation and language detection for 100+ languages
+2553|Text Analysis|Lecto Translation|Translation API with free tier and reasonable prices
+2554|Text Analysis|LibreTranslate|Translation tool with 17 available languages
+2555|Text Analysis|LocRank|Check Chinese text for Mainland terms and simplified glyphs that read wrong in Taiwan
+2556|Text Analysis|Sapling|Grammar and spell checking, AI-generated text detection, paraphrasing and other writing APIs
+2557|Text Analysis|Semantria|Text Analytics with sentiment analysis, categorization & named entity extraction
+2558|Text Analysis|Sentiment Analysis|Multilingual sentiment analysis of texts from different sources
+2559|Text Analysis|SlopCheck|Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key
+2560|Text Analysis|Tisane|Text Analytics with focus on detection of abusive content and law enforcement applications
+2561|Text Analysis|ToHuman|Rewrite AI-assisted drafts into natural, human-sounding text that reads like you wrote it
+2562|Text Analysis|Watson Natural Language Understanding|Natural language processing for advanced text analysis
+2738|Video|An API of Ice And Fire|Game Of Thrones API
+2739|Video|Arcmira|YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers
+2740|Video|Bob's Burgers|Bob's Burgers API
+2741|Video|Breaking Bad|Breaking Bad API
+2742|Video|Breaking Bad Quotes|Some Breaking Bad quotes
+2743|Video|BulkTranscripts|YouTube transcripts for a video, a whole channel or a playlist, plus YouTube search
+2744|Video|Catalogopolis|Doctor Who API
+2745|Video|Catch The Show|REST API for next-episode.net
+2746|Video|Czech Television|TV programme of Czech TV
+2747|Video|Dailymotion|Dailymotion Developer API
+2748|Video|Dune|A simple API which provides you with book, character, movie and quotes JSON data
+2749|Video|FFmpeg Micro|Hosted FFmpeg over REST: transcode, compress, trim and caption video, audio and images
+2750|Video|filmstills|Search real film stills by description, image or line of dialogue, and get clips of the shots
+2751|Video|Final Space|Final Space API
+2752|Video|Galaxy Movies|Daily arrivals and departures per US streaming service
+2753|Video|Game of Thrones Quotes|Some Game of Thrones quotes
+2754|Video|GenMagic|One key for 90+ image and video models (Veo, Kling, Seedance, FLUX) plus speech, OpenAI-compatible
+2755|Video|Harry Potter Charactes|Harry Potter Characters Data with with imagery
+2756|Video|Hyperserve|Video backend API: upload any format, transcode to MP4, deliver via CDN
+2757|Video|IMDb-API|API for receiving movie, serial and cast information
+2758|Video|IMDbOT|Unofficial IMDb Movie / Series Information
+2759|Video|JSON2Video|Create and edit videos programmatically: watermarks,resizing,slideshows,voice-over,text animations
+2760|Video|KPainter|Create video, image, and interactive app outputs from prompts or source files
+2761|Video|KinoPipe|Typed hosted video editing operations for agents and automation
+2762|Video|Lucifer Quotes|Returns Lucifer quotes
+2763|Video|MCU Countdown|A Countdown to the next MCU Film
+2764|Video|Motivational Quotes|Random Motivational Quotes
+2765|Video|Movie Quote|Random Movie and Series Quotes
+2766|Video|Open Movie Database|Movie information
+2767|Video|OpenSubtitles|Search and download subtitles for movies and TV shows
+2768|Video|Owen Wilson Wow|API for actor Owen Wilson's "wow" exclamations in movies
+2769|Video|RankFabrik Captions|Extract transcripts and captions from YouTube videos
+2770|Video|Rendobar|Hosted media processing over REST: transcode, caption, watermark video
+2771|Video|Ron Swanson Quotes|Television
+2772|Video|ScaleReach|Turn long videos into short vertical clips with AI captions and face-tracking crop
+2773|Video|Shotstack|Cloud video editing API to create and render videos programmatically
+2774|Video|Simkl|Movie, TV and Anime data
+2775|Video|STAPI|Information on all things Star Trek
+2776|Video|Star Wars Images|Images for SWAPI people, planets, species, starships and vehicles by ID
+2777|Video|Stranger Things Quotes|Returns Stranger Things quotes
+2778|Video|Stream|Czech internet television, films, series and online videos for free
+2779|Video|Stromberg Quotes|Returns Stromberg quotes and more
+2780|Video|SWAPI|All the Star Wars data you've ever wanted
+2781|Video|SWAPI|All things Star Wars
+2782|Video|SWAPI GraphQL|Star Wars GraphQL API
+2783|Video|The Lord of the Rings|The Lord of the Rings API
+2784|Video|The Subtitle Database|Subtitles for movies and TV episodes by IMDb or TMDB id
+2785|Video|The Vampire Diaries|TV Show Data
+2786|Video|ThronesApi|Game Of Thrones Characters Data with imagery
+2787|Video|TMDb|Community-based movie data
+2788|Video|TrailerAddict|Easily embed trailers from TrailerAddict
+2789|Video|Trakt|Movie and TV Data
+2790|Video|Transcript Dock|Transcripts of YouTube, TikTok and Instagram videos, with timing and SRT or VTT exports
+2791|Video|TranscriptMagic|Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing
+2792|Video|TranscriptYT|YouTube transcripts as JSON, text, SRT or VTT in 150+ languages, with AI fallback
+2793|Video|TubePull|Turn YouTube, TikTok, Instagram, X or Reddit video URLs into MP4 or MP3 files on signed links
+2794|Video|TubeToTranscript|Extract clean YouTube video transcripts via REST API
+2795|Video|TVDB|Television data
+2796|Video|TVMaze|TV Show Data
+2797|Video|UGCdrop|Search real UGC video clips (reactions, hooks, b-roll) by emotion, niche, age and setting
+2798|Video|uNoGS|Unofficial Netflix Online Global Search, Search all netflix regions in one place
+2799|Video|Vertov|List and upload workspace videos, get share links, and subscribe to video events
+2800|Video|Video to Markdown|Turn a YouTube URL into a markdown thumbnail image link
+2801|Video|VidSmaller|Compress videos to an exact target file size, with estimates and async jobs
+2802|Video|VidWords|YouTube transcripts and subtitles as TXT, SRT, VTT or DOCX, plus AI video analysis
+2803|Video|Vimeo|Vimeo Developer API
+2804|Video|Watchmode|API for finding out the streaming availability of movies & shows
+2805|Video|Web Series Quotes Generator|API generates various Web Series Quote Images
+2806|Video|YouTube|Add YouTube functionality to your sites and apps

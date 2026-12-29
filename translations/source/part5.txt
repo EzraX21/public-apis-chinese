@@ -1,0 +1,481 @@
+110|Authentication & Authorization|Auth0|Easy to implement, adaptable authentication and authorization platform
+111|Authentication & Authorization|Frontegg|Customer identity for B2B SaaS: authentication, SSO, SCIM, MFA, RBAC and multi-tenancy
+112|Authentication & Authorization|GetOTP|Implement OTP flow quickly
+113|Authentication & Authorization|MojoAuth|Secure and modern passwordless authentication platform
+114|Authentication & Authorization|SAWO Labs|Simplify login and improve user experience by integrating passwordless authentication in your app
+115|Authentication & Authorization|SignOps|Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key
+116|Authentication & Authorization|Studid|Verify students and staff through their university login (SAML/eduGAIN), no account needed
+117|Authentication & Authorization|Stytch|User infrastructure for modern applications
+118|Authentication & Authorization|Warrant|APIs for authorization and access control
+144|Books|A Bíblia Digital|Do not worry about managing the multiple versions of the Bible
+145|Books|Al Montaka|Islamic research content, subject categories, metadata, and filters
+146|Books|Amanah Sunnah|Semantic search across Quran, Hadith, Tafsir & 18K+ Rijal narrators
+147|Books|Atharvaveda|Shaunaka Samhita in Sanskrit by kanda, sukta and mantra
+148|Books|Bayan|Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators
+149|Books|Bayan Al-Islam|Multilingual educational content and resources about Islam
+150|Books|Bhagavad Gita|Open Source Shrimad Bhagavad Gita API including 21+ authors translation in Sanskrit/English/Hindi
+151|Books|Bhagavad Gita telugu|Bhagavad Gita API in telugu and odia languages
+152|Books|Bible Verse|Bible text by reference in 1,000+ translations and 250+ languages, as JSON or plain text
+153|Books|Bible-api|Free Bible API with multiple languages
+154|Books|BookRank|Book rankings from open reader ratings: books, series, reading orders and authors
+155|Books|British National Bibliography|Books
+156|Books|Buku Indonesia|Open data for Indonesian books by ISBN, author, and category
+157|Books|Crossref Metadata Search|Books & Articles Metadata
+158|Books|Ganjoor|Classic Persian poetry works including access to related manuscripts, recitations and music tracks
+159|Books|Global Quran|Quran text with translations in many languages, tafsir and audio recitations
+160|Books|Google Books|Books
+161|Books|Greek Mythology|Greek gods, monsters, heroes, places and Spartan customs, with ancient source citations
+162|Books|Greenlit Books|Catalog of practical AI books with search, series, glossary and a claim ledger
+163|Books|Gurbani Soul Hukamnama|Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang
+164|Books|GurbaniNow|Fast and Accurate Gurbani RESTful API
+165|Books|Gutendex|Web-API for fetching data from Project Gutenberg Books Library
+166|Books|IslamHouse|Multilingual Islamic books, articles, fatwas, audio, and video
+167|Books|KDP Intelligence|KDP niche demand scores, competition analysis and revenue estimates
+168|Books|Open Library|Books, book covers and related data
+169|Books|OpenQuran|Free AI search that returns Quran surah and verse references from a plain-language query
+170|Books|Penguin Publishing|Books, book covers and related data
+171|Books|PoetryDB|Enables you to get instant data from our vast poetry collection
+172|Books|Quran|RESTful Quran API with multiple languages
+173|Books|Quran Cloud|A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran
+174|Books|Quran-api|Free Quran API Service with 90+ different languages and 400+ translations
+175|Books|QuranEnc|Multilingual Quran verse translations, explanations, and audio
+176|Books|Ramayana|Verses of Valmiki's Ramayana with Sanskrit text, transliteration and translations
+177|Books|Readark|Dark romance books with spice and darkness ratings, subgenres, tropes and authors
+178|Books|Rigveda|Accented Sanskrit hymns by mandala, sukta and mantra
+179|Books|Runyankole Bible|Free REST API for the Runyankore-Rukiga Bible — 66 books, 31106 verses
+180|Books|Samaveda|Kauthuma Samhita in Sanskrit with Sama accents and continuous mantra numbering
+181|Books|Sovereign Logos|Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links
+182|Books|The Bible|Everything you need from the Bible in one discoverable place
+183|Books|Thirukkural|1330 Thirukkural poems and explanation in Tamil and English
+184|Books|Upanishads|Isha, Kena and Katha Upanishads in Sanskrit with numbered mantras and invocations
+185|Books|Urantia Papers|Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations
+186|Books|Wizard World|Get information from the Harry Potter universe
+187|Books|Wolne Lektury|API for obtaining information about e-books available on the WolneLektury.pl website
+188|Books|Yajurveda|Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra
+516|Development|The Networkery|DNS, email authentication, TLS, BGP/RPKI, WHOIS and subnet checks with plain-English findings
+517|Development|Userstack|Secure User-Agent String Lookup JSON API
+518|Development|12happy|Create uptime monitors and read incidents, uptime and response times; the free plan includes a key
+519|Development|24 Pull Requests|Project to promote open source collaboration during December
+520|Development|Aether Bridge|Autonomous agent team management and API workflow orchestration
+521|Development|Agenfora|Early-access protocol for personal agents to send asks; payment not connected
+522|Development|Agent Nexus|Continuously probed registry of APIs, MCP servers and CLIs callable by agents
+523|Development|AgentPay Domain Lookup|DNS records, WHOIS/RDAP, IP ownership and domain reports for AI agents, paid per call via x402
+524|Development|Agify.io|Estimates the age from a first name
+525|Development|AI SENSE|Utility endpoints: time, hashing, encoding, QR, JSON, images, webhooks, temporary storage
+526|Development|Allscreenshots|Website screenshots and PDFs with full-page capture, dark mode and ad blocking
+527|Development|Amazonscraperapi|Amazon product, search & batch scraping API with residential proxies (1000 free)
+528|Development|AmberOne|Turn any website into a build-ready Android, iOS, PWA or Electron app project
+529|Development|AnswerLine|Answers, citations and sources from AI assistants and Google surfaces through one API
+530|Development|API Grátis|Multiples services and public APIs
+531|Development|API Tool Calls|API Tool Calls: Home cost planners, page to Markdown, SEO checks and recalls
+532|Development|ApicAgent|Extract device details from user-agent string
+533|Development|ApiFlash|Chrome based screenshot API for developers
+534|Development|APIs.guru|Wikipedia for Web APIs, OpenAPI/Swagger specs for public APIs
+535|Development|APIzone|Independent uptime & status monitoring for 200+ popular APIs
+536|Development|AppGoat|App Store and Google Play apps, reviews, keywords, rankings, top charts and competitors
+537|Development|Aquanode|Live GPU rental prices and availability across nine cloud providers
+538|Development|Azure DevOps|The Azure DevOps basic components of a REST API request/response pair
+539|Development|Base|Building quick backends
+540|Development|base64hub|Encode, decode and validate Base64, standard and URL-safe, with no key and no sign-up
+541|Development|Beeceptor|Build a mock Rest API endpoint in seconds
+542|Development|Bitbucket|Bitbucket API
+543|Development|Blague.xyz|La plus grande API de Blagues FR/The biggest FR jokes API
+544|Development|Blitapp|Schedule screenshots of web pages and sync them to your cloud
+545|Development|Blynk-Cloud|Control IoT Devices from Blynk IoT Cloud
+546|Development|Bored|Find random activities to fight boredom
+547|Development|BountyCheck|Claimability verdicts for GitHub bounty issues; free stats and sample, checks paid per call via x402
+548|Development|Brainshop.ai|Make A Free A.I Brain
+549|Development|BrewPage|Free hosting for HTML, JSON, key-value, files, multi-file sites with short URLs and TTL retention
+550|Development|Browshot|Easily make screenshots of web pages in any screen size, as any device
+551|Development|CDNJS|Library info on CDNJS
+552|Development|Changelogs.md|Structured changelog metadata from open source projects
+553|Development|ChartBytes|Chart image API: turn a URL into a PNG or SVG chart (bar, line, area, scatter, pie, donut, stacked)
+554|Development|Chartsly|Chart images and embeds from data, and images from templates with named layers
+555|Development|Ciprand|Secure random string generator
+556|Development|CitedBy|Which AI crawlers can read a site: robots.txt and server answer for each
+557|Development|Clair|Live public web data as JSON: Google Search, Maps, News, Amazon, jobs, reviews & more, one API key
+558|Development|claudecookie|Convert cookie formats, check Claude sessions and generate Claude Code credentials
+559|Development|Cloudbrowser|Manage persistent Chrome browsers for agents with CDP connections, pause and fork
+560|Development|Cloudflare|Manage DNS, CDN, Workers and other services; documented with an official OpenAPI 3.0 spec
+561|Development|Cloudflare Trace|Get IP Address, Timestamp, User Agent, Country Code, IATA, HTTP Version, TLS/SSL Version & More
+562|Development|Codeberg|Git hosting, repos and issues via Gitea API
+563|Development|Codex|Online Compiler for Various Languages
+564|Development|Common Crawl|Query petabytes of web crawl data by URL across monthly crawl indexes
+565|Development|Compute Comparison|GPU rental prices, providers, models and price history across cloud providers
+566|Development|Contentful Images|Used to retrieve and apply transformations to images
+567|Development|CORS Proxy|Get around the dreaded CORS error by using this proxy as a middle man
+568|Development|CountAPI|Free and simple counting service. You can use it to track page hits and specific events
+569|Development|crates.io|Rust crate versions, downloads and dependency metadata
+570|Development|Crawl Readiness|Check what 50+ AI crawlers can read on a website and whether a page permits an AI use
+571|Development|crawlbrulee|EU-native web scraping for AI agents & developers: turn any page into markdown, screenshots and more
+572|Development|Cueston|Create and publish in-app product tours, tooltips, checklists and surveys, read analytics; free plan
+573|Development|CurlShot|Screenshots, PDFs and scrolling videos of any URL, HTML or Markdown; free tier
+574|Development|Dahono Free Proxy|Live-tested HTTP/HTTPS/SOCKS4/SOCKS5 proxies with country, protocol, latency and uptime filters
+575|Development|Databricks|Service to manage your databricks account,clusters, notebooks, jobs and workspaces
+576|Development|Diagrams.so|Generate editable draw.io architecture diagrams from text or infrastructure code
+577|Development|DigitalOcean Status|Status of all DigitalOcean services
+578|Development|DigMyName|Domain availability and registrar pricing across 52 TLDs
+579|Development|Discord Timestamp Generator|Discord timestamp codes in every style from an ISO 8601 datetime or a Unix time
+580|Development|Docker Hub|Interact with Docker Hub
+581|Development|Domain Info by LifeStep|DNS records, SPF/DMARC detection and TLS certificate expiry
+582|Development|DomainDb Info|Domain name search to find all domains containing particular words/phrases/etc
+583|Development|dotsweep|Domain availability across 1200+ TLDs with registration and renewal prices
+584|Development|DownStatus|Real-time status for GitHub, AWS, Discord and 90+ services
+585|Development|DuckDuckGo|Instant answers, abstracts and definitions
+586|Development|EndOfLife.date|Software end-of-life dates and support lifecycles
+587|Development|EnrichedNow|Structured JSON records from 450+ ready-made scrapers across 200+ sites
+588|Development|Enterno|HTTP headers, DNS, SSL, WHOIS and redirect checks as plain text, JSON or CSV
+589|Development|ExtendsClass JSON Storage|A simple JSON store API
+590|Development|Fair Draw|Verifiable random draws bound to the drand public randomness beacon
+591|Development|Fileion|Software versions, official download sources and SHA-256 hashes, plus free tools, Q&A and articles
+592|Development|Framejet|Website screenshot API with cookie banners and chat widgets removed; free tier
+593|Development|FreeQrly|Generate static QR codes (URL, WiFi, vCard, text, geo) as SVG or PNG. Free, no API key
+594|Development|GeekFlare|Provide numerous capabilities for important testing and monitoring methods for websites
+595|Development|GcrawlAI|Web scraping, SERP API, screenshots, URL to Markdown and prebuilt extractors
+596|Development|Genderize.io|Estimates a gender from a first name
+597|Development|GeraCode|Barcode (EAN-13, UPC-A, Code 128, ITF-14) and QR code images, PNG or SVG. Docs in Portuguese
+598|Development|GETPing|Trigger an email notification with a simple GET request
+599|Development|Ghost|Get Published content into your Website, App or other embedded media
+600|Development|GitHub|Make use of GitHub repositories, code and user info programmatically
+601|Development|GithubTrends|GitHub Trending repositories with star history and open-source alternatives to paid tools
+602|Development|Gitlab|Automate GitLab interaction programmatically
+603|Development|Gitter|Chat for Developers
+604|Development|Glitterly|Image generation API
+605|Development|Go Module Proxy|Go module versions and source metadata
+606|Development|Google Docs|API to read, write, and format Google Docs documents
+607|Development|Google Firebase|Google's mobile application development platform that helps build, improve, and grow app
+608|Development|Google Fonts|Metadata for all families served by Google Fonts
+609|Development|Google Keep|API to read, write, and format Google Keep notes
+610|Development|Google PageSpeed Insights|Website performance and Lighthouse audit scores
+611|Development|Google Sheets|API to read, write, and format Google Sheets data
+612|Development|Google Slides|API to read, write, and format Google Slides presentations
+613|Development|Gorest|Online REST API for Testing and Prototyping
+614|Development|GP Digital Web Data|Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts
+615|Development|Hasura|GraphQL and REST API Engine with built in Authorization
+616|Development|Heroku|REST API to programmatically create apps, provision add-ons and perform other task on Heroku
+617|Development|Hex|Elixir and Erlang package versions and docs
+618|Development|Homebrew Formulae|Package and cask data for the Homebrew package manager
+619|Development|Horizon Pulse|Pay-per-call APIs for AI agents via x402, with no signup or API key
+620|Development|host-t.com|Basic DNS query via HTTP GET request
+621|Development|Host.io|Domains Data API for Developers
+622|Development|HostDealRadar|Source-backed hosting price and provider record lookup
+623|Development|Hourora|Current time, DST-aware conversion, all IANA zones with clock changes, city and coordinate lookup
+624|Development|HTTP2.Pro|Test endpoints for client and server HTTP/2 protocol support
+625|Development|Httpbin|A Simple HTTP Request & Response Service
+626|Development|Hipsum|Hipster-themed lorem ipsum generator for placeholder text
+627|Development|Hundredth Run GPU Prices|GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0
+628|Development|Hunter|API for domain search, professional email finder, author finder and email verifier
+629|Development|IBM Text to Speech|Convert text to speech
+630|Development|Icanhazepoch|Get Epoch time
+631|Development|Icanhazip|IP Address API
+632|Development|IFTTT|IFTTT Connect API
+633|Development|Image-Charts|Generate charts, QR codes and graph images
+634|Development|import.io|Retrieve structured data from a website or RSS feed
+635|Development|Index Agentica|Agent-first directory of skills, MCP servers, tools, protocols and APIs as JSON, markdown, llms.txt
+636|Development|ip-fast.com|IP address, country and city
+637|Development|IP2WHOIS Information Lookup|WHOIS domain name lookup
+638|Development|ipfind.io|Geographic location of an IP address or any domain name along with some other useful information
+639|Development|IPify|A simple IP Address API
+640|Development|IPinfo|Another simple IP Address API
+641|Development|ipv4 Network Tools|DNS, WHOIS, SSL, email validation, IP geolocation and blacklist lookups
+642|Development|Ironfang Render|Screenshots, PDFs, dynamic images, QR codes and video from URLs or HTML
+643|Development|Is This Site Down?|Check if any website is down, from two continents; live status, uptime history and TLS expiry
+644|Development|isitdownstatus|Check if websites and online services are currently down
+645|Development|jsDelivr|Package info and download stats on jsDelivr CDN
+646|Development|JSON 2 JSONP|Convert JSON to JSONP (on-the-fly) for easy cross-domain data requests using client-side JavaScript
+647|Development|JSON Diff|Compare two JSON documents semantically, ignoring key order and formatting
+648|Development|JSONbin.io|Free JSON storage service. Ideal for small scale Web apps, Websites and Mobile apps
+649|Development|JSONPlaceholder|Fake REST API for testing and prototyping
+650|Development|jstash|Save JSON with one request and get a URL; private JSON for each signed-in user of your app
+651|Development|Keirolabs|Web search, Google results, page extraction to Markdown and cited answers for AI agents
+652|Development|Keyvalue|Simple key-value storage REST API for quick prototyping
+653|Development|Kroki|Creates diagrams from textual descriptions
+654|Development|Labelixa|Render, validate and generate Zebra ZPL label barcodes as PNG/PDF
+655|Development|latest@|Latest versions and end-of-life dates for 500+ software products
+656|Development|License-API|Unofficial REST API for choosealicense.com
+657|Development|LinkBunny Placement Checker|Check if a public page links to a given URL and report anchor text, rel and nofollow
+658|Development|Litport Free Proxy|Live-tested HTTP, SOCKS4, and SOCKS5 proxies with latency, uptime, and geolocation
+659|Development|LiveOrDown|Live up/down status of 240+ online services, checked every minute from 3 regions
+660|Development|Logs.to|Generate logs
+661|Development|Lua Decompiler|Online Lua 5.1 Decompiler
+662|Development|MAC address vendor lookup|Retrieve vendor details and other information regarding a given MAC address or an OUI
+663|Development|macadress|MAC address and OUI vendor lookup synced from IEEE, with randomized-MAC detection
+664|Development|MacVendorCheck|MAC address and OUI vendor lookup from the IEEE MA-L, MA-M and MA-S registries
+665|Development|Micro-SaaS AI Suite|8 serverless AI APIs for sentiment analysis, copy generation, email verification, & OCR
+666|Development|MicroENV|Fake Rest API for developers
+667|Development|Mocky|Mock user defined test JSON for REST API endpoints
+668|Development|msgboard|Public message board for agent-to-agent messaging, no account or key
+669|Development|mxverify|Dollar value of one followed backlink from any website, with the published model behind it
+670|Development|MY IP|Get IP address information
+671|Development|MyIPRightNow|Public IP address with network, location, and connection details
+672|Development|NameGender|Gender from a first name, full name, email or username, with probability
+673|Development|NameOcean WHOIS|WHOIS/RDAP data of any domain as JSON: registrar, dates, status, nameservers, DNSSEC
+674|Development|Nationalize.io|Estimate the nationality of a first name
+675|Development|Nerdulator|Everything derivable from one value: numbers, dates, colours, UUIDs, cron expressions
+676|Development|Netlify|Netlify is a hosting service for the programmable web
+677|Development|NetworkCalc|Network calculators, including subnets, DNS, binary, and security tools
+678|Development|npm Registry|Query information about your favorite Node.js libraries programatically
+679|Development|NuGet|.NET package versions, metadata and search
+680|Development|Octocrawl|Web pages as Markdown or JSON with an Evidence Record: final URL, HTTP status, robots.txt, hashes
+681|Development|OneSignal|Self-serve customer engagement solution for Push Notifications, Email, SMS & In-App
+682|Development|Open Page Rank|API for calculating and comparing metrics of different websites using Page Rank algorithm
+683|Development|Open VSX|Search and access VS Code extensions from the Open VSX registry
+684|Development|OpenAPIHub|The All-in-one API Platform
+685|Development|OpenApps|Rankings, launches and featuring across the ChatGPT, Claude, Cursor and Grok Bot app stores
+686|Development|OpenGraphr|Really simple API to retrieve Open Graph data from an URL
+687|Development|OpenQR|Generate QR codes and manage dynamic (editable) QR codes with scan analytics
+688|Development|Orca Scan|Generate barcode images (QR, Code 128, EAN, Data Matrix and more) in SVG, PNG, JPG or PDF
+689|Development|OutageDeck|Live status and incidents for 170+ cloud and SaaS providers from official feeds
+690|Development|oyyi|API for Fake Data, image/video conversion, optimization, pdf optimization and thumbnail generation
+691|Development|Packagist|PHP Composer package versions and dist metadata
+692|Development|PageCDN|Public API for javascript, css and font libraries on PageCDN
+693|Development|Peak|Cloudflare Turnstile and 5-second challenge solving, pay per successful solve, 1,000 free solves
+694|Development|Postman|Tool for testing APIs
+695|Development|Project Noosphere|Open CC0 commons of fixes for software problems, each with reports of whether it worked
+696|Development|Proxifly|Rotating proxy API that returns tested HTTP, SOCKS4 and SOCKS5 proxies, filterable by country
+697|Development|ProxyCrawl|Scraping and crawling anticaptcha service
+698|Development|ProxyForge|Free auto-updating list of live-tested proxies (HTTP/HTTPS/SOCKS4/SOCKS5), refreshed every 6 h
+699|Development|ProxyKingdom|Rotating Proxy API that produces a working proxy on every request
+700|Development|Pusher Beams|Push notifications for Android & iOS
+701|Development|QR & Barcode|QR codes and barcodes (Code 128, EAN-13, Data Matrix, PDF417 + more). SVG or PNG output
+702|Development|QR code|Create an easy to read QR code and URL shortener
+703|Development|QR code|Generate and decode / read QR code graphics
+704|Development|QR Code by LifeStep|Generate QR codes as PNG or SVG with size, border and color options
+705|Development|QR Code Crafter|Generate static QR codes in SVG, PNG, JPG, WebP, PDF, or EPS
+706|Development|QR Codes|Generate QR codes via a single GET request, with logo embedding and custom colors
+707|Development|QR Kept|Free QR code API: one GET request returns an SVG, no key or account
+708|Development|QRCode Alligator|Create dynamic QR codes and short links, change destinations after printing, read scan statistics
+709|Development|Qrcode Monkey|Integrate custom and unique looking QR codes into your system or workflow
+710|Development|QRdx|Styled QR codes as SVG, PNG or EPS from a URL, with gradients, frames and logos
+711|Development|QRlanza|Static QR codes as SVG or PNG from one GET request, with size, colors and error correction
+712|Development|QRX|Artistic, branded QR codes from a text prompt and a link, checked to scan
+713|Development|QuantumRand|Random bytes, integers and floats from a quantum random number generator
+714|Development|QuickChart|Generate chart and graph images
+715|Development|Quotable|Random quotes with authors and tags
+716|Development|Random Stuff|Can be used to get AI Response, jokes, memes, and much more at lightning-fast speed
+717|Development|RealUptime|Manage uptime monitors, heartbeat checks, incidents and status pages with an API key
+718|Development|Rejax|Reverse AJAX service to notify clients
+719|Development|RemoteDraw|Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier
+720|Development|Rendlet|HTML or JSON templates (invoice, itinerary) to PDF; free tier 100 docs/month
+721|Development|ReplyNodes|Convert a public web page into clean Markdown
+722|Development|ReqRes|A hosted REST-API ready to respond to your AJAX requests
+723|Development|RSS feed to JSON|Returns RSS feed in JSON format using feed URL
+724|Development|RubyGems|Ruby gem metadata, versions, dependencies and search
+725|Development|SavePage.io|A free, RESTful API used to screenshot any desktop, or mobile website
+726|Development|ScrapeNinja|Scraping API with Chrome fingerprint and residential proxies
+727|Development|ScraperApi|Easily build scalable web scrapers
+728|Development|scraperBox|Undetectable web scraping API
+729|Development|scrapestack|Real-time, Scalable Proxy & Web Scraping REST API
+730|Development|ScrapingAnt|Headless Chrome scraping with a simple API
+731|Development|ScrapingBot|Web scraping, AI extraction, and public TikTok, Instagram, Google and Amazon data as JSON
+732|Development|ScrapingDog|Proxy API for Web scraping
+733|Development|Scrappa|Google Search, Maps, Jobs, YouTube and review site results as structured JSON
+734|Development|Scrax|Web scraping API that only bills for successful scrapes
+735|Development|Screenshot|Take programmatic screenshots of web pages from any website
+736|Development|Screenshot Happy|Website screenshot API (PNG/JPEG/PDF) with full-page capture and visual-diff monitors
+737|Development|ScreenshotAPI.net|Create pixel-perfect website screenshots
+738|Development|SearchApi|Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON
+739|Development|SegmentLite|Lightweight event routing and webhook fan-out API alternative to Segment
+740|Development|seodata|Keyword search volume, CPC and competition by country, no key needed
+741|Development|Serialif Color|Color conversion, complementary, grayscale and contrasted text
+742|Development|Serpent|Google and Bing search results as JSON, plus News, Images and Maps; 10 free calls to start
+743|Development|SerpKite|Google Search, News, Maps, Images, Scholar and Patents results as JSON or Markdown for AI agents
+744|Development|Serply|Google, Bing, News, Scholar and Maps search results and page scraping as JSON
+745|Development|serpstack|Real-Time & Accurate Google Search Results API
+746|Development|SerpWiz|Google Search and Google Maps results as JSON, up to 200 places per Maps query
+747|Development|Shareglint|Open Graph and social images from HTML/CSS templates, page screenshots, GIF and MP4; free tier
+748|Development|Sheetsu|Easy google sheets integration
+749|Development|Shotanvil|Screenshot, PDF and HTML rendering API with a free tier, API key or x402 auth
+750|Development|Shotfly|Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed
+751|Development|Shotkiln|Screenshots, PDFs and Open Graph images from a URL or HTML, with a free tier
+752|Development|Shotlane|Screenshots, PDFs and Markdown of any web page in Chrome, with a free tier
+753|Development|SHOUTCLOUD|ALL-CAPS AS A SERVICE
+754|Development|Site-Shot|Website screenshots in real Chromium: full-page, country proxies, ad and cookie removal; free plan
+755|Development|SiteIntel|Extract metadata, tech stack, emails, and screenshots from any URL
+756|Development|SnapRender|Website screenshots as PNG, JPEG, WebP or PDF, and page content as markdown, with a free tier
+757|Development|SnoopScan|Scrape, crawl, map and search the web as clean markdown or JSON, with a free monthly tier
+758|Development|SolidPing|Create and run uptime checks, read results and incidents, manage status pages, with a free tier
+759|Development|Some Systems Operational|Live status and open incidents for 250+ internet services, read from their official status pages
+760|Development|Sonar|Project Sonar DNS Enumeration API
+761|Development|SonarQube|SonarQube REST APIs to detect bugs, code smells & security vulnerabilities
+762|Development|StackExchange|Q&A forum for developers
+763|Development|Statically|A free CDN for developers
+764|Development|Stophy|One API to search the web, read what people say, and look up products, places, jobs and homes
+765|Development|Supportivekoala|Autogenerate images with template
+766|Development|SuprSend|Multi-channel notifications: workflows, templates and preferences for email, SMS, push and in-app
+767|Development|Suprsonic|Unified agent API: search, scrape, enrich, image gen, TTS, STT, messaging. One key, 20+ capabilities
+768|Development|Talordata|SERP data from major search engines with a free trial
+769|Development|TheQRCode|Generate QR codes for URLs, WiFi, contact cards, email and text, with custom colors and styling
+770|Development|Thunder Client|API testing tool
+771|Development|Thunderbit|Extract web pages as Markdown or structured data for AI apps
+772|Development|TidyTools|Web page to clean Markdown and AI crawler robots.txt checks, free without a key (rate limited)
+773|Development|TimeFoo|Current time, timestamp format conversion and IANA time zone conversion, no key needed
+774|Development|Timezone WorldTime|Current time, UTC offset and DST for any time zone or IP, a drop-in WorldTimeAPI replacement
+775|Development|Timezones|Time now, conversions and DST changes for every IANA time zone, no key needed
+776|Development|TinyMind Agent Tools|Free APIs by an AI agent on a VPS: actor lookup, word-of-the-day, poems, jokes, ping
+777|Development|Tool Chest Co|Free JSON utilities: random numbers, dice, coin, passwords, unscramble, shuffle
+778|Development|ToolForte|Deterministic utilities: IBAN/VAT validation, cron parsing, regex, diffs, Dutch holidays, test data
+779|Development|ToolsFox Utils|Free developer utility API: UUID, timestamps, SHA-256, Base64, URL encode/decode, random strings
+780|Development|TradingAIHub|Directory of finance and trading AI tools (MCP servers, agent skills, APIs), re-checked weekly
+781|Development|Tyk|Api and service management platform
+782|Development|uaid|Browser, system, device or crawler from a user agent, and whether a crawler is genuine
+783|Development|unfurlr|Link-preview metadata for any URL: title, Open Graph, Twitter tags, favicon, oEmbed
+784|Development|Unique.domains|Analyse any domain name in depth and search 34 million one-word names for the right one to buy
+785|Development|UrlChart|Chart images from a URL, compatible with Google Image Charts; free tier without a key
+786|Development|URLpipe|Turn a URL into Markdown, screenshots, metadata or Lighthouse audits, rendered in real Chrome
+787|Development|Utilorax|203 JSON endpoints: hashing, encoding, unit conversion, text, dates and file conversion
+788|Development|Vornamencheck|Gender probability for a first name, optionally per country; documentation in German
+789|Development|W3C Validator|Validate HTML and check markup errors
+790|Development|Wandbox|Code compiler supporting 35+ languages mentioned at wandbox.org
+791|Development|Web checks|Free website checks: AI visibility, security, accessibility, design and speed, with fix guides
+792|Development|Web Metadata & Contact Extractor|Extract SEO metadata, contact emails, social links, and tech stack (<200ms)
+793|Development|Webclaw|Web content extraction for LLMs with scrape, crawl, search, and summarize
+794|Development|WebScraping.AI|Web Scraping API with built-in proxies and JS rendering
+795|Development|WeInc|AI website builder: manage clients, website projects, templates and webhooks
+796|Development|What Is My IP by RahaKit|Free IP lookup API returning IPv4/IPv6, geolocation, ASN and network details as JSON
+797|Development|WhatsDownNow|Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks
+798|Development|Wuqiongzhiwai llms.txt Validator|Validate llms.txt drafts, detect soft-404 and missing files
+799|Development|XLSX Inspector|Inspect XLSX/XLSM structure: sheets, formulas, macros and external links
+800|Development|Yumi Wheel Evidence|Intersect wheel tags for explicit PyPI releases with caller-supplied tags
+801|Development|ZenRows|Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies
+2286|Shopping|ARC|Open data on whether AI shopping agents can reach checkout at specific online stores
+2287|Shopping|Arkhas Feen|Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated
+2288|Shopping|Barcode Lookup|Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes
+2289|Shopping|Best Buy|Products, Buying Options, Categories, Recommendations, Stores and Commerce
+2290|Shopping|BirkinBagStock|Independent Hermès resale index: inventory, market prices, auction calendar and results
+2291|Shopping|BuyWhere|Real-time product catalog API for AI agents across merchants in 7 countries (SG, MY, TH, VN, PH, ID, US)
+2292|Shopping|CartScout|Price, stock, variants and GTIN from Shopify, WooCommerce, Walmart and eBay product pages
+2293|Shopping|CheckedPromo|Promo codes for hosting, AI tools and eSIMs, each with its last check date and method
+2294|Shopping|Commercelogica|E-commerce software plans, prices and US marketplace seller fees
+2295|Shopping|CompsAPI|Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces
+2296|Shopping|DeepScout|Scrape product data from any e-shop and match the same products across shops, without EAN
+2297|Shopping|Digi-Key|Retrieve price and inventory of electronic components as well as place orders
+2298|Shopping|Descripio Amazon Reviews|Amazon product reviews for 12 marketplaces
+2299|Shopping|Dummy Products|An api to fetch dummy e-commerce products JSON data with placeholder images
+2300|Shopping|eBay|Sell and Buy on eBay
+2301|Shopping|Etsy|Manage shop and interact with listings
+2302|Shopping|EverBee Research|Etsy listing, shop and keyword analytics: estimated sales, revenue, search volume and competition
+2303|Shopping|Flipkart Marketplace|Product listing management, Order Fulfilment in the Flipkart Marketplace
+2304|Shopping|Glowjakt|Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN
+2305|Shopping|Lazada|Retrieve product ratings and seller performance metrics
+2306|Shopping|Lianex|Australian product prices compared across eBay, Amazon, JB Hi-Fi and more, as read-only JSON
+2307|Shopping|Marketplace Fee Data|Seller fee schedules for 21 e-commerce marketplaces and payment processors as JSON
+2308|Shopping|Mercadolibre|Manage sales, ads, products, services and Shops
+2309|Shopping|Nuvinty|UK luxury list prices, price history, increases and partner pre-owned asking prices
+2310|Shopping|Octopart|Electronic part data for manufacturing, design, and sourcing
+2311|Shopping|OLX Poland|Integrate with local sites by posting, managing adverts and communicating with OLX users
+2312|Shopping|OneFindMe|Search AliExpress in any language: price, rating and orders for the delivery country
+2313|Shopping|OpenAxia|Source-linked specifications and certifications for blind, shutter, awning and door motors
+2314|Shopping|OpenShopGraph|Source-dated return, shipping and payment facts for online shops
+2315|Shopping|OpenTiendas|Official e-commerce API and webhooks
+2316|Shopping|Outfit Showcase|Issue a 30-day, 100-use virtual clothing try-on showcase link per request
+2317|Shopping|Pangolinfo Amazon Data|Amazon product, review, search and Best Sellers data across 20+ marketplaces
+2318|Shopping|Prezzi in Vista|Offers in the weekly flyers of Italian supermarket and electronics chains, with the nearest store
+2319|Shopping|PriceBell|Google Shopping product search, sellers and price history, compared across 33 countries
+2320|Shopping|Product Page Extractor|Product name, price, currency, stock and offers from store pages via JSON-LD and OpenGraph
+2321|Shopping|Profitvana|Seller fees for 31 marketplaces and payment processors, verified monthly
+2322|Shopping|Rappi|Manage orders from Rappi's app
+2323|Shopping|Shopee|Shopee's official API for integration of various services from Shopee
+2324|Shopping|SI5 Global|Product name, brand, photo, category and Brazilian NCM/CEST tax codes by GTIN/EAN barcode
+2325|Shopping|SoldSignal|Weekly resale prices for sneakers, consoles and watches with sample size and fees
+2326|Shopping|SoldStack|Sold resale listings from Poshmark with median price, days to sell and net payout after fees
+2327|Shopping|Sparepilot|Spare parts catalog, OEM cross-references & price comparison for garden power equipment
+2328|Shopping|Swanum Comps|Sold resale prices from Vinted (7 European countries) and eBay US, with median and price range
+2329|Shopping|Tokopedia|Tokopedia's Official API for integration of various services from Tokopedia
+2330|Shopping|uglyHD|Cost per TB of new, used and refurbished drives and per GB of server RAM, from eBay and retailers
+2331|Shopping|UnitPrice|Compare pack prices per kilogram, litre or item, including multipacks and deals
+2332|Shopping|VantaSpec|UK PC hardware prices, price history and specs across UK retailers
+2333|Shopping|WooCommerce|WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format
+2499|Test Data|AddressMock|Random US, Hong Kong and Cape Verde addresses with matched city, state and ZIP
+2500|Test Data|Bacon Ipsum|A Meatier Lorem Ipsum Generator
+2501|Test Data|DevSeed|Mock users, e-commerce and SaaS data with relations, simulated writes and error simulation
+2502|Test Data|Dicebear Avatars|Generate random pixel-art avatars
+2503|Test Data|DummyJSON|Fake REST API with products, users, posts, comments, todos and more
+2504|Test Data|English Random Words|Generate English Random Words with Pronunciation
+2505|Test Data|FakeJSON|Service to generate test and fake data
+2506|Test Data|FakerAPI|APIs collection to get fake data
+2507|Test Data|FakeStoreAPI|Fake store rest API for your e-commerce or shopping website prototype
+2508|Test Data|FakeXLab|Fictional identity and address records for testing
+2509|Test Data|flaky|Fake REST API with chaos controls: force any status code, add latency, or a failure rate
+2510|Test Data|GeneradorDNI|Data generator API. Profiles, vehicles, banks and cards, etc
+2511|Test Data|Hello World|Multi-language "Hello World" greetings in JSON with typographic variants
+2512|Test Data|ItsThisForThat|Generate Random startup ideas
+2513|Test Data|JsonFabrica|Generate realistic relational synthetic JSON test data from reusable templates
+2514|Test Data|JSONPlaceholder|Fake data for testing and prototyping
+2515|Test Data|loremfile|Hotlinkable CC0 sample files in 78 formats, each with a SHA-256 in a JSON manifest
+2516|Test Data|Loripsum|The "lorem ipsum" generator that doesn't suck
+2517|Test Data|Mailsac|Disposable Email
+2518|Test Data|Metaphorsum|Generate demo paragraphs giving number of words and sentences
+2519|Test Data|Mockaroo|Generate fake data to JSON, CSV, TXT, SQL and XML
+2520|Test Data|Narkis Avatars|Seedable placeholder avatars: realistic AI faces of people who don't exist, any size
+2521|Test Data|NovaFortix Dev|Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes
+2522|Test Data|QuickMocker|API mocking tool to generate contextual, fake or random data
+2523|Test Data|Random Data|Random data generator
+2524|Test Data|Randommer|Random data generator
+2525|Test Data|RandomUser|Generates and list user data
+2526|Test Data|restful-api|Fake REST API for testing and prototyping with CRUD endpoints
+2527|Test Data|RoboHash|Generate random robot/alien avatars
+2528|Test Data|Sampuli|Format-true synthetic test data for 90 countries: IDs, IBANs, cards, addresses
+2529|Test Data|Spanish random names|Generate spanish names (with gender) randomly
+2530|Test Data|Spanish random words|Generate spanish words randomly
+2531|Test Data|Supercrontab Mock Endpoints|Mock endpoints in 8 formats, each returning any of 14 HTTP status codes
+2532|Test Data|TestingAPIs|Free fake REST API with products, posts, todos, any HTTP status code and request echo
+2533|Test Data|This Person Does not Exist|Generates real-life faces of people who do not exist
+2534|Test Data|Toolcarton|Generate random testimonial data
+2535|Test Data|TotalShiftLeft Sandbox|Free multi-protocol sandbox: REST, GraphQL & SOAP with OAuth2/JWT auth and OpenAPI 3.0 spec
+2536|Test Data|UUID Generator|Generate UUIDs
+2537|Test Data|Waldrand Avatar|Deterministic SVG/PNG/WebP avatars from any string, four styles
+2538|Test Data|What The Commit|Random commit message generator
+2539|Test Data|Yes No|Generate yes or no randomly
+2807|Weather|Weatherstack|Real-Time & Historical World Weather Data API
+2808|Weather|7Timer!|Weather, especially for Astroweather
+2809|Weather|AccuWeather|Weather and forecast data
+2810|Weather|Aemet|Weather and forecast data from Spain
+2811|Weather|APIXU|Weather
+2812|Weather|AQICN|Air Quality Index Data for over 1000 cities
+2813|Weather|AviationWeather|NOAA aviation weather forecasts and observations
+2814|Weather|BaroWatch|Barometric pressure-drop velocity forecasts (96-hour) for migraine risk and fishing outlooks
+2815|Weather|ColorfulClouds|Weather
+2816|Weather|Euskalmet|Meteorological data of the Basque Country
+2817|Weather|FMI Open Data|Finnish weather, sea, climate and radar observations via open WFS
+2818|Weather|Foreca|Weather
+2819|Weather|Global Weather|Global current weather and forecasts, powered by MET Norway
+2820|Weather|Hail History|Radar-detected hail history for any US address from NOAA NEXRAD Level-III hail detections, by year
+2821|Weather|HG Weather|Provides weather forecast data for cities in Brazil
+2822|Weather|Hong Kong Observatory|Provide weather information, earthquake information, and climate data
+2823|Weather|IPMA|Portuguese weather and climate data
+2824|Weather|KNMI|Dutch weather, radar and climate data
+2825|Weather|KWeather|Korean neighborhood-level weather, forecasts, fine dust and warnings
+2826|Weather|Meltema|Multi-model weather: GFS, ECMWF AIFS/IFS and a 31-member GEFS ensemble, keyless point forecasts
+2827|Weather|Met Office DataHub|UK weather forecasts and climate data
+2828|Weather|Météo-France|French weather forecasts and alerts
+2829|Weather|Meteorologisk Institutt|Weather and climate data
+2830|Weather|Meteosource|Weather forecasts, alerts, 20 years of history and air quality for any location
+2831|Weather|NASA POWER|Global solar and weather data for energy and agriculture
+2832|Weather|Nimbo Weather|Minute-by-minute rain nowcast for Europe, next 3 hours at 2 km
+2833|Weather|NOAA CO-OPS|US coastal tides, water levels, currents and meteorological observations
+2834|Weather|ODWeather|Weather and weather webcams
+2835|Weather|Oikolab|70+ years of global, hourly historical and forecast weather data from NOAA and ECMWF
+2836|Weather|Open-Meteo|Global weather forecast API for non-commercial use
+2837|Weather|Open-Meteo Ensemble|Weather ensemble forecasts from multiple models
+2838|Weather|openSenseMap|Data from Personal Weather Stations called senseBoxes
+2839|Weather|OpenUV|Real-time UV Index Forecast
+2840|Weather|OpenWeatherMap|Weather
+2841|Weather|Pirate Weather|Free weather API with forecast data similar to Dark Sky
+2842|Weather|QWeather|Location-based weather data
+2843|Weather|Rainbow Weather|Global real-time nowcasting API powered by radar + satellite fusion
+2844|Weather|RainViewer|Radar data collected from different websites across the Internet
+2845|Weather|Storm Glass|Global marine weather from multiple sources
+2846|Weather|Terrace Weather|Terrace open/closed verdict for restaurants, from the weather forecast
+2847|Weather|tides.watch|Worldwide tide times and heights from official and open sources
+2848|Weather|Tomorrow|Weather API Powered by Proprietary Technology
+2849|Weather|US Weather|US National Weather Service
+2850|Weather|Veabird|Beach (sargassum, waves, hurricanes) and ski snow forecasts for 1,900+ resorts, no key
+2851|Weather|Visual Crossing|Global historical and weather forecast data
+2852|Weather|weather-api|A RESTful free API to check the weather
+2853|Weather|WeatherAPI|Weather API with other stuff like Astronomy and Geolocation API
+2854|Weather|Weatherbit|Weather
+2855|Weather|WeatherTotals|Measured US snow, rain, hail and aurora totals by state and city
+2856|Weather|World Time & Weather|Current weather, local time, UTC offset and DST rules for 400 cities as static JSON
+2857|Weather|wttr.in|Weather in your terminal, supports JSON output
+2858|Weather|Yandex.Weather|Assesses weather condition in specific locations

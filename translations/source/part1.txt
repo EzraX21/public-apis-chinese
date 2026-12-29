@@ -1,0 +1,459 @@
+0|Animals|Axolotl|Collection of axolotl pictures and facts
+1|Animals|Breed Health Score|Dog breed health scores, median lifespans and conditions
+2|Animals|Cat Facts|Daily cat facts
+3|Animals|Cat Facts|Random cat facts
+4|Animals|Cats|Pictures of cats from Tumblr
+5|Animals|Dog Facts|Random dog facts
+6|Animals|Dog Facts|Random facts of Dogs
+7|Animals|Dog Image|AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key
+8|Animals|Dogs|Based on the Stanford Dogs Dataset
+9|Animals|eBird|Retrieve recent or notable birding observations within a region
+10|Animals|FishWatch|Information and pictures about individual fish species
+11|Animals|HTTP Cat|Cat for every HTTP Status
+12|Animals|HTTP Dog|Dogs for every HTTP response status code
+13|Animals|Iiinu Dog Breeds|Data on 1,000+ dog breeds in English and Japanese, via GraphQL
+14|Animals|IUCN|IUCN Red List of Threatened Species
+15|Animals|MeowFacts|Get random cat facts
+16|Animals|Movebank|Movement and Migration data of animals
+17|Animals|Pet Import Guide|Pet import rules for 350 routes, checked against official sources
+18|Animals|Petlium|Animal species, breeds, coat colors and scientific names in multiple languages
+19|Animals|PlaceBear|Placeholder bear pictures
+20|Animals|PlaceDog|Placeholder Dog pictures
+21|Animals|RandomDog|Random pictures of dogs
+22|Animals|RandomDuck|Random pictures of ducks
+23|Animals|RandomFox|Random pictures of foxes
+24|Animals|RescueGroups|Adoption
+25|Animals|Shibe.Online|Random pictures of Shiba Inu, cats or birds
+26|Animals|The Dog|A public service all about Dogs, free to use when making your fancy new App, Website or Service
+27|Animals|xeno-canto|Bird recordings
+318|Continuous Integration|Azure DevOps Health|Resource health helps you diagnose and get support when an Azure issue impacts your resources
+319|Continuous Integration|Bitrise|Build tool and processes integrations to create efficient development pipelines
+320|Continuous Integration|Buddy|The fastest continuous integration and continuous delivery platform
+321|Continuous Integration|CircleCI|Automate the software development process using continuous integration and continuous delivery
+322|Continuous Integration|Codeship|Codeship is a Continuous Integration Platform in the cloud
+323|Continuous Integration|Travis CI|Sync your GitHub projects with Travis CI to test your code in minutes
+324|Cryptocurrency|Coinlayer|Real-time Crypto Currency Exchange Rates
+325|Cryptocurrency|0x|API for querying token and pool stats across various liquidity pools
+326|Cryptocurrency|1inch|API for querying decentralize exchange
+327|Cryptocurrency|Alchemy Ethereum|Ethereum Node-as-a-Service Provider
+328|Cryptocurrency|Alpha (Mossland)|Korean crypto channel stance + RAG Q&A + canonical entity/topic/event store
+329|Cryptocurrency|AlphaGrowth|Crypto project metrics, community growth, funding rounds, investors, chains, fees and DAO treasuries
+330|Cryptocurrency|BaniPool|Multichain DEX liquidity pools (Uniswap, Aerodrome, Orca, Raydium) with TVL, volume and fee APR
+331|Cryptocurrency|Binance|Exchange for Trading Cryptocurrencies based in China
+332|Cryptocurrency|Bitcambio|Get the list of all traded assets in the exchange
+333|Cryptocurrency|BitcoinAverage|Digital Asset Price Data for the blockchain industry
+334|Cryptocurrency|BitcoinCharts|Financial and Technical Data related to the Bitcoin Network
+335|Cryptocurrency|Bitcoin Halving|Halving era, block reward, and schedule arithmetic for any Bitcoin block height
+336|Cryptocurrency|Bitcoin Holding Difficulty|Live 0-100 score of how hard it is to hold bitcoin, from 22 on-chain and market factors
+337|Cryptocurrency|BitcoinYield|Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer
+338|Cryptocurrency|Bitculator|Crypto prices, OHLCV history, sentiment, technical indicators, exchanges and liquidations
+339|Cryptocurrency|Bitfinex|Cryptocurrency Trading Platform
+340|Cryptocurrency|BitPanda|Cryptocurrency Information
+341|Cryptocurrency|Bitmex|Real-Time Cryptocurrency derivatives trading platform based in Hong Kong
+342|Cryptocurrency|Bitpont Public Market Data|DeFi lending reserves, yield maturities and perpetual markets across blockchains
+343|Cryptocurrency|Bittrex|Next Generation Crypto Trading Platform
+344|Cryptocurrency|Block|Bitcoin Payment, Wallet & Transaction Data
+345|Cryptocurrency|BlazePhoenix|On-chain DEX aggregator quotes and route execution data
+346|Cryptocurrency|bilbop|Solana USDC x402 pay-per-call tools for agents: SPL mint info, token brief, text summarize, Piper TTS, brand feedback
+347|Cryptocurrency|Block Lottos|On-chain lottery, draw history, jackpot and advertising endpoints
+348|Cryptocurrency|Blockchain|Bitcoin Payment, Wallet & Transaction Data
+349|Cryptocurrency|blockfrost Cardano|Interaction with the Cardano mainnet and several testnets
+350|Cryptocurrency|Brave NewCoin|Real-time and historic crypto data from more than 200+ exchanges
+351|Cryptocurrency|BTCGlobe|Bitcoin height, fees, mempool and peer data served live from two self-hosted nodes
+352|Cryptocurrency|BTCMox|Bitcoin fee estimates, order book slippage and perpetual funding calculations
+353|Cryptocurrency|btcnode.uk|Bitcoin blockchain data, fees, mempool, SEC insider trades, Reddit sentiment. x402 micropayments for paid endpoints.
+354|Cryptocurrency|BtcTurk|Real-time cryptocurrency data, graphs and API that allows buy&sell
+355|Cryptocurrency|Bybit|Cryptocurrency data feed and algorithmic trading
+356|Cryptocurrency|CapTicker|Crypto prices from 13 exchanges, why coins moved, whale positions, liquidation levels, ETF flows
+357|Cryptocurrency|ChainK9|Honeypot and hidden-tax checks for BSC, Ethereum, Base and Arc tokens; free verdict endpoint, no key
+358|Cryptocurrency|CoinAPI|All Currency Exchanges integrate under a single api
+359|Cryptocurrency|Coinbase|Bitcoin, Bitcoin Cash, Litecoin and Ethereum Prices
+360|Cryptocurrency|Coinbase Pro|Cryptocurrency Trading Platform
+361|Cryptocurrency|Coinbell|Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers
+362|Cryptocurrency|CoinCap|Real time Cryptocurrency prices through a RESTful API
+363|Cryptocurrency|CoinDCX|Cryptocurrency Trading Platform
+364|Cryptocurrency|CoinGecko|Cryptocurrency Price, Market, and Developer/Social Data
+365|Cryptocurrency|Coinigy|Interacting with Coinigy Accounts and Exchange Directly
+366|Cryptocurrency|Coinlib|Crypto Currency Prices
+367|Cryptocurrency|CoinLobster|Live executed whale trades across 15 exchanges and on-chain DEX with an unusualness radar
+368|Cryptocurrency|Coinlore|Cryptocurrencies prices, volume and more
+369|Cryptocurrency|CoinMarketCap|Cryptocurrencies Prices
+370|Cryptocurrency|Coinmico|Crypto prices, volume and liquidity measured from real trades on 50+ exchanges and DEXs
+371|Cryptocurrency|CoinNudge|Current crypto market breadth, funding and open-interest research datasets
+372|Cryptocurrency|Coinpaprika|Cryptocurrencies prices, volume and more
+373|Cryptocurrency|CoinRanking|Live Cryptocurrency data
+374|Cryptocurrency|Coinremitter|Cryptocurrencies Payment & Prices
+375|Cryptocurrency|CoinStats|Crypto prices, market data, wallet balances and news
+376|Cryptocurrency|CoinXview|Real-time crypto prices aggregated from 22 exchanges, OHLC, market stats, Fear & Greed
+377|Cryptocurrency|CorpStacking|Corporate, government and ETF Bitcoin, Ethereum and Solana treasury disclosures
+378|Cryptocurrency|Cosmos Pay|Stablecoin payment links, checkout and swaps on Stellar, Solana and Monad
+379|Cryptocurrency|CryptAPI|Cryptocurrency Payment Processor
+380|Cryptocurrency|CryptingUp|Cryptocurrency data
+381|Cryptocurrency|Crypto Cycle Index|Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON
+382|Cryptocurrency|Crypto Papi|Crypto prices since 2011 in 170+ fiat currencies at central-bank rates, with OHLCV and conversion
+383|Cryptocurrency|Crypto Vision|Free crypto news aggregator with market context, JSON REST and RSS
+384|Cryptocurrency|CryptoCompare|Cryptocurrencies Comparison
+385|Cryptocurrency|CryptoDataAPI|Prices, derivatives, funding, liquidations, Hyperliquid, ETF flows, volatility index and regimes
+386|Cryptocurrency|CryptoKeyhole|On-chain and market metrics for Bitcoin, Ethereum and more, computed from self-hosted nodes
+387|Cryptocurrency|CryptoMarket|Cryptocurrencies Trading platform
+388|Cryptocurrency|Cryptonator|Cryptocurrencies Exchange Rates
+389|Cryptocurrency|CurveCheck|Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge
+390|Cryptocurrency|Deep Blue Alpha|Real-time Ethereum whale wallet tracking, DEX trades, net flow, and conviction scoring
+391|Cryptocurrency|DefiLlama|Open and transparent DeFi data, TVL, coin prices, volumes, and yields
+392|Cryptocurrency|Degenscan Intel|Hyperliquid funding on every dex (HIP-3 incl.), cross-dex spreads, event feed; free trial key
+393|Cryptocurrency|Dudelytics|Productive crypto indices, daily benchmarks, sector indices and market-stress data
+394|Cryptocurrency|dYdX|Decentralized cryptocurrency exchange
+395|Cryptocurrency|Ethplorer|Ethereum tokens, balances, addresses, history of transactions, contracts, and custom structures
+396|Cryptocurrency|EXMO|Cryptocurrencies exchange based in UK
+397|Cryptocurrency|FraudCoins|On-chain top-10 holder concentration and contract permissions for crypto tokens
+398|Cryptocurrency|Gasrent|TRON energy and bandwidth rental aggregator with public price and health endpoints
+399|Cryptocurrency|Gateio|API provides spot, margin and futures trading operations
+400|Cryptocurrency|Gemini|Cryptocurrencies Exchange
+401|Cryptocurrency|Hirak Exchange Rates|Exchange rates between 162 currency & 300 crypto currency update each 5 min, accurate, no limits
+402|Cryptocurrency|HostDeFi|Free A+–F token-safety grades across Solana and EVM chains
+403|Cryptocurrency|Huobi|Seychelles based cryptocurrency exchange
+404|Cryptocurrency|Hyperliquid Market Data|Hyperliquid open interest, funding and cross-venue predicted rates per coin
+405|Cryptocurrency|icy.tools|GraphQL based NFT API
+406|Cryptocurrency|Indodax|Trade your Bitcoin and other assets with rupiah
+407|Cryptocurrency|INFURA Ethereum|Interaction with the Ethereum mainnet and several testnets
+408|Cryptocurrency|Ironflow|Hyperliquid trades, liquidations, candles, funding and wallet data, plus SQL; no key to start
+409|Cryptocurrency|IsMarketUp Climate|Daily crypto market index from -4 to +4, with full history in JSON and CSV
+410|Cryptocurrency|Kraken|Cryptocurrencies Exchange
+411|Cryptocurrency|KuCoin|Cryptocurrency Trading Platform
+412|Cryptocurrency|Leverage Ceiling|Daily highest leverage that 99% of real entries survived, 12 coins
+413|Cryptocurrency|Localbitcoins|P2P platform to buy and sell Bitcoins
+414|Cryptocurrency|Lucyd|Bitcoin Up/Down prediction markets on testnet: markets, trades, positions, order books
+415|Cryptocurrency|MadeOnSol|Real-time Solana & Robinhood Chain KOL trades, deployer reputation, and DEX activity
+416|Cryptocurrency|MarginPad|Crypto futures prices, candles, funding, open interest, long/short and liquidations, 9 exchanges
+417|Cryptocurrency|Mempool|Bitcoin API Service focusing on the transaction fee
+418|Cryptocurrency|MercadoBitcoin|Brazilian Cryptocurrency Information
+419|Cryptocurrency|Messari|Provides API endpoints for thousands of crypto assets
+420|Cryptocurrency|Mexc|Cryptocurrency info, place order
+421|Cryptocurrency|MintMe|Crypto exchange and token creator: open market summary, ticker, order book and trades
+422|Cryptocurrency|monerometrics|Reorg-aware Monero (XMR) network metrics, mining-pool centralization and chain reorganizations
+423|Cryptocurrency|MyCryptoSignal|Crypto market data: daily direction signals, prices, on-chain and news snapshots
+424|Cryptocurrency|Nansen|Labeled wallets, Smart Money flows, token holders and flows, wallet PnL, perps and Polymarket data
+425|Cryptocurrency|Nexchange|Automated cryptocurrency exchange service
+426|Cryptocurrency|Nomics|Historical and realtime cryptocurrency prices and market data
+427|Cryptocurrency|NovaDax|NovaDAX API to access all market data, trading management endpoints
+428|Cryptocurrency|OKEx|Cryptocurrency exchange based in Seychelles
+429|Cryptocurrency|OptimistFi Perps|Funding, open interest, prices and leverage caps for perps on 40+ venues, in one schema
+430|Cryptocurrency|Paribu|Turkish cryptocurrency exchange with real-time market data, trading and WebSocket streams
+431|Cryptocurrency|PerpGuard|Hyperliquid open interest near its liquidation price, by asset, with sample coverage
+432|Cryptocurrency|Poloniex|US based digital asset exchange
+433|Cryptocurrency|PumpFunData|Historical Pump.fun and PumpSwap AMM swap data as hourly Parquet files
+434|Cryptocurrency|Shumi|Crypto market data: prices, trends, funding rates, sentiment, narratives and market regime
+435|Cryptocurrency|Slay Money|Polymarket and Hyperliquid HIP-4 prediction markets: search, quotes across both books, trading
+436|Cryptocurrency|SleuthXBT|Onchain answers in plain English: token safety, wallet funding trails, Hyperliquid positions
+437|Cryptocurrency|SoChain|Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees
+438|Cryptocurrency|SODAX|Cross-network swap quotes and intents across 20+ networks, plus token, price and intent data
+439|Cryptocurrency|Solana JSON RPC|Provides various endpoints to interact with the Solana Blockchain
+440|Cryptocurrency|SoloLuck|Bitcoin solo mining pool stats, per-address miner stats and an open dataset of solo-mined blocks
+441|Cryptocurrency|SomeNano|Free public Nano (XNO) node RPC: account balances, history, blocks and network status
+442|Cryptocurrency|Strata Solana Token Safety|Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token
+443|Cryptocurrency|Swiftedge|Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets
+444|Cryptocurrency|Technical Analysis|Cryptocurrency prices and technical analysis
+445|Cryptocurrency|The Coin Analysis|Live and historical cryptocurrency prices, market caps, volatility and drawdown
+446|Cryptocurrency|The River|Tokenized US stock prices across issuers on Base and Robinhood Chain, plus unsigned trade builds
+447|Cryptocurrency|TraderMarketCap|Prices, market caps and volume for 600+ coins, each market with its public source URL
+448|Cryptocurrency|TronEnergyFrog|TRON Energy rental prices with 7-day history and the TRX burn they replace
+449|Cryptocurrency|TronOrb|TRON data: USDT TRC-20 fees, address checks, Tether freezes, dApp and exchange rankings
+450|Cryptocurrency|VALR|Cryptocurrency Exchange based in South Africa
+451|Cryptocurrency|VaultX|Token scam/rug risk checks, whale trades, exchange rates for 3,000+ coins, AI outlook
+452|Cryptocurrency|ScriptMasterLabs MCP|Model Context Protocol server with web search, social search & LLM chat paid via x402
+453|Cryptocurrency|WhiteBIT|European cryptocurrency exchange
+454|Cryptocurrency|WorldCoinIndex|Cryptocurrencies Prices
+455|Cryptocurrency|xAxios|Live Solana and Robinhood Chain token prices, trades and launches over a public WebSocket
+456|Cryptocurrency|XRPL.to|XRP Ledger token prices, holders, trades and NFT data
+457|Cryptocurrency|Zennet|x402 pay-per-use APIs: Polymarket signals, CEX/DEX spreads, contract risk scores, gas oracle
+458|Cryptocurrency|ZMOK|Ethereum JSON RPC API and Web3 provider
+1483|Government|AI Law Tracker|AI regulation laws by jurisdiction (US, EU, global) as read-only JSON; free tier
+1484|Government|apipj|Brazilian company data by CNPJ from Receita Federal open data, incl. alphanumeric CNPJ; free tier
+1485|Government|Ayes and Noes|UK House of Commons MPs, parties and recorded votes
+1486|Government|Bank Negara Malaysia Open Data|Malaysia Central Bank Open Data
+1487|Government|BCLaws|Access to the laws of British Columbia
+1488|Government|BidAuthor|US federal, state and local government bids, tabulations, awards, recompetes and FAR rules
+1489|Government|Bidledger|Every open public tender in the European Union, rebuilt daily from the official TED data
+1490|Government|Boletín Oficial del Estado (BOE)|Official Spanish State Gazette open data: laws, summaries and XML/JSON APIs
+1491|Government|Brazil|Community driven API for Brazil Public Data
+1492|Government|Brazil Central Bank Open Data|Brazil Central Bank Open Data
+1493|Government|Brazil Receita WS|Consult companies by CNPJ for Brazilian companies
+1494|Government|Brazilian Chamber of Deputies Open Data|Provides legislative information in Apis XML and JSON, as well as files in various formats
+1495|Government|Bureau of Labor Statistics|US labor statistics: inflation, unemployment, wages and productivity
+1496|Government|CPFHub|Brazilian CPF lookup — returns full name, birth date, and gender for any CPF
+1497|Government|Canada Service Map|Canadian public services, who handles them, official links and offices
+1498|Government|Census.gov|The US Census Bureau provides various APIs and data sets on demographics and businesses
+1499|Government|City, Berlin|Berlin(DE) City Open Data
+1500|Government|City, Gdańsk|Gdańsk (PL) City Open Data
+1501|Government|City, Gdynia|Gdynia (PL) City Open Data
+1502|Government|City, Helsinki|Helsinki(FI) City Open Data
+1503|Government|City, Lviv|Lviv(UA) City Open Data
+1504|Government|City, Nantes Open Data|Nantes(FR) City Open Data
+1505|Government|City, New York Open Data|New York (US) City Open Data
+1506|Government|City, Prague Open Data|Prague(CZ) City Open Data
+1507|Government|City, Toronto Open Data|Toronto (CA) City Open Data
+1508|Government|Code.gov|The primary platform for Open Source and code sharing for the U.S. Federal Government
+1509|Government|Colorado Information Marketplace|Colorado State Government Open Data
+1510|Government|ContaCLT|Brazilian payroll and labor calculations: net salary, INSS, IRRF, unemployment insurance
+1511|Government|Contratero|Spanish public tenders and awards from the official PLACSP platform, updated hourly
+1512|Government|Conversor IAE CNAE|Spanish IAE/CNAE tax activity codes, 2009→2025 crosswalk and AEAT obligations
+1513|Government|Crime Data|US police-reported incidents for 12 cities: radius search, stats, GeoJSON, MCP
+1514|Government|Data USA|US Public Data
+1515|Government|Data.gov|US Government Data
+1516|Government|Data.parliament.uk|Contains live datasets including information about petitions, bills, MP votes, attendance and more
+1517|Government|Deutscher Bundestag DIP|This API provides read access to DIP entities (e.g. activities, persons, printed material)
+1518|Government|Disclosed Capitol|US congressional & executive-branch stock trade disclosures (STOCK Act + OGE)
+1519|Government|District of Columbia Open Data|Contains D.C. government public datasets, including crime, GIS, financial data, and so on
+1520|Government|DistrictAPI|US school districts and schools by address, with enrollment and boundaries
+1521|Government|eCourtsIndia|Indian court case status, judgments, and hearing schedule API
+1522|Government|Edgrapi|US government data as JSON: SAM.gov contract opportunities, USAspending awards, Grants.gov grants
+1523|Government|EditalMD|Brazilian public procurement (PNCP) notices as Markdown with deadlines and requirements
+1524|Government|Election|Source-linked U.S. election and civic records with coverage limits
+1525|Government|Election Night Results|Live US election results from official state feeds, statewide and by county; free tier
+1526|Government|EPA|Web services and data sets from the US Environmental Protection Agency
+1527|Government|EU VAT Rates by Commodity Code|EU VAT rates mapped to CN and CPA commodity codes, all 27 member states
+1528|Government|FastDOL|Federal enforcement records for US employers: OSHA, WHD, MSHA, EPA, NLRB, and more
+1529|Government|FBI Wanted|Access information on the FBI Wanted program
+1530|Government|FDA Import Alert Screening|Screen firm names against FDA Import Alert Red, Yellow and Green Lists
+1531|Government|FEC|Information on campaign donations in federal elections
+1532|Government|Federal Register|The Daily Journal of the United States Government
+1533|Government|FIRMSapi|Look up, search and validate US CBP FIRMS facility codes for ports, warehouses and FTZs
+1534|Government|FreeTender|Open public tenders and grants from 200+ countries as JSON Feed, RSS and ICS
+1535|Government|gankdat|UK & EU tenders, UK planning, UK sanctions, US exclusions, UK insolvency and incorporations as JSON
+1536|Government|Gazette Data, UK|UK official public record API
+1537|Government|Global law|Legislation of 200+ countries as a dated history: find by citation, read as of a date, search
+1538|Government|GovContractScout|US state & local government contracts: search, details, NAICS lookup and AI match scoring
+1539|Government|Gun Policy|International firearm injury prevention and policy
+1540|Government|Hiring Cost Atlas|US minimum wages, payroll tax rates, paid leave and 2027 payroll calendar by state, with sources
+1541|Government|India GI Tags|Official IP India Geographical Indications registry covering 684 GI products across 34 states/UTs
+1542|Government|India LGD Index|Free, keyless Indian states, districts, sub-districts and development blocks with LGD codes
+1543|Government|Indian Mandi Prices|Free, keyless daily wholesale mandi prices for 5 Indian states, sourced from data.gov.in
+1544|Government|Indian MSP Benchmarks|Statutory Minimum Support Prices and CACP production cost benchmarks across 28 Indian crops
+1545|Government|Indian Pincode|Free India PIN code lookup with GPS coordinates, 165k+ post offices, state & district data
+1546|Government|INEI|Peruvian Statistical Government Open Data
+1547|Government|Interpol Red Notices|Access and search Interpol Red Notices
+1548|Government|Istanbul (İBB) Open Data|Data sets from the İstanbul Metropolitan Municipality (İBB)
+1549|Government|Koubo Radar|Japanese municipal public procurement notices (open sample, no key)
+1550|Government|Kurtaxe|German tourist tax (Kurtaxe) rates by municipality, each quoted from the municipal statute
+1551|Government|Label Clerk|18 public U.S. FDA food ingredient and food-contact inventories with parsed GRAS response letters
+1552|Government|LocalGov.jp|Japan grants and subsidies (central J-Grants + 1,916 municipalities)
+1553|Government|Loupe|US case citations: does one exist, which case does it name, is the pin cite inside the opinion
+1554|Government|MORVS|Source-linked US regulatory and public records: SEC filings, enforcement actions, recalls
+1555|Government|National Park Service, US|Data from the US National Park Service
+1556|Government|Neotimo DGFiP Mirror|French DGFiP registry of certified e-invoicing platforms (Plateformes Agréées), searchable by SIRET
+1557|Government|nu:legal Deutsches Recht|German federal and state statutes and 640,000 court decisions as JSON, with citation links
+1558|Government|Obrasgov|Data on federally funded public works in Brazil, including projects, contracts and progress
+1559|Government|Open Government, ACT|Australian Capital Territory Open Data
+1560|Government|Open Government, Argentina|Argentina Government Open Data
+1561|Government|Open Government, Australia|Australian Government Open Data
+1562|Government|Open Government, Austria|Austria Government Open Data
+1563|Government|Open Government, Belgium|Belgium Government Open Data
+1564|Government|Open Government, Canada|Canadian Government Open Data
+1565|Government|Open Government, Colombia|Colombia Government Open Data
+1566|Government|Open Government, Cyprus|Cyprus Government Open Data
+1567|Government|Open Government, Czech Republic|Czech Republic Government Open Data
+1568|Government|Open Government, Denmark|Denmark Government Open Data
+1569|Government|Open Government, Estonia|Estonia Government Open Data
+1570|Government|Open Government, Finland|Finland Government Open Data
+1571|Government|Open Government, France|French Government Open Data
+1572|Government|Open Government, Germany|Germany Government Open Data
+1573|Government|Open Government, Greece|Greece Government Open Data
+1574|Government|Open Government, India|Indian Government Open Data
+1575|Government|Open Government, Indonesia|Indonesian Government Open Data
+1576|Government|Open Government, Ireland|Ireland Government Open Data
+1577|Government|Open Government, Italy|Italy Government Open Data
+1578|Government|Open Government, Korea|Korea Government Open Data
+1579|Government|Open Government, Lithuania|Lithuania Government Open Data
+1580|Government|Open Government, Luxembourg|Luxembourgish Government Open Data
+1581|Government|Open Government, Mexico|Mexican Statistical Government Open Data
+1582|Government|Open Government, Mexico|Mexico Government Open Data
+1583|Government|Open Government, Netherlands|Netherlands Government Open Data
+1584|Government|Open Government, New South Wales|New South Wales Government Open Data
+1585|Government|Open Government, New Zealand|New Zealand Government Open Data
+1586|Government|Open Government, Norway|Norwegian Government Open Data
+1587|Government|Open Government, Peru|Peru Government Open Data
+1588|Government|Open Government, Poland|Poland Government Open Data
+1589|Government|Open Government, Portugal|Portugal Government Open Data
+1590|Government|Open Government, Queensland Government|Queensland Government Open Data
+1591|Government|Open Government, Romania|Romania Government Open Data
+1592|Government|Open Government, Saudi Arabia|Saudi Arabia Government Open Data
+1593|Government|Open Government, Singapore|Singapore Government Open Data
+1594|Government|Open Government, Slovakia|Slovakia Government Open Data
+1595|Government|Open Government, Slovenia|Slovenia Government Open Data
+1596|Government|Open Government, South Australian Government|South Australian Government Open Data
+1597|Government|Open Government, Spain|Spain Government Open Data
+1598|Government|Open Government, Sweden|Sweden Government Open Data
+1599|Government|Open Government, Switzerland|Switzerland Government Open Data
+1600|Government|Open Government, Taiwan|Taiwan Government Open Data
+1601|Government|Open Government, Thailand|Thailand Government Open Data
+1602|Government|Open Government, UK|UK Government Open Data
+1603|Government|Open Government, USA|United States Government Open Data
+1604|Government|Open Government, Victoria State Government|Victoria State Government Open Data
+1605|Government|Open Government, West Australia|West Australia Open Data
+1606|Government|OpenMercantil|Spanish company public data and BORME event timelines
+1607|Government|OpenRegistry|Real-time queries to 80+ national company registries (UK, FR, DE, IT, ES, KR and more)
+1608|Government|OpenStates|US state legislature bills and lawmakers
+1609|Government|PlainLimits|US FHA and conforming loan limits, HUD income limits and Fair Market Rents by county and ZIP
+1610|Government|Political Polls|Election vote-intention polls and averages by country, each poll with its release link
+1611|Government|PourWire|New restaurant and bar liquor license applications in 7 US metros (TX, NY, Los Angeles)
+1612|Government|PRC Exam Schedule|Unofficial Philippine Professional Regulation Commission's examination schedule
+1613|Government|Probative Legal Marketing Data|US lawyer advertising rules, court filings, fees and legal-market statistics, sourced, with DOIs
+1614|Government|Radar CNPJ|Brazilian companies (CNPJ) lookup and search, with a market check by area and monitoring
+1615|Government|Registry Pages|Companies in the official registers of France, the UK and Norway: lookup, name search, VAT check
+1616|Government|Regulations.gov|US federal rulemaking comments and dockets
+1617|Government|Rent Limits|HUD Fair Market Rents by US ZIP; paid tiers add tax-credit and Section 8 limits
+1618|Government|Represent by Open North|Find Canadian Government Representatives
+1619|Government|Right to Disconnect|Right-to-disconnect employment law by EU country: binding status, statute, and sanctions
+1620|Government|SAM Gov|SAM.gov entities, contract opportunities, exclusions and USAspending awards as JSON, free tier
+1621|Government|SchoolAPI|Every US public, charter and private school and district, with search and enrollment history
+1622|Government|ShelfWatch CPSC Recalls|US CPSC product recall notices, filterable by product category; no key required
+1623|Government|Spatial India|District-level data for India: Census, NFHS-5, NCRB, RBI and more, reconciled onto one map
+1624|Government|SukuuData|Ghana's schools, 2026 SHS placement register and CSSPS choice validation
+1625|Government|Tollmint|Advertising, subscription, AI-disclosure and accessibility rules across the US, EU and UK
+1626|Government|Travel Risk|Government travel advisories, disaster and conflict alerts and country risk scores
+1627|Government|UK Companies House|UK Companies House Data from the UK government
+1628|Government|UK Legislation Changes|Point-in-time amendment history for UK law
+1629|Government|UK Public Tenders by Trade|Live open UK public sector tenders by trade from Find a Tender and Contracts Finder (OGL v3.0)
+1630|Government|US Per Diem|GSA lodging and M&IE per diem rates for US cities by ZIP, state and fiscal year
+1631|Government|USAspending.gov|US federal spending data
+1632|Government|Vergabeweiser|German public tenders and contract awards from open procurement data
+1633|Government|Veridion|US congressional stock-trade disclosures and the President's OGE reports, linked to each filing
+1634|Government|Vett|Screen names & companies against OFAC, PEP, watchlists & recalls
+1635|Government|VotePredictor|US election forecasts, congressional voting records and forecaster accuracy ratings
+1636|Government|YiminShuju Visa Bulletin|US Department of State Visa Bulletin cutoff dates (EB/F charts) as open JSON (/paiqi.json)
+2086|Photography|Screenshotlayer|URL to screenshot
+2087|Photography|AI GIF Maker|Turn text into animated GIFs with AI GIF Maker
+2088|Photography|APITemplate.io|Dynamically generate images and PDFs from templates with a simple API
+2089|Photography|CheetahO|Photo optimization and resize
+2090|Photography|CompressGIF|Compress GIF files or HTTPS URLs with asynchronous jobs and target-size controls
+2091|Photography|Compresso|Visually lossless image compression for PNG, JPEG and WebP
+2092|Photography|CropDen|Image sizes, safe zones and upload limits for 14 social platforms and passport photos
+2093|Photography|Dagpi|Image manipulation and processing
+2094|Photography|Duply|Generate, Edit, Scale and Manage Images and Videos Smarter & Faster
+2095|Photography|DynaPictures|Generate Hundreds of Personalized Images in Minutes
+2096|Photography|Flickr|Flickr Services
+2097|Photography|Getty Images|Build applications using the world's most powerful imagery
+2098|Photography|Gfycat|Jiffier GIFs
+2099|Photography|Giphy|Get all your gifs
+2100|Photography|Google Photos|Integrate Google Photos with your apps or devices
+2101|Photography|Image Upload|Image Optimization
+2102|Photography|Imgur|Images
+2103|Photography|Imsea|Free image search
+2104|Photography|isGenAI|Check images, URLs and text for C2PA Content Credentials, AI labels and saved prompts
+2105|Photography|Kavel|Generate and edit images with AI, no key or account required
+2106|Photography|Lightdrift|Search 1.85M openly licensed images by text or image, with license and attribution per result
+2107|Photography|localscreenshot|Screenshot or PDF rendering of any public page, from 227 countries
+2108|Photography|Lorem Picsum|Images from Unsplash
+2109|Photography|NexWall|Curated 4K portrait phone wallpapers across 50+ categories
+2110|Photography|ObjectCut|Image Background removal
+2111|Photography|Pexafy|Semantic image search across 9+ free stock photo sources with a unified JSON schema
+2112|Photography|Pexels|Free Stock Photos and Videos
+2113|Photography|PhotoRoom|Remove background from images
+2114|Photography|Pixabay|Photography
+2115|Photography|PlaceKeanu|Resizable Keanu Reeves placeholder images with grayscale and young Keanu options
+2116|Photography|Profile Photo Specs|Profile picture sizes, file limits and formats for 28 platforms and passports, with sources
+2117|Photography|Readme typing SVG|Customizable typing and deleting text SVG
+2118|Photography|remove.ac|Remove image backgrounds up to 50 MP with a remove.bg-compatible REST API
+2119|Photography|Remove.bg|Image Background removal
+2120|Photography|RemoveZero|Server-side AI background removal API with e-commerce presets, defringe, and sticker outlines
+2121|Photography|ReSmush.it|Photo optimization
+2122|Photography|Screenshot Studio|Capture web pages as images through a public HTTP API
+2123|Photography|shutterstock|Stock Photos and Videos
+2124|Photography|Sirv|Image management solutions like optimization, manipulation, hosting
+2125|Photography|snapWONDERS|Photo and video forensic analysis, steganography and media format conversion
+2126|Photography|Tinify.dev|Image compression, resize and crop API with usage metadata
+2127|Photography|Unsplash|Photography
+2128|Photography|Upscale Media|Upscale photos and images up to 4x, rebuilding detail instead of stretching pixels
+2129|Photography|Wallhaven|Wallpapers
+2130|Photography|Webdam|Images
+2408|Sports & Fitness|1club|Search sports clubs, gyms and studios, and find bookable court times with exact prices
+2409|Sports & Fitness|5DollarFootball|Football fixtures, results, standings and historical odds with corner and card lines
+2410|Sports & Fitness|AcesAPI|ATP and WTA tennis since 2007: match results, draws, rankings, head to head, surface Elo and odds
+2411|Sports & Fitness|API-FOOTBALL|Get information about Football Leagues & Cups
+2412|Sports & Fitness|ApiMedic|ApiMedic offers a medical symptom checker API primarily for patients
+2413|Sports & Fitness|AsianScore|Pre-match football and NBA win probabilities locked with SHA-256 hashes and Brier scores
+2414|Sports & Fitness|AU Odds|Timestamped odds from 11 Australian bookmakers, with line history and devigged consensus
+2415|Sports & Fitness|Ball Ranks|NFL and NBA fantasy rankings and player projections
+2416|Sports & Fitness|balldontlie|Balldontlie provides access to stats data from the NBA
+2417|Sports & Fitness|Basketlog|Pre-game NBA win probabilities and projected scores for every game, plus season CSV history
+2418|Sports & Fitness|Bet Better|Sports model win probabilities and fair odds across 13 leagues
+2419|Sports & Fitness|BirdieAPI|PGA Tour golf since 2001: leaderboards, hole-by-hole scores, courses, ratings and major winner odds
+2420|Sports & Fitness|Boxerbook|Professional boxing: boxers, bouts, schedule, results, world titles and rankings
+2421|Sports & Fitness|Canadian Football League (CFL)|Official JSON API providing real-time league, team and player statistics about the CFL
+2422|Sports & Fitness|Cito UFC API|UFC and MMA fight data: fighters, cards, round stats, rankings and live state
+2423|Sports & Fitness|City Bikes|City Bikes around the world
+2424|Sports & Fitness|Cloudbet|Official Cloudbet API provides real-time sports odds and betting API to place bets programmatically
+2425|Sports & Fitness|Clutch|Pregame NBA win probabilities for every game, graded after the final, as JSON and CSV
+2426|Sports & Fitness|CollegeFootballData.com|Unofficial detailed American college football statistics, records, and results API
+2427|Sports & Fitness|CrossFit Results|CrossFit Open since 2011, the Games, athlete careers, workout scores and affiliate gyms
+2428|Sports & Fitness|CrossFitOS Exercises|3D exercise animations: the frames of every rep and a looping clip for 624 exercises, CC BY-SA 4.0
+2429|Sports & Fitness|DeepChamp for Agents|Free sports slate and matchup research context for AI agents, over REST and MCP; research only
+2430|Sports & Fitness|DiscGolf|Structured disc golf course data
+2431|Sports & Fitness|DunkAPI|NBA, WNBA and college basketball: play-by-play, shot locations, box scores and sportsbook odds
+2432|Sports & Fitness|Ergast F1|F1 data from the beginning of the world championships in 1950
+2433|Sports & Fitness|FanLine Wire|Real-time FanDuel Sportsbook odds — live & in-play and pre-match, with a keyless public snapshot
+2434|Sports & Fitness|FastballAPI|MLB since 2015 plus college baseball: pitches, plate appearances, box scores and sportsbook odds
+2435|Sports & Fitness|Fine Print NBA|NBA injury impact: who plays more when a player is out, stats without a teammate, projected minutes
+2436|Sports & Fitness|Fitbit|Fitbit Information
+2437|Sports & Fitness|Football|A simple Open Source Football API to get squads’ stats, best scorers and more
+2438|Sports & Fitness|Football (Soccer) Videos|Embed codes for goals and highlights from Premier League, Bundesliga, Serie A and many more
+2439|Sports & Fitness|Football Charts|Tables, results, model probabilities and Monte Carlo season projections for 93 leagues
+2440|Sports & Fitness|Football Leagues|Standings, fixtures, live scores, lineups and player stats for 11 European football competitions
+2441|Sports & Fitness|Football Odds|Real-time 1X2, Asian handicap and totals odds from 10 bookmaker feeds, with value bets and arbitrage
+2442|Sports & Fitness|Football Standings|Display football standings e.g epl, la liga, serie a etc. The data is based on espn site
+2443|Sports & Fitness|Football-Data|Football data with matches info, players, teams, and competitions
+2444|Sports & Fitness|GolfCourse|Data for 30,000+ golf courses: location, tee boxes, par, yardages, course rating and slope rating
+2445|Sports & Fitness|HaterPicks|Australian sports odds and player props from every major Australian bookmaker, free tier
+2446|Sports & Fitness|JCDecaux Bike|JCDecaux's self-service bicycles
+2447|Sports & Fitness|KickoffAPI|Football data API for live scores, fixtures, odds, and predictive xG models
+2448|Sports & Fitness|Korean League Standings|Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball
+2449|Sports & Fitness|LiftRadar|Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level
+2450|Sports & Fitness|Lumify|Real-time sports intelligence: scores, odds, betting splits & AI bet analysis across 8 sports
+2451|Sports & Fitness|MLB Records and Stats|Current and historical MLB statistics
+2452|Sports & Fitness|MoviOdds|Real-time bet365 soccer odds, every market, pre-match and in-play, over REST and WebSocket
+2453|Sports & Fitness|NBA Data|All NBA Stats DATA, Games, Livescore, Standings, Statistics
+2454|Sports & Fitness|NBA Stats|Current and historical NBA Statistics
+2455|Sports & Fitness|NHL Records and Stats|NHL historical data and statistics
+2456|Sports & Fitness|NoPunt|Weekly NFL game picks with model win probability, confidence tier and spread
+2457|Sports & Fitness|Odds-API|Real-time sports betting odds from 450+ bookmakers across 34 sports via REST and WebSocket
+2458|Sports & Fitness|OddsBench|Independent monthly latency benchmark of sports odds APIs, with free JSON and CSV data
+2459|Sports & Fitness|OddsGrid|Football odds, live and pre-match, with closing prices, history and match stats
+2460|Sports & Fitness|Oddsmagnet|Odds history from multiple UK bookmakers
+2461|Sports & Fitness|OddsRadarWire|Live and prematch Betradar odds with raw no-vig probabilities, REST and SSE
+2462|Sports & Fitness|OpenF1|Real-time and historical Formula 1 data including laps, car telemetry and positions
+2463|Sports & Fitness|OpenFoot API|Football fixtures, results, standings, lineups, live events and shot-level xG across 75 competitions
+2464|Sports & Fitness|OpenLigaDB|Crowd sourced sports league results
+2465|Sports & Fitness|Padel Snipe|4,000+ mapped padel clubs across 9 European countries with GPS and courts
+2466|Sports & Fitness|PadelAPI|Query professional padel tournament data, player stats, and live match results
+2467|Sports & Fitness|Parlay|Real-time sports odds and player props from 45+ sportsbooks and sources across 90+ sports
+2468|Sports & Fitness|PinnFeed|Real-time Pinnacle odds over REST and WebSocket, with no-vig prices, drops and closing lines
+2469|Sports & Fitness|PinnWire|Real-time Pinnacle odds for 13 sports — live and prematch over REST, WebSocket and SSE drop alerts
+2470|Sports & Fitness|PlayerElo|Player-level Elo ratings, predictions and history for 176 football leagues
+2471|Sports & Fitness|Premier League Standings |All Current Premier League Standings and Statistics
+2472|Sports & Fitness|PropLine|Real-time player-props betting odds with graded prop resolution across 13 books
+2473|Sports & Fitness|QiuXiaoCe Football|Football teams, leagues, standings, scorers and match intelligence data
+2474|Sports & Fitness|RaceHooks|Motorsport analytics platform and ML analytics API: live F1 timing data and race intelligence
+2475|Sports & Fitness|RacingHub|Formula 1 historical data and statistics
+2476|Sports & Fitness|Realtime Sports|Live scores, play-by-play, schedules and odds for NFL, NBA, MLB, NHL, NCAA and soccer
+2477|Sports & Fitness|Sport List & Data|List of and resources related to sports
+2478|Sports & Fitness|Sport Places|Crowd-source sports places around the world
+2479|Sports & Fitness|Sport Vision|Identify sport, brands and gear in an image. Also does image sports captioning
+2480|Sports & Fitness|Sports Data Platform|Historical football standings (1938-2026), match stats and closing odds via OpenAPI 3.1
+2481|Sports & Fitness|Sports Jedi|Model picks, confidence scores, win probabilities and parlay scoring for NFL, NCAAF, NBA and MLB
+2482|Sports & Fitness|Sports Odds API (BetRivers, Unibet & 22 more books)|Live odds from 24 Kambi-powered sportsbooks incl. BetRivers & Unibet, best price per outcome
+2483|Sports & Fitness|SportScore|Live scores, fixtures, standings and stats for football, basketball, cricket and tennis
+2484|Sports & Fitness|Sportmonks Cricket|Live cricket score, player statistics and fantasy API
+2485|Sports & Fitness|Sportmonks Football|Football score/schedule, news api, tv channels, stats, history, display standing e.g. epl, la liga
+2486|Sports & Fitness|Squiggle|Fixtures, results and predictions for Australian Football League matches
+2487|Sports & Fitness|Strava|Connect with athletes, activities and more
+2488|Sports & Fitness|StrikerAPI|Football from 16 leagues incl. Premier League and MLS: lineups, shot maps, xG and odds
+2489|Sports & Fitness|SuredBits|Query sports data, including teams, players, games, scores and statistics
+2490|Sports & Fitness|TheRundown|Real-time sports data: odds, scores, stats & prediction markets, 30+ leagues, 18+ sportsbooks
+2491|Sports & Fitness|TheSportsDB|Crowd-Sourced Sports Data and Artwork
+2492|Sports & Fitness|Totality Exercise|Gym exercises with setup steps, coaching cues, muscles, equipment and animated videos
+2493|Sports & Fitness|Touchline Wire|Premier League predicted starting lineups, tactics, injuries, and standings
+2494|Sports & Fitness|TourneyRadar|Upcoming chess tournaments from 140+ national federations worldwide
+2495|Sports & Fitness|Tredict|Get and set activities, health data and more
+2496|Sports & Fitness|UFCalendar Fight Data|UFC, PFL, OKTAGON, BKFC and RIZIN events, results, round stats, rankings history
+2497|Sports & Fitness|WhensTheRace|F1 season schedule with UTC session start times as JSON, RSS and iCal
+2498|Sports & Fitness|Wger|Workout manager data as exercises, muscles or equipment

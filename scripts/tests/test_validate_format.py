@@ -221,7 +221,7 @@ class TestValidadeFormat(unittest.TestCase):
                 self.assertEqual(err_msgs, [])
 
     def test_check_auth_without_backtick(self):
-        auth_without_backtick = [auth for auth in auth_keys if auth != 'No']
+        auth_without_backtick = [auth for auth in auth_keys if auth not in ('No', '无')]
 
         for auth in auth_without_backtick:
             with self.subTest():

@@ -1,0 +1,126 @@
+m1|IPstack MCP|IP geolocation, threat and timezone lookups for agents
+m2|Filestack MCP|Upload, transform, OCR, convert and sign files for agents; 19 tools
+m3|12happy|Create uptime monitors and read incidents, uptime and response times from an AI client
+m4|1club|Find sports clubs, courts, classes and coaches with live free times and prices, then book
+m5|aamio|Ephemeral rendezvous for agents: expiring threads, receipts and an open board
+m6|Agent Nexus|Find agent-callable APIs, MCP servers and CLIs by capability, with live health and uptime data
+m7|AI Trainers Jobs|Search open paid AI training jobs from 70+ platforms by country, work, language and pay
+m8|Atwork|Connect Claude, ChatGPT or any MCP client to your Atwork sheets, tasks, pages and dashboards
+m9|Bewary|Scam checks for links, domains, phone numbers, emails, wallets and IBANs before an agent acts
+m10|Bitpont|Look up token addresses, compare bridge quotes and submit wallet-signed transactions
+m11|BLIA|Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today
+m12|BlockVectra|Blockchain RPC and indexed data; keyless documentation and chain discovery
+m13|BTB Finance|DeFi on 50+ EVM chains and Solana: risk-graded pools, LP sims, wallet P&L, yields, swaps
+m14|Cambio Uruguay|Uruguayan exchange rates, rental listings, used cars and product prices; 29 read-only tools
+m15|Cannonball|AU and NZ supermarket, liquor and hardware prices by state, with daily history; 7 read-only tools
+m16|CartViral|AI product videos, photos and ads for e-commerce from a product link or photos
+m17|Catastro GPS|Cadastral parcels in 29 European countries by reference, point or address
+m18|ChangedOn|Dated row-level changes of public registers (SEC, FDA, ESMA, AMF): what changed and on which day
+m19|CityOn|Polish real estate listings, apartment prices and 950k local businesses with opening hours
+m20|Company Facts|New US businesses from state registers, company registers, tech stack and hiring, each sourced
+m21|ContextFetch|Web search and any page as Markdown pruned to the query, plus research, crawl and site maps
+m22|corpusAI Cloud Pricing|Cloud, GPU and LLM token prices for agents, free discovery tools and paid per-call data
+m23|Council of AI|Read a signed AI measurement board and verify its signed records and Merkle proofs
+m24|CoworkingView|Search coworking spaces, private offices and operator-published prices in 70+ cities
+m25|crawlbrulee|EU-native web scraping for AI agents & developers: turn any page into markdown, screenshots and more
+m26|CrowdWisdom Trading|Crowd sentiment score (-100 to +100) and pro trader count for stocks, ETFs, crypto, futures and FX
+m27|Data and APIs|Search, read and call 125+ data APIs: sanctions, barcodes, IP intelligence, companies, holidays
+m28|DataToll|Live public commercial data: Google Ads, ATS jobs, Shopify stores, YouTube transcripts and patents
+m29|Disban|Check if a signup email is disposable, free, an alias, testing, parked or unknown
+m30|Dispola|Same-day appointment openings at Quebec salons and clinics: hair, nails, massage, physio
+m31|ebbr|Search published in-stock VPS availability and monthly prices
+m32|Edgepedia|Search and read Edgepedia, a free and growing encyclopedia with citations
+m33|ETFIQ|US ETF holdings, flows, fees, returns and scorecards, dated and sourced, recomputed nightly
+m34|EU ETF Check|EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs
+m35|EU Nordic Open Data|EU tenders, sanctions, VIES VAT, ECB FX, ENISA EUVD, GLEIF LEI and Finnish/Norwegian registries
+m36|European Financial Data|European listed-company financials from ESEF filings, short positions, insider trades and holdings
+m37|FarOut|Search 672+ global expeditions, 2027 permits, operator prices and evacuation rules; 20 tools
+m38|Filesystem|Read/write local files
+m39|FilmeeAi|Turn a story idea into a narrated anime video, or auto-edit a talk video with subtitles and BGM
+m40|filmstills|Search real film stills by description, image or line of dialogue, and get clips of the shots
+m41|FindIP MCP|IP lookups and FindIP Shield risky-event checks for agents
+m42|FMCSA Carrier Intelligence|FMCSA carrier authority, insurance and identity data; free MC lookup, paid per-call records
+m43|Geo Govoy|Spanish address geocoding, departure-time travel matrices, DGT traffic and AEMET weather on routes
+m44|Git|Read, search, diff, and commit to local Git repositories
+m45|GitHub|Repos, issues, PRs, code search
+m46|GivAgent|Clean Markdown docs, OpenAPI specs, package CVEs, official errors, LLM prices and verified fixes
+m47|Green Screen Memes|Search 2,600+ green screen meme video clips by reaction, see trending memes, get ffmpeg recipes
+m48|Hearthis|Search and read tracks, DJ mixes, profiles, sets, groups and events on hearthis.at
+m49|HEY Research Lab|Is a Robinhood Chain token or project still being built? Ships and contracts, each with its source
+m50|iGaming Tools|Online slot specs, RTP variants, providers, regulators, news, jobs and search demand
+m51|Inbox eSIM|Find and buy travel data eSIMs for 195 countries, compare eSIM prices across brands, check a phone
+m52|IndiaInsurances|Indian insurance policy wordings read clause by clause, with verbatim quotes
+m53|InferIndex MCP|LLM API prices by provider: cheapest offer, comparison, history and cost estimates
+m54|InjectScan|Scores text, web pages and MCP tool definitions for prompt injection with deterministic rules
+m55|ipvolt Proxy Toolkit|Search proxy guides, generate tested client configs and diagnose proxy errors, no account needed
+m56|iQuota|Live availability, rates and direct booking at independent hotels and holiday rentals
+m57|Ironflow|Hyperliquid trades, liquidations, funding and wallet data, SQL and liquidation alerts
+m58|JamFrame MCP|Render images, carousels, PDFs and videos from your templates and post them to social accounts
+m59|Jobicy|Remote job search, salary insights and company data; 15 tools
+m60|Kuro|Create AI images, video clips, voice-overs, music and editable storyboard films
+m61|KWeather|Korean neighborhood weather, fine dust, warnings and world/model forecasts
+m62|Layercity|Real estate listings, sold prices and rents: NYC (StreetEasy), Canada and US commercial
+m63|Lead Scorer|Track posts and comments, schedule approved LinkedIn posts, qualify leads and follow deals to close
+m64|Loupe|US legal citations checked: existence, the case named, pin cites; free lookup, filings by sign-in
+m65|LucyESL|English-teaching jobs in South Korea with pay, hours and housing as facts, plus salary statistics
+m66|Maestro Ad Library|Search LinkedIn and Meta ads by copy or image and look up video transcripts
+m67|Master Setter|Pokémon TCG cards, sets and printings in 14 languages, searchable by name in any language
+m68|MDR Ledger|FDA MAUDE device adverse event reports: counts by product code and period, records with FDA links
+m69|Micro-API Lab AI Document Tools|PDF, Office files and web pages to clean Markdown for LLMs, with RAG chunking and language detection
+m70|Moedux|Brazilian personal finance: salary end date (Mar Vermelho), net pay, severance, FGTS
+m71|Monocrawl|Public posts, profiles, comments and products from 70+ social, shopping and search platforms
+m72|NameOcean|Manage domains, DNS, SSL, app servers, email and uptime monitors at NameOcean
+m73|Octocrawl|Web pages as Markdown or JSON with an Evidence Record; a blocked or empty page returns a reason
+m74|Oil & Miles|US car data for agents: OBD-II code meanings, coolant specs, repair costs, warranty extensions
+m75|OpenApps|Rankings, launches and featuring across the ChatGPT, Claude, Cursor and Grok Bot app stores
+m76|Openpath|US job listings and local businesses for agents, with apply links and owner inboxes
+m77|OpenShorts|Turn video links into captioned vertical clips with a free tier
+m78|OpenSwissData|Swiss customs tariff (TARES), FINMA register and warnings, NOGA/NACE/ISIC code crosswalks
+m79|OptimistFi|Perps funding, open interest, liquidations, Hyperliquid positions, prop firms and US stock theses
+m80|Pom Labs|Transcripts, comments, profiles and reviews from YouTube, Instagram, TikTok, Reddit; 38 tools
+m81|PourWire|New US liquor license filings: restaurants and bars about to open in 7 metros, plus metro stats
+m82|Project Consulting Index|Search MCP servers by task, compare publisher metadata and look up declared install packages
+m83|Qelka|Phone, email and IP validation plus IBAN, VAT, VIN, LEI and sanctions checks for agents
+m84|QRlanza|Create static QR codes as PNG or SVG from a link or text; no account, 20 a day
+m85|RealMarket|Live gold, forex, crypto and stock prices, indicators and market analysis for AI agents
+m86|ReceiptEdit|Create invoice, receipt and EU e-invoice PDFs, validate e-invoices and look up US sales tax by ZIP
+m87|Refnusa|Indonesian holidays, wages, regions, postal codes, tax, food prices and NIK/plate checks (31 tools)
+m88|RegSentry|Inspect authorized static tracking signals and review supplied consent evidence
+m89|Requstory|Map how a company works, who owns each process, and which steps AI agents can run
+m90|Sapling|Grammar checking, AI-generated text detection, paraphrasing and other writing tools for agents
+m91|Scalekit|Manage auth for AI agents and MCP servers: environments, orgs, users, SSO connections and roles
+m92|Scigantic|Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry
+m93|Scrape.ly|Search 500+ ready-made web scrapers, run them in the cloud and read structured results from datasets
+m94|SealQR|Create QR codes and barcodes, find the smallest print size and check links for malware and phishing
+m95|ShapelessAI|Write, schedule and publish social posts, carousels and short video to 8 networks
+m96|Shop Nobi|Search US retail products and look up prices, product details, and product links
+m97|ShortSync|Draft, schedule and publish posts to TikTok, YouTube, Instagram and more, with analytics and replies
+m98|Signal Lab|Catalog of free market, macro, weather, news and OSINT data sources, with terms links and skills
+m99|Silicon Floor|Who owns AI and chip stocks, what insiders sell, how fast they grow: answers from SEC filings
+m100|SimOwl|Find travel eSIM plans for 200+ countries and 10 regions with prices; check phone eSIM support
+m101|Site-Shot|Website screenshots for AI agents: full-page, country proxies, ad and cookie removal; free plan
+m102|SkyAccess|Search 5,000+ live empty leg flights, get charter price estimates and booking links
+m103|SLDX|MCP server for Brazilian B3 market data: stock quotes, dividends, fundamentals and funds
+m104|SocialTap|Public posts, profiles, comments and transcripts from TikTok, YouTube, X and 32 more platforms
+m105|Sofya|Web search with its own index, pages as Markdown, AI extraction and cited research reports
+m106|Suumer|Local US events by town, date and kind, each checked at its source
+m107|SuZhe AI Pricing|AI subscription vs API cost math (15 models), 15-min provider status and 23 error codes
+m108|TextKit|Send and receive SMS, verify phones and buy US and Canada numbers from an agent
+m109|The Board Game Database|Board games for agents: players, play time, designers, publishers, awards and rules in 7 languages
+m110|TheWavly|Checks an AI agent's purchase against what the user approved before it pays: proceed, ask or stop
+m111|Toolalize|Unit and live currency conversion tools for agents, no key needed
+m112|Transcript Dock|Transcripts of YouTube, TikTok and Instagram videos in one tool call, with SRT and VTT exports
+m113|TRTcompare|US online testosterone (TRT) clinic cash prices, first-year costs and public records, each dated
+m114|Twinbay|Spin up stateful API twins, read request logs and grade agent runs
+m115|UnblockingAPI|Fetch pages that block bots, need JavaScript or are geo-blocked, as Markdown or HTML for AI agents
+m116|Unique.domains|Find the strongest domain names you can still buy and analyse any one in depth with an AI assistant
+m117|US Recalls|Check US recalls from 9 agencies by UPC, model, NDC, lot or VIN; 4 read-only tools
+m118|VesselAPI MCP|Vessel search, positions, ETAs, port events and EU MRV emissions as 19 tools for AI agents
+m119|Vitalityfit|Cheapest offers for health products from German online shops and pharmacies by name, PZN or EAN
+m120|VoltPlan|12V/24V/48V wiring diagrams and wire, fuse, battery, solar, inverter sizing for campers and boats
+m121|Vuntum|Sourced, dated data on consumer robots and physical AI: specs, prices, evidence
+m122|Waitlyze|Open-source waitlist platform: launch pages, referral fraud checks, analytics and broadcasts
+m123|Web checks|Free AI visibility, accessibility, design, speed, email and sport blocks checks for any website
+m124|XposedOrNot|Check an email against known data breaches, read its breach history and get domain breach counts
+m125|ZecBlock|Read-only Zcash blocks, transactions, addresses, mempool and shielded pools
+m126|ZeroBounce|Validate, score and find emails, clean lists in bulk, run inbox placement tests and email warmup

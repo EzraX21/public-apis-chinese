@@ -1,0 +1,11 @@
+a1|IPstack|Locate and Identify Website Visitors by IP Address
+a2|Marketstack|Free, easy-to-use REST API interface delivering worldwide stock market data in JSON format
+a3|Weatherstack|Retrieve instant, accurate weather information for any location in the world in lightweight JSON format
+a4|Numverify|Global Phone Number Validation & Lookup JSON API
+a5|Fixer|Fixer is a simple and lightweight API for current and historical foreign exchange (forex) rates.
+a6|Aviationstack|Free, real-time flight status and global Aviation data API
+a7|Zenserp|Fast, Accurate Google Search Data Built for Developers
+a8|Filestack|Powerful API to upload, transform & deliver any file into your app
+a9|Screenshotlayer|Capture highly customizable screenshots of any website
+a10|Exchangerate Host|Real-time current and historical foreign exchange and crypto rates
+a11|Mailboxlayer|Email Validation & Verification JSON API for Developers

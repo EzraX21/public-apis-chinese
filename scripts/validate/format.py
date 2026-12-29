@@ -10,9 +10,9 @@ from typing import List, Tuple, Dict
 punctuation = punctuation.replace('()', '')
 
 anchor = '###'
-auth_keys = ['apiKey', 'OAuth', 'X-Mashape-Key', 'User-Agent', 'No']
-https_keys = ['Yes', 'No']
-cors_keys = ['Yes', 'No', 'Unknown']
+auth_keys = ['apiKey', 'OAuth', 'X-Mashape-Key', 'User-Agent', 'No', '无']
+https_keys = ['Yes', 'No', '是', '否']
+cors_keys = ['Yes', 'No', 'Unknown', '是', '否', '未知']
 
 index_title = 0
 index_desc = 1
@@ -109,7 +109,7 @@ def check_description(line_num: int, description: str) -> List[str]:
     err_msgs = []
 
     first_char = description[0]
-    if first_char.upper() != first_char:
+    if description.isascii() and first_char.isascii() and first_char.upper() != first_char:
         err_msg = error_message(line_num, 'first character of description is not capitalized')
         err_msgs.append(err_msg)
 
@@ -131,7 +131,7 @@ def check_auth(line_num: int, auth: str) -> List[str]:
     err_msgs = []
 
     backtick = '`'
-    if auth != 'No' and (not auth.startswith(backtick) or not auth.endswith(backtick)):
+    if auth not in ('No', '无') and (not auth.startswith(backtick) or not auth.endswith(backtick)):
         err_msg = error_message(line_num, 'auth value is not enclosed with `backticks`')
         err_msgs.append(err_msg)
 
@@ -231,8 +231,16 @@ def check_file_format(lines: List[str]) -> List[str]:
         if not line_content.startswith('|') or line_content.startswith('|---'):
             continue
 
-        num_in_category += 1
         segments = line_content.split('|')[1:-1]
+
+        # skip table separator rows (e.g. |:---|:---|) and header rows
+        cells = [segment.strip() for segment in segments]
+        if cells and all(re.fullmatch(r':?-{2,}:?', cell) for cell in cells):
+            continue
+        if cells and cells[0] in ('API', '名称'):
+            continue
+
+        num_in_category += 1
         if len(segments) < num_segments:
             err_msg = error_message(line_num, f'entry does not have all the required columns (have {len(segments)}, need {num_segments})')
             err_msgs.append(err_msg)

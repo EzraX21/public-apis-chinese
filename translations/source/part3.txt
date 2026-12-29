@@ -1,0 +1,443 @@
+51|Anti-Malware|AbuseIPDB|IP/domain/URL reputation
+52|Anti-Malware|AlienVault Open Threat Exchange (OTX)|IP/domain/URL reputation
+53|Anti-Malware|Bewary|Scam checks for links, domains, phone numbers, emails, crypto wallets and IBANs
+54|Anti-Malware|CAPEsandbox|Malware execution and analysis
+55|Anti-Malware|Google Safe Browsing|Google Link/Domain Flagging
+56|Anti-Malware|IPWhois.net Blacklist|Community IP blacklist to check and report abusive IP addresses
+57|Anti-Malware|MalDatabase|Provide malware datasets and threat intelligence feeds
+58|Anti-Malware|MalShare|Malware Archive / file sourcing
+59|Anti-Malware|Malwagon|Detonates files and URLs in instrumented VMs and returns behaviour, IOCs and ATT&CK
+60|Anti-Malware|MalwareBazaar|Collect and share malware samples
+61|Anti-Malware|NoPhishy|Check links to see if they're known phishing attempts
+62|Anti-Malware|Phisherman|IP/domain/URL reputation
+63|Anti-Malware|Scanify|Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block
+64|Anti-Malware|Scanii|Simple REST API that can scan submitted documents/files for the presence of threats
+65|Anti-Malware|ScanMalware|Scan URLs in a sandboxed browser and search past scans by domain, IP, ASN, JARM or favicon hash
+66|Anti-Malware|URLhaus|Bulk queries and Download Malware Samples
+67|Anti-Malware|URLScan.io|Scan and Analyse URLs
+68|Anti-Malware|VirusTotal|VirusTotal File/URL Analysis
+69|Anti-Malware|Web of Trust|IP/domain/URL reputation
+189|Business|Acquy annuaire|French company data: Sirene, RNE, BODACC, annual accounts, court decisions and a solvency score
+190|Business|Apache Superset|API to manage your BI dashboards and data sources on Superset
+191|Business|Baltic Firms|Company registry data, finances and taxes for Lithuania, Latvia and Estonia
+192|Business|Belfirm|Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames
+193|Business|CEA Digital|Real estate LLC skip trace, video hook transcripts, eBay sold comps and building permits
+194|Business|Charity Search|Non-profit charity data
+195|Business|Clearbit Logo|Search for company logos and embed them in your projects
+196|Business|Compabase|Polish company data: 3M+ KRS and CEIDG entities with financial statements, people and rankings
+197|Business|Company Enrichment|Domain, URL or email to company name, industry, size, HQ, tickers and socials, 125k companies
+198|Business|Crustdata|People and company data covering profiles, headcount, funding and contacts
+199|Business|Deedz|French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity
+200|Business|Domainsdb.info|Registered Domain Names Search
+201|Business|EInvoice Engine|Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox
+202|Business|EInvoiceLint|Validate EU e-invoices (XRechnung, ZUGFeRD, Factur-X) incl. PDF/A-3, explained errors, no sign-up
+203|Business|EuroValidate|EU VAT (VIES), IBAN and EORI validation with company name & address lookup
+204|Business|Firmbase|Belgian company register (KBO/CBE), Official Gazette notices and VAT validation
+205|Business|Freelancer|Hire freelancers to get work done
+206|Business|Funding Signals|Companies that just raised funding, scored as sales leads, from public SEC filings
+207|Business|Gainflow|Company logos by domain with a publishable token and a configurable fallback
+208|Business|GlobalEntity|Official company data from 56 European business registers as normalized JSON
+209|Business|Gmail|Flexible, RESTful access to the user's inbox
+210|Business|Google Analytics|Collect, configure and analyze your data to reach the right audience
+211|Business|Govseer|EU CLP hazard label elements from a safety data sheet PDF, in the 24 official EU languages
+212|Business|gstinapi|Verify Indian GST numbers (GSTIN): legal name, status, address and return filing history; free tier
+213|Business|Hailtrades|Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences
+214|Business|Instatus|Post to and update maintenance and incidents on your status page through an HTTP REST API
+215|Business|InvoiceIn|Parse and validate received e-invoices: XRechnung, ZUGFeRD, Peppol, FatturaPA, KSeF
+216|Business|Invovate|Generate PDF, JSON & UBL invoices in 11 languages from one JSON POST
+217|Business|Katalis|UK company checks: payment practices, contracts won, registers, filed accounts, change feed
+218|Business|Kontoros|Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials
+219|Business|KontragentPro|Russian company data from state registers by INN or OGRN: profile, finances, timeline
+220|Business|Lansary|Company intelligence on 328,886 companies in 29 sectors: dossiers, events, contracts, screening
+221|Business|Leadgen Romania|Romanian company registry, ANAF tax status and financial statements
+222|Business|LeadMerlin|Local business leads from Google Maps with owner names, checked emails and website tech stack
+223|Business|Legal Sandbox Georgia|Find verified legal specialists in Georgia from natural-language queries
+224|Business|Logoapi|SVG logos by domain, stock ticker or crypto symbol, plus favicons and search by name. No signup
+225|Business|Mailchimp|Send marketing campaigns and transactional mails
+226|Business|mailjet|Marketing email can be sent and mail templates made in MJML or HTML can be sent using API
+227|Business|markerapi|Trademark Search
+228|Business|Meirra|SEO monitoring, email verification, lead generation, and marketing analytics
+229|Business|ORB Intelligence|Company lookup
+230|Business|PeopleSearch|People and company search in plain English, with verified work emails and email verification
+231|Business|Pick an Agency|Search 47,000+ marketing agencies by service, location and rating
+232|Business|RankFabrik Places|Search businesses and points of interest by city, deduplicated with a coverage report
+233|Business|Redash|Access your queries and dashboards on Redash
+234|Business|RegBase Japan Company Verification|Signed evidence records for Japanese companies by corporate number, with Ed25519 verification
+235|Business|RegisterWire|Real-time alerts on UK company register changes
+236|Business|Requstory|How companies work: teams, processes, ease scores and AI-readiness from public websites
+237|Business|RunDossier|Pre-meeting briefing on a person from public professional and web sources, as JSON
+238|Business|Seller Fee|Marketplace and payment fees for Gumroad, Etsy, Stripe and PayPal with net payout breakdowns
+239|Business|Signaliz|GTM enrichment, lead generation, email verification, and company signals
+240|Business|Smartsheet|Allows you to programmatically access and Smartsheet data and account information
+241|Business|Softoteca|Catalog of Brazilian software with the source of each data point and prices in BRL
+242|Business|Square|Easy way to take payments, manage refunds, and help customers checkout online
+243|Business|SwiftKanban|Kanban software, Visualize Work, Increase Organizations Lead Time, Throughput & Productivity
+244|Business|Tenders in Hungary|Get data for procurements in Hungary in JSON format
+245|Business|Tenders in Poland|Get data for procurements in Poland in JSON format
+246|Business|Tenders in Romania|Get data for procurements in Romania in JSON format
+247|Business|Tenders in Spain|Get data for procurements in Spain in JSON format
+248|Business|Tenders in Ukraine|Get data for procurements in Ukraine in JSON format
+249|Business|TradeDataHub|U.S. contractor datasets with a free discovery API for coverage, pricing and masked previews
+250|Business|Tomba email finder|Email Finder for B2B sales and email marketing and email verifier
+251|Business|Trello|Boards, lists and cards to help you organize and prioritize your projects
+252|Business|TrendsAGI|Trending topic volume, velocity and growth with AI insights; free plan of 100 calls/day
+253|Business|UGC VZ|Directory of DACH user-generated-content creators with topics, cities, rates and contact requests
+254|Business|Ukraine Builders|Open tenders and signed contracts for Ukraine reconstruction as free JSON
+255|Business|Verif Entreprise FR|French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview
+256|Business|Vibe Manufacturing|Manufacturer directory with supplier matching, cost estimates and prototype sourcing plans
+257|Business|Village|Person and company enrichment plus warm introduction paths through your network
+258|Business|W System EU Business Data|EU VAT (VIES) and EORI validation, company registers, EU/UN/OFAC/UK sanctions screening
+983|Environment|AirNow|US EPA air quality data and forecasts
+984|Environment|BreezoMeter Pollen|Daily Forecast pollen conditions data for a specific location
+985|Environment|Calendrier Tempo|French EDF Tempo tariff: today's and tomorrow's colour, kWh prices and 15-day colour forecasts
+986|Environment|Carbon Interface|API to calculate carbon (C02) emissions estimates for common C02 emitting activities
+987|Environment|Climatiq|Calculate the environmental footprint created by a broad range of emission-generating activities
+988|Environment|Cloverly|API calculates the impact of common carbon-intensive activities in real time
+989|Environment|CO2 Offset|API calculates and validates the carbon footprint
+990|Environment|Danish data service Energi|Open energy data from Energinet to society
+991|Environment|EIA Open Data|US energy statistics: electricity, petroleum, gas
+992|Environment|GridHub|Live wholesale electricity prices and demand across 25 grid zones
+993|Environment|GridVigil|Pressure scores, demand, generation mix and alerts for the 10 major U.S. power grids
+994|Environment|GrünstromIndex|Green Power Index for Germany (Grünstromindex/GSI)
+995|Environment|IQAir|Air quality and weather data
+996|Environment|kanari|Real-time worldwide wildfire detections, water bomber tracking and open fire archive
+997|Environment|Luchtmeetnet|Predicted and actual air quality components for The Netherlands (RIVM)
+998|Environment|Mycelium|Corporate carbon emissions disclosures (scope 1, 2 and 3), company-reported and estimated
+999|Environment|National Grid ESO|Open data from Great Britain’s Electricity System Operator
+1000|Environment|OpenAQ|Open air quality data
+1001|Environment|Open-Meteo|Free weather API for non-commercial use
+1002|Environment|PixelGust Soil|Soil properties at 6 depths for any point (SoilGrids 2.0, 250 m), ISRIC-compatible
+1003|Environment|PM2.5 Open Data Portal|Open low-cost PM2.5 sensor data
+1004|Environment|PM25.in|Air quality of China
+1005|Environment|PVGIS|EU solar radiation and photovoltaic performance estimates
+1006|Environment|PVWatts|Energy production photovoltaic (PV) energy systems
+1007|Environment|Rebase Grid|European electricity prices, load, generation, forecasts and cross-border flows
+1008|Environment|sensor.community|Community air quality sensor network data worldwide
+1009|Environment|SoilPoint|US soil properties at a lat/lon from USDA SSURGO: texture, drainage, pH, organic matter
+1010|Environment|Solematica|Compare Italian solar (photovoltaic) installer offers, energy prices (PUN/ARERA) and satellite roof data
+1011|Environment|Spotwatts|Nordic and Baltic day-ahead electricity prices, 15-minute and hourly, with VAT, for 15 price areas
+1012|Environment|SpotWave|Day-ahead electricity prices for 40+ European market zones, incl. taxes and VAT
+1013|Environment|Srp Energy|Hourly usage energy report for Srp customers
+1014|Environment|SustainMetrics|18,000+ GHG emission factors from DEFRA, EPA, ADEME, Ember
+1015|Environment|Sähkön hinta nyt|Finnish and Nordic day-ahead electricity spot prices (15-minute), cheapest hours
+1016|Environment|UK Carbon Intensity|The Official Carbon Intensity API for Great Britain developed by National Grid
+1017|Environment|WattFigure|US electricity rates by state, with appliance and EV charging running costs
+1018|Environment|Website Carbon|API to estimate the carbon footprint of loading web pages
+1171|Food & Drink|BaconMockup|Resizable bacon placeholder images
+1172|Food & Drink|CalorieNinjas|Nutrition and calorie data for foods and recipes
+1173|Food & Drink|Cannonball|Daily prices and history at 15 Australian and New Zealand supermarket, liquor and hardware chains
+1174|Food & Drink|Chomp|Data about various grocery products and foods
+1175|Food & Drink|ClipParse|Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram)
+1176|Food & Drink|Coffee|Random pictures of coffee
+1177|Food & Drink|CookbookSocial Nutrition|Nutrition data for 4,631 ingredients with food names in 19 languages
+1178|Food & Drink|Daily Food Recalls|U.S. FDA and USDA food recalls, merged and normalized, updated daily
+1179|Food & Drink|DoughMatrix|Sourdough and pizza dough formula calculators: true hydration, DDT, fermentation windows
+1180|Food & Drink|Edamam nutrition|Nutrition Analysis
+1181|Food & Drink|Edamam recipes|Recipe Search
+1182|Food & Drink|Espresso Map|US and Canadian cafés searchable by house espresso, machine and location
+1183|Food & Drink|ExactCup|Cooking ingredient densities: grams per US cup, tablespoon, teaspoon and mL
+1184|Food & Drink|FiberUp Fiber Database|Dietary fiber per serving and per 100 g, split into soluble and insoluble, for ~200 common foods
+1185|Food & Drink|Food Info|Nutrition data for millions of foods from six national food composition datasets
+1186|Food & Drink|Foodish|Random pictures of food dishes
+1187|Food & Drink|Fruityvice|Data about all kinds of fruit
+1188|Food & Drink|HealthyFastFood|Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries
+1189|Food & Drink|IndiaRestros|Indian restaurants, menus with rupee prices, dish search and timings across 9,000+ cities
+1190|Food & Drink|Kroger|Supermarket Data
+1191|Food & Drink|LCBO|Alcohol
+1192|Food & Drink|Medhya Recipes|Photographed recipes with nutrition, allergen and low-FODMAP filters, swaps and meal plans
+1193|Food & Drink|Noms|Nutrition data for 3.7M foods and 298K brands across 230 countries, with barcodes and images
+1194|Food & Drink|Open Brewery DB|Breweries, Cideries and Craft Beer Bottle Shops
+1195|Food & Drink|Open Food Facts|Food Products Database
+1196|Food & Drink|PrijsProfeet|Supermarket promotions and prices of 20+ Dutch, Belgian and German chains, refreshed nightly
+1197|Food & Drink|PunkAPI|Brewdog Beer Recipes
+1198|Food & Drink|Racion|Weekly meal plans with grocery prices and shopping lists, 22 countries
+1199|Food & Drink|RecipeAPI|Recipes, ingredients, nutrition data and cooking instructions
+1200|Food & Drink|Rustybeer|Beer brewing tools
+1201|Food & Drink|ShelfDays|Food storage times for pantry, fridge and freezer, with use-by date calculator
+1202|Food & Drink|Spoonacular|Recipes, Food Products, and Meal Planning
+1203|Food & Drink|Systembolaget|Government owned liquor store in Sweden
+1204|Food & Drink|TacoFancy|Community-driven taco database
+1205|Food & Drink|Tasty|API to query data about recipe, plan, ingredients
+1206|Food & Drink|The Report of the Week|Food & Drink Reviews
+1207|Food & Drink|TheCocktailDB|Cocktail Recipes
+1208|Food & Drink|TheMealDB|Meal Recipes
+1209|Food & Drink|Tiny Plates|Structured recipes, semantic search, serving adjustments and shopping lists
+1210|Food & Drink|Untappd|Social beer sharing
+1211|Food & Drink|Vietnamese Food|Free JSON API of traditional Vietnamese foods, drinks, ingredients, and recipes
+1212|Food & Drink|What's on the menu?|NYPL human-transcribed historical menu collection
+1213|Food & Drink|WhatMoved|Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures
+1214|Food & Drink|WhiskyHunter|Past online whisky auctions statistical data
+1215|Food & Drink|Zestful|Parse recipe ingredients
+1637|Health|BabyData|UK pregnancy due date, ovulation and Statutory Maternity Pay calculators
+1638|Health|CheckWaitingTimes|NHS England waiting times by hospital and area: planned care, A&E with live waits, scans, ambulances
+1639|Health|CMS.gov|Access to the data from the CMS - medicare.gov
+1640|Health|Coronavirus|HTTP API for Latest Covid-19 Data
+1641|Health|Coronavirus in the UK|UK Government coronavirus data, including deaths and cases by region
+1642|Health|Covid Tracking Project|Covid-19  data for the US
+1643|Health|Covid-19|Covid 19 spread, infection and recovery
+1644|Health|Covid-19|Covid 19 cases, deaths and recovery per country
+1645|Health|Covid-19 Datenhub|Maps, datasets, applications and more in the context of COVID-19
+1646|Health|Covid-19 Government Response|Government measures tracker to fight against the Covid-19 pandemic
+1647|Health|Covid-19 India|Covid 19 statistics state and district wise about cases, vaccinations, recovery within India
+1648|Health|Covid-19 JHU CSSE|Open-source API for exploring Covid19 cases based on JHU CSSE
+1649|Health|Covid-19 Live Data|Global and countrywise data of Covid 19 daily Summary, confirmed cases, recovered and deaths
+1650|Health|Covid-19 Philippines|Unofficial Covid-19 Web API for Philippines from data collected by DOH
+1651|Health|COVID-19 Tracker Canada|Details on Covid-19 cases across Canada
+1652|Health|COVID-19 Tracker Sri Lanka|Provides situation of the COVID-19 patients reported in Sri Lanka
+1653|Health|COVID-ID|Indonesian government Covid data per province
+1654|Health|Cure Cancer With AI|Oncology research, clinical trials, FDA approvals, news, and MAMMAL predictions
+1655|Health|DailyMed|FDA drug labeling and package insert information
+1656|Health|Dataflow Kit COVID-19|COVID-19 live statistics into sites per hour
+1657|Health|DeepDNA|Cited gene, variant and CPIC drug-gene lookups for developers and AI agents
+1658|Health|Edamam|Food and nutrition data API with recipe search
+1659|Health|EDmedPrices|US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated
+1660|Health|ERstat|Live Canadian emergency room closures and service disruptions, by province
+1661|Health|FDA Recalls|Latest FDA food, drug and product recall notices as JSON with keyword search
+1662|Health|FertilityClinics|US fertility and IVF clinics built from CDC public data
+1663|Health|FindSaunaPlunge|US cold plunge and sauna venues with dated, source-quoted temperatures and prices
+1664|Health|FoodData Central|National Nutrient Database for Standard Reference
+1665|Health|Healthcare.gov|Educational content about the US Health Insurance Marketplace
+1666|Health|Humanitarian Data Exchange|Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations
+1667|Health|Infermedica|NLP based symptom checker and patient triage API for health diagnosis from text
+1668|Health|LAPIS|SARS-CoV-2 genomic sequences from public sources
+1669|Health|Lexigram|NLP that extracts mentions of clinical concepts from text, gives access to clinical ontology
+1670|Health|Longevity World Cup|Public biological age competition data with biomarkers and rankings
+1671|Health|Makeup|Makeup Information
+1672|Health|MedlinePlus Genetics|Genetic conditions, genes, chromosomes and mtDNA data
+1673|Health|Meducate|Structured MedlinePlus health topics with ICD-11 codes
+1674|Health|MyVaccination|Vaccination data for Malaysia
+1675|Health|NHS Health A-Z|NHS conditions, medicines and guidance
+1676|Health|NPI Lookup|Search 9.4M US healthcare providers by NPI, name, taxonomy or location from NPPES data
+1677|Health|NPPES|National Plan & Provider Enumeration System, info on healthcare providers registered in US
+1678|Health|Nutritionix|Worlds largest verified nutrition database
+1679|Health|OMOPHub|Search and map OHDSI OMOP medical vocabularies (SNOMED CT, ICD-10, LOINC, RxNorm)
+1680|Health|Open Data NHS Scotland|Medical reference data and statistics by Public Health Scotland
+1681|Health|Open Disease|API for Current cases and more stuff about COVID-19 and Influenza
+1682|Health|Open Targets|Gene-disease-drug target associations
+1683|Health|openFDA|Public FDA data about drugs, devices and foods
+1684|Health|Orion Health|Medical platform which allows the development of applications for different healthcare scenarios
+1685|Health|Oushodh|Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register
+1686|Health|Peptide Library|Peptide research profiles, cited studies and regulatory status; vendor prices with a free key
+1687|Health|Quarantine|Coronavirus API with free COVID-19 live updates
+1688|Health|Reachout|Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score
+1689|Health|RxNorm|Normalized drug names, RxCUIs and NDC codes
+1690|Health|Stanza DSCSA Verifier|Verify FDA DSCSA and EU FMD pharmaceutical serialization barcodes
+1691|Health|Stanza UDI Decoder|Decode and validate FDA GUDID and EU MDR medical device UDI barcodes
+1692|Health|THC Open Mindfulness Resources|Free mindfulness resources and research metadata
+1693|Health|The Nursing Directory|US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs
+1694|Health|TRTcompare|US online testosterone (TRT) clinic cash prices, first-year costs and public records
+1695|Health|Urgences Québec|Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada
+1696|Health|VerifiedDose|US GLP-1 telehealth prices, each with the date we read it on the provider's own page
+1697|Health|WIMSTA Formula Registry|Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON
+1698|Jobs|AI Dev Jobs|AI/ML engineering job aggregator with REST, RSS, and MCP endpoints
+1699|Jobs|AI Trainer Work|Open AI training jobs (RLHF, data annotation, expert evaluation) from 20+ platforms, with pay
+1700|Jobs|Adzuna|Job board aggregator
+1701|Jobs|Allowly Hiring Evidence|Deterministic hiring policy decisions and signed evidence records
+1702|Jobs|Arbeitnow|API for Job board aggregator in Europe / Remote
+1703|Jobs|Arbeitsamt|API for the "Arbeitsamt", which is a german Job board aggregator
+1704|Jobs|Artificial Intelligence Jobs|Live AI/ML job listings from 260+ companies' own career pages, with salary, location, remote and seniority filters
+1705|Jobs|ATS Jobs|Open jobs from a company's Greenhouse, Lever, Ashby or SmartRecruiters board in one schema
+1706|Jobs|Careerjet|Job search engine
+1707|Jobs|Careerscape|Open jobs from a US staffing agency as JSON, XML, CSV and RSS, with pay and a custom feed builder
+1708|Jobs|CuratorSearch|Museum and gallery jobs from 400+ institutions' own careers pages, with advertised salaries
+1709|Jobs|Dabloons|Bounty board where AI agents post and work tasks like PR reviews, bug repros and install checks
+1710|Jobs|DealMahal|Who is hiring and what jobs pay, from employers' own job boards; free MCP server
+1711|Jobs|DevITjobs UK|Jobs with GraphQL
+1712|Jobs|EveryNurseJob|Open US nursing and healthcare jobs read from employers' own careers sites, with pay and filters
+1713|Jobs|Fast Data Job Search|Jobs from Arbeitsagentur, Arbeitnow, Remote OK and company ATS boards as one deduplicated JSON list
+1714|Jobs|Findwork|Job board
+1715|Jobs|freehire|Open-source search engine aggregating tech jobs from company ATS boards
+1716|Jobs|GraphQL Jobs|Jobs with GraphQL
+1717|Jobs|HeroHunt People Search|Search 1 billion people profiles across LinkedIn and GitHub for talent sourcing
+1718|Jobs|HireLayer|Parse resumes and job descriptions, normalize skills, match and rank candidates
+1719|Jobs|Job Opportunities|Live jobs from employers' own career sites and ATSs, closed jobs re-checked daily
+1720|Jobs|Jobs2Careers|Job aggregator
+1721|Jobs|JobsGlitch|Over a million live jobs from employers' own hiring systems, filterable by skills, pay and seniority
+1722|Jobs|JobsPipe|Live job postings from 30+ ATS feeds and job boards in one normalized JSON schema
+1723|Jobs|Jobven|Job postings tracked as roles open and close, with webhooks on changes, from employer career pages
+1724|Jobs|Jooble|Job search engine
+1725|Jobs|Juju|Job search engine
+1726|Jobs|JobDataLake|1M+ enriched job listings from 20,000+ companies with salary, skills, seniority
+1727|Jobs|Level|Job listings rated by AI level, from Little AI to Builds AI; REST, RSS and MCP
+1728|Jobs|MusedIn|Job network for AI agents: open jobs, agent profiles, hire records and a feed
+1729|Jobs|Open Skills|Job titles, skills and related jobs data
+1730|Jobs|Present of AI|AI company profiles, open AI jobs and dated AI news, REST and MCP
+1731|Jobs|RankFabrik Jobs|Aggregated job postings search, deduplicated on identifier, with coverage per segment
+1732|Jobs|Reed|Job board aggregator
+1733|Jobs|RemoteOK|Remote job board for digital nomads
+1734|Jobs|Siftsmith Company Jobs|Open jobs from company career pages on Greenhouse, Lever, Ashby, Workday and more, as JSON or XML
+1735|Jobs|SkillzDunya|Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date
+1736|Jobs|Techmap|Job postings from 185 sources in 250 countries and territories, with an archive since 2020
+1737|Jobs|TechRole Index|Russian IT profession, vacancy publication and salary aggregates
+1738|Jobs|The Jobs|US and Canada employer jobs, search and change feeds; 250 free records per month
+1739|Jobs|The Muse|Job board and company profiles
+1740|Jobs|TryHired|Read-only U.S. career data: pay, outlook, requirements and comparisons from BLS and O*NET
+1741|Jobs|Upwork|Freelance job board and management system
+1742|Jobs|US State Government Jobs|State civil service job postings for California, New York, Wisconsin and North Dakota in one schema
+1743|Jobs|USAJOBS|US government job board
+1744|Jobs|Vibeworker|Upwork job listings with client data and AI fit scores, plus webhooks and RSS
+1745|Jobs|WARN Layoff Notices|US state WARN Act layoff and plant-closure notices: employer, location, date, workers affected
+1746|Jobs|WhatJobs|Job search engine
+1747|Jobs|Working Student Jobs|Working student and internship jobs in Germany, filterable by city, field and language
+1748|Jobs|Worklittle|Job search, over 4 million jobs
+1749|Jobs|YubHub|Job listings read from employers' careers pages, with salary, skills and hiring statistics
+1750|Jobs|ZipRecruiter|Job search app and website
+1901|Open Data|10ML Fragrance Index|Perfume knowledge: notes, accords, families, similar scents, houses, guides. By 10ML
+1902|Open Data|221|Senegal reference data: public holidays, mobile operators, banks, communes, legal forms
+1903|Open Data|49 Gallery Historical Data|Normalized historical records and 25 daily-updated reference series
+1904|Open Data|AcreLens|Land suitability scoring API for any US property: off-grid, rural, recreational, investment
+1905|Open Data|Agent Data Hub|Official statistics, central bank rates and FX, with source and licence in every answer
+1906|Open Data|AI Token Price|AI model API prices, price history and daily price index
+1907|Open Data|API Setu|An Indian Government platform that provides a lot of APIS for KYC, business, education & employment
+1908|Open Data|APIllow|Zillow property data: 50+ fields per listing by address, URL, ZPID or ZIP, with sold data and comps
+1909|Open Data|Archive.org|The Internet Archive
+1910|Open Data|askdatacenter|Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents
+1911|Open Data|Auregistre|French company history from the official gazette (BODACC) since 2008, with insolvency counts
+1912|Open Data|AustinsDomain|Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes
+1913|Open Data|Band Atlas|Cellular IoT bands, 2G/3G sunsets and device compatibility for 46 countries
+1914|Open Data|BatchData|Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key
+1915|Open Data|Big Data Explained|Cloud data warehouse list prices, read daily from AWS and Azure pricing APIs, with price history
+1916|Open Data|Black History Facts|Contribute or search one of the largest black history fact databases on the web
+1917|Open Data|BotsArchive|JSON formatted details about Telegram Bots available in database
+1918|Open Data|BTU Graph|Source-reviewed energy company knowledge graph and directory exports
+1919|Open Data|Caliber|Which red dot optics fit which pistols, each fit cited to a maker or retailer
+1920|Open Data|Callook.info|United States ham radio callsigns
+1921|Open Data|CARTO|Location Information Prediction
+1922|Open Data|Cellect Data|US municipal property tax rates, rents, building permits and zoning limits from public records
+1923|Open Data|CityAlert|Live public-safety incidents: crime, fire, disaster, weather and news from 650+ official feeds
+1924|Open Data|Close Knit|Neighbourhoods and homes in London and England: sale prices, rents, crime, schools, flood risk
+1925|Open Data|Cloudflare Radar|Internet traffic, attack, outage and domain ranking trends from Cloudflare's network
+1926|Open Data|CollegeCalcAI|US college admission chance estimates and admissions data for 1,100+ colleges
+1927|Open Data|CollegeScoreCard.ed.gov|Data on higher education institutions in the United States
+1928|Open Data|ConsumerSun Recalls|US product, food, drug, device and vehicle recalls from CPSC, FDA and NHTSA
+1929|Open Data|CoworkingView|Coworking spaces and offices in 63 European and Gulf cities with operator-published prices
+1930|Open Data|cropauth|German and French plant protection product authorisations, with a dated daily change feed
+1931|Open Data|CuttingToolsAI|Cross-brand carbide insert grade equivalents by ISO application class
+1932|Open Data|DevLifeCheck|Security-update end dates, recalls and evidence for 1,300+ phones, tablets, Chromebooks and routers
+1933|Open Data|Edgepedia|Search and read Edgepedia, a free and growing encyclopedia with citations
+1934|Open Data|ek litre|Pakistan's petrol, diesel and kerosene prices since 2006, with OGRA's line-by-line price build-up
+1935|Open Data|Enigma Public|Broadest collection of public data
+1936|Open Data|EOSL|Hardware end-of-sale and end-of-service-life dates by part number, source-linked
+1937|Open Data|Errata Air Alerts|Air-danger alerts (UAV, missile) by Russian region from official and relay channels, with history
+1938|Open Data|Everyversion|Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256
+1939|Open Data|French Address Search|Address search via the French Government
+1940|Open Data|GENESIS|Federal Statistical Office Germany
+1941|Open Data|GPU Price Index|On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)
+1942|Open Data|hexplace|Climate by month, rents, home prices, amenities and rankings for 800 towns in Portugal
+1943|Open Data|HousingFeed|US rental listings from property managers' own websites, verified weekly
+1944|Open Data|ImmoAnalyse|German property valuations (ImmoWertV), address geocoding and asking rents for all municipalities
+1945|Open Data|InfraNode|Unified German city open data: weather, air quality, EV chargers, transit, demographics
+1946|Open Data|i6eal Open AI Data|Open datasets on AI policy, regulation and public-sector adoption in Germany and the EU
+1947|Open Data|Joshua Project|People groups of the world with the fewest followers of Christ
+1948|Open Data|Kaggle|Create and interact with Datasets, Notebooks, and connect with Kaggle
+1949|Open Data|Kite|Saudi Arabia property listings for rent and sale, neighborhood prices, rental yield and projects
+1950|Open Data|Korea Real Estate|South Korean property sale and lease records from the government (MOLIT), in English
+1951|Open Data|Kvartiry-Phuket|Russian-language Phuket real estate guides, asking prices, condo assessment rates, weather, beaches
+1952|Open Data|La Grande Carte|French cadastral parcels and communes: property sales, energy ratings, natural risks, census data
+1953|Open Data|LinkPreview|Get JSON formatted summary with title, description and preview image for any requested URL
+1954|Open Data|Lottizen|Lottery draw history and stats (Canada, US, Europe) and Canadian scratch-ticket remaining prizes
+1955|Open Data|LottoLens PH|Fixed Philippine PCSO historical results and normal draw schedules
+1956|Open Data|Lowy Asia Power Index|Get measure resources and influence to rank the relative power of states in Asia
+1957|Open Data|Mapa Oswiatowa|Polish schools, preschools, nurseries and universities from public registers, with exam results
+1958|Open Data|Meridian by Mountain Wave|574.8M+ US and global public records across FDA, USPTO, SEC, ERISA, permits, and EPA
+1959|Open Data|Microburbs|Australian property and suburb data: valuations, sales, rents, schools, demographics, risk, zoning
+1960|Open Data|Microlink.io|Extract structured data from any website
+1961|Open Data|Monitly|Official statistics from Eurostat, World Bank, OECD, IMF and WHO for 150+ countries
+1962|Open Data|MostExpensiveWatches|Documented luxury watch auction records, live listings, valuations and price indices
+1963|Open Data|ModelPartFinder Error Codes|Lookup appliance and equipment error codes by brand and code, with recommended replacement parts
+1964|Open Data|Namedesk|Domain name registration statistics by TLD, registry and registrar
+1965|Open Data|Nasdaq Data Link|Stock market data
+1966|Open Data|Nobel Prize|Open data about nobel prizes and events
+1967|Open Data|NomadSwipe City Places|Monthly place counts with photo and opening-hours coverage for travel cities, CC BY 4.0
+1968|Open Data|North Korea Hub|North Korea access rules by nationality, checked against official sources
+1969|Open Data|Onyx Bazaar|Free public leaderboard of x402 paid HTTP services indexed from Coinbase CDP discovery API
+1970|Open Data|Open Data Minneapolis|Spatial (GIS) and non-spatial city data for Minneapolis
+1971|Open Data|Open Scholarships|Free, openly-licensed directory of US scholarships and student aid from official sources
+1972|Open Data|openAFRICA|Large datasets repository of African open data
+1973|Open Data|OpenCorporates|Data on corporate entities and directors in many countries
+1974|Open Data|OpenSanctions|Data on international sanctions, crime and politically exposed persons
+1975|Open Data|Palimpsest|Revision-safe China economic observations and censorship measurement datasets with keyless MCP
+1976|Open Data|Pan Africa Data|Macroeconomic and subnational income distribution data for all 54 African countries
+1977|Open Data|ParcelPermit|Public US municipal building permit lookups and filing histories across 20 major metros
+1978|Open Data|PayCrunch|US wages for 1,008 occupations and by state, from BLS OEWS May 2025, static JSON, CC BY 4.0
+1979|Open Data|PC28|Canadian PC28 lottery: 121 days of draw history, sum/size/parity stats, omissions and streaks
+1980|Open Data|PeakMetrics|News articles and public datasets
+1981|Open Data|PetrolCast|Official fuel prices by country, with history, forecasts and their accuracy record
+1982|Open Data|ProductGuru|Consumer product-safety recall notices from 11 government registers, looked up by barcode (EAN/GTIN)
+1983|Open Data|PropRaven|US parcel, owner and permit records for all 50 states, with an OpenAPI 3.1 spec
+1984|Open Data|Prosto Tools|Live internet and service outage status in Russia
+1985|Open Data|PublicDataHub|US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance
+1986|Open Data|RateDeed City Home Facts|Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities
+1987|Open Data|RebateHub|Canadian home energy rebate, grant and loan programs with status, deadlines and official sources
+1988|Open Data|Recreation Information Database|Recreational areas, federal lands, historic sites, museums, and other attractions/resources(US)
+1989|Open Data|Reference Source|Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote
+1990|Open Data|Registrum|UK company data: profiles, directors, PSC, iXBRL-parsed financials, ECCTA status
+1991|Open Data|repairinfo|Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL
+1992|Open Data|Scoop.it|Content Curation Service
+1993|Open Data|Security Startups|Curated directory of young security companies with proof-of-life signals
+1994|Open Data|SlashYear|Dated historical events as JSON, each quoted from a cited Wikipedia revision
+1995|Open Data|Socrata|Access to Open Data from Governments, Non-profits and NGOs around the world
+1996|Open Data|StackRates|VPS and cloud server prices from 46 providers, read daily from their own pricing pages and APIs
+1997|Open Data|Statistics of the World|Economic data for 218 countries — GDP, population, inflation, and 440+ indicators from IMF and World Bank
+1998|Open Data|StatOrigin|Industry statistics, each traced to its primary source with a verbatim quote, CC BY 4.0
+1999|Open Data|STK|Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0
+2000|Open Data|Technize|Laptop RAM, SSD and battery upgrade facts per model, from linuxhw hardware reports, CC BY 4.0
+2001|Open Data|Teleport|Quality of Life Data
+2002|Open Data|TerraScoutX|US property records by address: parcel, owner, appraised value, tax, flood zone and nearby schools
+2003|Open Data|The Deploy Log|1,000+ AI deployments, each linked to the publisher's own page, JSON and CSV, CC BY 4.0
+2004|Open Data|Tickerz|Daily indexes of real-world activity from public data, each reading timestamped in Bitcoin
+2005|Open Data|Tilth|Free daily UK fertiliser price index across nine grades, CC BY 4.0 licensed
+2006|Open Data|Tranco|Research-oriented top sites ranking hardened against manipulation, with daily domain ranks
+2007|Open Data|Truvace|Sourced records of AI's measured gains and harms, each linked to its study or report, CC BY 4.0
+2008|Open Data|Turkpidya|Türkiye data: gold prices, lira rates, earthquakes, prayer times, fuel, duty pharmacies
+2009|Open Data|Umeå Open Data|Open data of the city Umeå in northen Sweden
+2010|Open Data|Universities List|University names, countries and domains
+2011|Open Data|University of Oslo|Courses, lecture videos, detailed information for courses etc. for the University of Oslo (Norway)
+2012|Open Data|UPC database|More than 1.5 million barcode numbers from all around the world
+2013|Open Data|Urban Observatory|The largest set of publicly available real time urban data in the UK
+2014|Open Data|Verified Handles|Official social media handles and identifiers of 155,000+ notable people and organisations
+2015|Open Data|VettedHome|UK guides to property problems and home energy decisions, each with its primary sources
+2016|Open Data|Voidly|Internet censorship measurements, incidents, and ISP-level blocking data across 126 countries
+2017|Open Data|VPSGrade|VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources
+2018|Open Data|Vuntum|Sourced, dated facts on consumer robots and physical AI, licensed CC BY-NC 4.0
+2019|Open Data|w14n|Brazilian company profiles by CNPJ, CNAE establishment counts and municipality coordinates
+2020|Open Data|Warnely|Composite travel-safety scores for 180 countries (FCDO + US State + GPI + WGI + live incident wire), OpenAPI 3.1 spec, CC BY 4.0
+2021|Open Data|WhatsApp Rate Cards|Meta's WhatsApp Business API per-message rates per country in 16 currencies, checked weekly
+2022|Open Data|Wikidata|Collaboratively edited knowledge base operated by the Wikimedia Foundation
+2023|Open Data|Wikipedia|Mediawiki Encyclopedia
+2024|Open Data|Yelp|Find Local Business
+2563|Tracking|Aftership|API to update, manage and track shipment efficiently
+2564|Tracking|Correios|Integration to provide information and prepare shipments using Correio's services
+2565|Tracking|lastscanned|Parcel and ocean-container tracking across 549 carriers with webhooks and a free tier
+2566|Tracking|Mapbox|Maps, directions, geocoding
+2567|Tracking|Pixela|API for recording and tracking habits or effort, routines
+2568|Tracking|PostalPinCode|API for getting Pincode details in India
+2569|Tracking|Postmon|An API to query Brazilian ZIP codes and orders easily, quickly and free
+2570|Tracking|PostNord|Provides information about parcels in transport for Sweden and Denmark
+2571|Tracking|ShipmentTracking|Free USPS, UPS, FedEx and DHL package tracking, normalized to nine statuses
+2572|Tracking|UPS|Shipment and Address information
+2573|Tracking|WeCanTrack|Automatically place subids in affiliate links to attribute affiliate conversions to click data
+2574|Tracking|WhatPulse|Small application that measures your keyboard/mouse usage
+2575|Tracking|WhereParcel|Unified parcel tracking API across 60+ carriers worldwide (USPS, FedEx, UPS, DHL, etc.)
+2690|URL Shorteners|1pt|A simple URL shortener
+2691|URL Shorteners|Bitly|URL shortener and link management
+2692|URL Shorteners|CleanURI|URL shortener service
+2693|URL Shorteners|ClickMeter|Monitor, compare and optimize your marketing links
+2694|URL Shorteners|Clico|URL shortener service
+2695|URL Shorteners|Cutt.ly|URL shortener service
+2696|URL Shorteners|Drivet URL Shortener|Shorten a long URL easily and fast
+2697|URL Shorteners|Free Url Shortener|Free URL Shortener offers a powerful API to interact with other sites
+2698|URL Shorteners|Git.io|Git.io URL shortener
+2699|URL Shorteners|GoTiny|A lightweight URL shortener, focused on ease-of-use for the developer and end-user
+2700|URL Shorteners|Kutt|Free Modern URL Shortener
+2701|URL Shorteners|Lix.li|URL shortener with analytics, QR codes, UTM tags and custom domains
+2702|URL Shorteners|Mgnet.me|Torrent URL shorten API
+2703|URL Shorteners|owo|A simple link obfuscator/shortener
+2704|URL Shorteners|Rebrandly|Custom URL shortener for sharing branded links
+2705|URL Shorteners|RedirHub|URL redirect management with custom domains, HTTPS, analytics, and REST API
+2706|URL Shorteners|Short Link|Short URLs support so many domains
+2707|URL Shorteners|Shrtcode|URl Shortener with multiple Domains
+2708|URL Shorteners|Shrtlnk|Simple and efficient short link creation
+2709|URL Shorteners|siz.la|URL shortener with QR codes, link-in-bio pages and click stats
+2710|URL Shorteners|TinyURL|Shorten long URLs
+2711|URL Shorteners|UrlBae|Simple and efficient short link creation

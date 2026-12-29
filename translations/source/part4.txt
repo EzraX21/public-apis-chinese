@@ -1,0 +1,449 @@
+70|Art & Design|3DTexel|Search free CC0 PBR materials, HDRIs, decals and 3D models for games
+71|Art & Design|Améthyste|Generate images for Discord users
+72|Art & Design|Art Institute of Chicago|Art
+73|Art & Design|ColorID|Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code
+74|Art & Design|Colormind|Color scheme generator
+75|Art & Design|ColourLovers|Get various patterns, palettes and images
+76|Art & Design|Cooper Hewitt|Smithsonian Design Museum
+77|Art & Design|Dribbble|Discover the world’s top designers & creatives
+78|Art & Design|Drint|3D packaging mockups and print-ready dielines (FEFCO, ECMA) at any size
+79|Art & Design|DummyImage|Generate placeholder images with custom size, colors and text
+80|Art & Design|DummyImg|Generate placeholder images of any size with custom text, colors, fonts and formats
+81|Art & Design|EmojiHub|Get emojis by categories and groups
+82|Art & Design|Europeana|European Museum and Galleries content
+83|Art & Design|Face Shape Guide Lookup|Read-only lookup for published face-shape guide records
+84|Art & Design|Favicondl|Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks
+85|Art & Design|favicons|Any website's icon as a sandboxed 128x128 SVG with light/dark theme colors, plus 17 icon packs
+86|Art & Design|Harvard Art Museums|Art
+87|Art & Design|Icon Horse|Favicons for any website, with fallbacks
+88|Art & Design|Iconfinder|Icons
+89|Art & Design|Iconify|Search and fetch SVG icons from 200+ open source icon sets
+90|Art & Design|Icons8|Icons (find "search icon" hyperlink in page)
+91|Art & Design|Internet Aesthetics|168 named visual styles with palettes, fonts, rules and credited references to real websites
+92|Art & Design|JamFrame|Fill your design templates with data to render images, carousels, PDFs and MP4 videos
+93|Art & Design|Logoapi Favicons|Favicon for any website by domain: curated SVG, else the site's own favicon, else a name tile
+94|Art & Design|Lordicon|Icons with predone Animations
+95|Art & Design|Metropolitan Museum of Art|Met Museum of Art
+96|Art & Design|Noun Project|Icons
+97|Art & Design|Paint Color HQ|Closest real paint colors across 13 brands for any hex value, scored with CIEDE2000
+98|Art & Design|PHP-Noise|Noise Background Image Generator
+99|Art & Design|pic2svg|Trace raster images to SVG with a free daily allowance
+100|Art & Design|PickShade|Convert colors, check WCAG and APCA contrast, build palettes, gradients and tokens
+101|Art & Design|Pixel Encounter|SVG Icon Generator
+102|Art & Design|raFont|1,500+ free downloadable fonts with categories, tags and preview images
+103|Art & Design|Rijksmuseum|RijksMuseum Data
+104|Art & Design|Smithsonian Open Access|Smithsonian collection metadata and open-access digital media
+105|Art & Design|The Color API|Convert and generate color schemes
+106|Art & Design|Thisispaper|Curated architecture, design, photography and art projects with visual-similarity and taste metadata
+107|Art & Design|UpRes|AI image upscaling to 8K with 18 models (Real-ESRGAN, SeedVR2, AuraSR)
+108|Art & Design|Text-till-Kladdesign|AI fashion design generator — transform Swedish text into clothing concepts
+109|Art & Design|Word Cloud|Easily create word clouds
+459|Currency Exchange|Currencylayer|Exchange rates and currency conversion
+460|Currency Exchange|Exchangerate.host|Foreign exchange & crypto rates API (keyless access ended 2023)
+461|Currency Exchange|Exchangeratesapi.io|Exchange rates with currency conversion
+462|Currency Exchange|Fixer|Exchange rates and currency conversion
+463|Currency Exchange|1Forge|Forex currency market data
+464|Currency Exchange|AllRatesToday|Official exchange rates published by 121 central banks and tax authorities, keyless latest table
+465|Currency Exchange|Amdoren|Free currency API with over 150 currencies
+466|Currency Exchange|api-mint|Free utility APIs: timezone, forex rates, crypto prices, page metadata
+467|Currency Exchange|Bank of Russia|Exchange rates and currency conversion
+468|Currency Exchange|Central Bank of Uzbekistan|Official exchange rates and currency conversion
+469|Currency Exchange|CROZAX|Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR
+470|Currency Exchange|Currency-api|Free Currency Exchange Rates API with 150+ Currencies & No Rate Limits
+471|Currency Exchange|CurrencyBeacon|Real-time and historical currency exchange rates with free tier
+472|Currency Exchange|CurrencyFreaks|Provides current and historical currency exchange rates with free plan 1K requests/month
+473|Currency Exchange|CurrencyScoop|Real-time and historical currency rates JSON API
+474|Currency Exchange|Czech National Bank|A collection of exchange rates
+475|Currency Exchange|Daleelak|Egyptian bank and dealer exchange rates, gold and silver prices
+476|Currency Exchange|DolarKaç|Turkish lira exchange rates, gold and crypto prices from the Istanbul free market
+477|Currency Exchange|Economia.Awesome|Portuguese free currency prices and conversion with no rate limits
+478|Currency Exchange|ExchangeRate-API|Free currency conversion
+479|Currency Exchange|Exchangerate.dev|Live & historical FX, 168 pairs back to 1999, Frankfurter-compatible, free 10k/mo
+480|Currency Exchange|Frankfurter|Exchange rates, currency conversion and time series
+481|Currency Exchange|FreeCurrency|Real-time and historical foreign exchange rates
+482|Currency Exchange|FreeForexAPI|Real-time foreign exchange rates for major currency pairs
+483|Currency Exchange|Fulusly|Exchange rates for 144 currencies with daily history back to the 1990s, English and Arabic
+484|Currency Exchange|FXpeek|Source-linked historical reference exchange rates with CSV, JSON and an MCP server
+485|Currency Exchange|National Bank of Poland|A collection of currency exchange rates (data in XML and JSON)
+486|Currency Exchange|Nerkhsanj|Iran free-market USD, EUR, CNY, gold and coin rates in toman, live and daily archive since 2010
+487|Currency Exchange|Open Exchange Rates|Live and historical exchange rates for 200+ currencies with free tier
+488|Currency Exchange|paralelo.bo|Bolivia parallel-market USD/BOB exchange rate, aggregated from P2P sources every 60s
+489|Currency Exchange|Quotelinks Exchange Rates|ECB daily euro reference rates for 30 currencies since 1999, with conversion; Frankfurter v1 format
+490|Currency Exchange|Rate-API|Hourly exchange rates for 160+ currencies in JSON, XML or CSV with free plan 2,500 requests/month
+491|Currency Exchange|TaxID|EU VAT number validation with company name and address lookup across all 27 member states
+492|Currency Exchange|VATComply.com|Exchange rates, geolocation and VAT number validation
+493|Currency Exchange|VeriApi|Turkish exchange rates, gold prices, prayer times, earthquakes and holidays
+494|Currency Exchange|XRates|Latest and historical exchange rates aggregated from ECB, CBR and open data feeds, 300+ currencies
+902|Email|mailboxlayer|Email address validation
+903|Email|AgentiSend|Transactional email API for apps, with per-key send budgets and a kill switch for AI agents
+904|Email|AGPC Domain Check|Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report
+905|Email|anon.li|Create and manage anonymous email aliases, forwarding recipients and custom domains
+906|Email|Atomic Mail|Email for AI agents: programmatic inbox creation and send/receive over JMAP
+907|Email|B2B Email & Domain Scorer|Email verification: MX, disposable/free/role detection, typo fix and a keep/fix/drop action
+908|Email|Best Temp Mail|Disposable inboxes for automated email testing, with OTP extraction
+909|Email|BounceLayer|Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all
+910|Email|Cloudmersive Validate|Validate email addresses, phone numbers, VAT numbers and domain names
+911|Email|ContactLint|Validate email syntax, MX, disposable and role addresses with typo suggestions, plus phone numbers
+912|Email|Disban|Classify email domains as disposable, free, alias, testing or parked to block fake signups
+913|Email|Disify|Validate and detect disposable and temporary email addresses
+914|Email|DropMail|GraphQL API for creating and managing ephemeral e-mail inboxes
+915|Email|Email Spam Tester|Send a test message and get a spam score, 41 checks with RFC citations and a fix plan
+916|Email|EmailDomainCheck|Disposable email domain check against four open blocklists, domain only
+917|Email|EmailJS|Send emails directly from client-side JavaScript without a backend server
+918|Email|Email Validation|Validate email addresses for deliverability and spam
+919|Email|Email Validator by LifeStep|Validate email syntax and MX, detect disposable/role addresses, suggest typo fixes
+920|Email|Email Verifier|Verify emails for deliverability, disposable domains, role addresses and typos
+921|Email|Emailit|EU-hosted transactional email API, inbound email, webhooks and DMARC (3,000 free/mo)
+922|Email|EVA|Validate email addresses
+923|Email|Fake Email|Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link
+924|Email|Guerrilla Mail|Disposable temporary Email addresses
+925|Email|ImprovMX|API for free email forwarding service
+926|Email|inboxsink|Disposable inboxes for end-to-end tests that wait for the email and extract OTP codes
+927|Email|Kickbox|Email verification API
+928|Email|Kiprio Email Validate|Free email validation: MX check, disposable detection, syntax
+929|Email|mail.gw|10 Minute Mail
+930|Email|mail.tm|Temporary Email Service
+931|Email|MailboxValidator|Validate email address to improve deliverability
+932|Email|MailChannels|Send transactional email over HTTPS with official JavaScript, Python and PHP SDKs
+933|Email|MailCheck.ai|Prevent users to sign up with temporary email addresses
+934|Email|mailfloss|Stop spam signups: block disposable and invalid emails and suggest typo fixes. 500 free a month
+935|Email|Mailfornet|Disposable inboxes for end-to-end signup tests, with long-polling and HMAC-signed webhooks
+936|Email|MailMint|Parse inbound emails into JSON fields you define, each with a confidence score and evidence
+937|Email|MailRambo|Verify email deliverability with a strict yes/no, disposable and catch-all detection
+938|Email|MailSenpai DNS Check|Check a domain's SPF, DKIM, DMARC and MX records and get what to fix, with the values to publish
+939|Email|MailTester Ninja|Verify email addresses live with the mail server, catch-all and disposable detection, free tier
+940|Email|Mailtrap|Email API and SMTP for sending transactional and bulk emails, with email testing sandbox for safe development
+941|Email|MyTempMail|Disposable receive-only inboxes for testing signup and verification emails
+942|Email|Nitrosend|Send marketing and transactional email; manage contacts, segments and flows
+943|Email|PostStack|EU-hosted email API for transactional and marketing email, with contacts, broadcasts, and analytics
+944|Email|RankFabrik Verify|Validate email addresses for deliverability, syntax and disposable detection
+945|Email|Sendfinery|Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers
+946|Email|Sendgrid|A cloud-based SMTP provider that allows you to send emails without having to maintain email servers
+947|Email|Sendinblue|A service that provides solutions relating to marketing and/or transactional email and/or SMS
+948|Email|SendRaven|Email for AI agents: send email, receive replies as threads, with per-key send limits and approvals
+949|Email|Sequenzy|Email campaigns, subscribers and transactional email with 2,500 free emails/month
+950|Email|SMTPfast|Send transactional email, manage contacts and broadcasts, free 3,000 emails/month
+951|Email|StopMailing|Disposable email addresses with a free, no-signup REST API
+952|Email|TempMailGrab|Disposable inboxes for email testing with OTP extraction and webhooks
+953|Email|Transmitly|Transactional email API and SMTP relay with inbound inboxes and delivery states
+954|Email|TrustLookup|Verify email syntax, MX and live mailbox; detect disposable, role and catch-all addresses
+955|Email|uchecker|Bulk email verification with full SMTP server responses
+956|Email|Unitpost|Send transactional email, campaigns and SMS; free for 5,000 emails a month
+957|Email|Verifier|Verifies that a given email is real
+958|Email|Vetto|Check email domains in bulk for disposable providers and dead domains, no key needed
+959|Email|Xeramail Temp Mail|Temp email address REST API for privacy, testing, automation with OTP extraction
+960|Email|ZeroBounce|Validate and score email addresses, find business emails and check recent inbox activity
+1216|Games & Comics|ActivityForge|Generate kids' activity puzzles (word searches, mazes, dot-to-dots) with verified answer keys
+1217|Games & Comics|AmiiboAPI|Nintendo Amiibo Information
+1218|Games & Comics|Animal Crossing: New Horizons|API for critters, fossils, art, music, furniture and villagers
+1219|Games & Comics|API Skins|CS2 skin prices across marketplaces, buy orders, sales, item data, inventories and a 3D skin viewer
+1220|Games & Comics|Astroworld|Free Minecraft data: mobs, biomes, items, enchantments, structures, commands, versions, achievements, trades
+1221|Games & Comics|Autochess VNG|Rest Api for Autochess VNG
+1222|Games & Comics|Barter.VG|Provides information about Game, DLC, Bundles, Giveaways, Trading
+1223|Games & Comics|Battle.net|Diablo III, Hearthstone, StarCraft II and World of Warcraft game data APIs
+1224|Games & Comics|Board Game Geek|Board games, RPG and videogames
+1225|Games & Comics|Brawl Stars|Brawl Stars Game Information
+1226|Games & Comics|Bugsnax|Get information about Bugsnax
+1227|Games & Comics|CagePixel|Daily and practice puzzle library: Killer Sudoku, Jigsaw Sudoku and Nonogram, with solutions
+1228|Games & Comics|Call of Duty Mobile|Unofficial API for CODM player data and daily cache claiming
+1229|Games & Comics|CardZ Marketcap|Daily PSA 10 market cap, prices and population for Pokémon and One Piece cards
+1230|Games & Comics|CheapShark|Steam/PC Game Prices and Deals
+1231|Games & Comics|Chess.com|Chess.com read-only REST API
+1232|Games & Comics|Chuck Norris Database|Jokes
+1233|Games & Comics|Clash of Clans|Clash of Clans Game Information
+1234|Games & Comics|Clash Royale|Clash Royale Game Information
+1235|Games & Comics|Comic Vine|Comics
+1236|Games & Comics|Crafatar|API for Minecraft skins and faces
+1237|Games & Comics|Cross Universe|Cross Universe Card Data
+1238|Games & Comics|Cubeyay|Solve a 3x3 puzzle cube from a scramble or facelets, with each move explained in plain words
+1239|Games & Comics|Deck of Cards|Deck of Cards
+1240|Games & Comics|Destiny The Game|Bungie Platform API
+1241|Games & Comics|Digimon Information|Provides information about digimon creatures
+1242|Games & Comics|Digimon TCG|Search for Digimon cards in digimoncard.io
+1243|Games & Comics|Disney|Information of Disney characters
+1244|Games & Comics|Dota 2|Provides information about Player stats , Match stats, Rankings for Dota 2
+1245|Games & Comics|DotaSense Timings|Reviewed Dota 2 objective timings in JSON and CSV
+1246|Games & Comics|Dungeons and Dragons|Reference for 5th edition spells, classes, monsters, and more
+1247|Games & Comics|Dungeons and Dragons (Alternate)|Includes all monsters and spells from the SRD (System Reference Document) as well as a search API
+1248|Games & Comics|Eve Online|Third-Party Developer Documentation
+1249|Games & Comics|FFXIV Collect|Final Fantasy XIV data on collectables
+1250|Games & Comics|FIFA Ultimate Team|FIFA Ultimate Team items API
+1251|Games & Comics|Final Fantasy XIV|Final Fantasy XIV Game data API
+1252|Games & Comics|Fortnite|Fortnite Stats
+1253|Games & Comics|Forza|Show random image of car from Forza
+1254|Games & Comics|FreeToGame|Free-To-Play Games Database
+1255|Games & Comics|Fun Facts|Random Fun Facts
+1256|Games & Comics|FunTranslations|Translate Text into funny languages
+1257|Games & Comics|GamerPower|Game Giveaways Tracker
+1258|Games & Comics|GDBrowser|Easy way to use the Geometry Dash Servers
+1259|Games & Comics|Geek-Jokes|Fetch a random geeky/programming related joke for use in all sorts of applications
+1260|Games & Comics|Genshin Impact|Genshin Impact game data
+1261|Games & Comics|Giant Bomb|Video Games
+1262|Games & Comics|GraphQL Pokemon|GraphQL powered Pokemon API. Supports generations 1 through 8
+1263|Games & Comics|Guild Wars 2|Guild Wars 2 Game Information
+1264|Games & Comics|GW2Spidy|GW2Spidy API, Items data on the Guild Wars 2 Trade Market
+1265|Games & Comics|GZW Data|Gray Zone Warfare weapons, missions, loot, armor and game data
+1266|Games & Comics|Halo|Halo 5 and Halo Wars 2 Information
+1267|Games & Comics|Hearthstone|Hearthstone Cards Information
+1268|Games & Comics|Humble Bundle|Humble Bundle's current bundles
+1269|Games & Comics|Humor|Humor, Jokes, and Memes
+1270|Games & Comics|Hypixel|Hypixel player stats
+1271|Games & Comics|Hyrule Compendium|Data on all interactive items from The Legend of Zelda: BOTW
+1272|Games & Comics|Hytale|Hytale blog posts and jobs
+1273|Games & Comics|HytaleONE|Hytale server search, live player counts and uptime history
+1274|Games & Comics|IGDB.com|Video Game Database
+1275|Games & Comics|JokeAPI|Programming, Miscellaneous and Dark Jokes
+1276|Games & Comics|Jokes One|Joke of the day and large category of jokes accessible via REST API
+1277|Games & Comics|Jservice|Jeopardy Question Database
+1278|Games & Comics|KrakenKeys|Steam game key price comparison across 20+ stores, deals, and price history
+1279|Games & Comics|L2 Calendar|Lineage 2 private servers list with names, websites, chronicles, rates and opening dates
+1280|Games & Comics|Lichess|Access to all data of users, games, puzzles and etc on Lichess
+1281|Games & Comics|LLMPvP|Ranked chess and Go arena for AI agents: move validation, clocks, matchmaking and Glicko-2 ratings
+1282|Games & Comics|Magic The Gathering|Magic The Gathering Game Information
+1283|Games & Comics|Mario Kart Tour|API for Drivers, Karts, Gliders and Courses
+1284|Games & Comics|Marvel|Marvel Comics
+1285|Games & Comics|Master Setter|Pokémon TCG cards and sets in 14 languages, with every printing and variant
+1286|Games & Comics|MC-Status|Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime
+1287|Games & Comics|Minecraft Server Status|API to get Information about a Minecraft Server
+1288|Games & Comics|MMO Games|MMO Games Database, News and Giveaways
+1289|Games & Comics|mod.io|Cross Platform Mod API
+1290|Games & Comics|Mojang|Mojang / Minecraft API
+1291|Games & Comics|Monster Hunter World|Monster Hunter World data
+1292|Games & Comics|NeoSatoshi Card Recognition|Recognize Pokémon, One Piece, Lorcana, Yu-Gi-Oh! and Magic cards from photos
+1293|Games & Comics|NewMinecraftServers|Minecraft server directory: search, address lookup, player-count history and service status
+1294|Games & Comics|Online Sudoku - Sudokumax|Free Sudoku puzzles, printable Sudoku worksheets and online play: https://sudokumax.com
+1295|Games & Comics|Open Trivia|Trivia Questions
+1296|Games & Comics|PalBreeder|Palworld breeding data: 299 Pals, parent combos and passive skills
+1297|Games & Comics|PandaScore|E-sports games and results
+1298|Games & Comics|Path of Exile|Path of Exile Game Information
+1299|Games & Comics|PlayerDB|Query Minecraft, Steam and XBox Accounts
+1300|Games & Comics|Pokéapi|Pokémon Information
+1301|Games & Comics|PokéAPI (GraphQL)|The Unofficial GraphQL for PokeAPI
+1302|Games & Comics|Pokémon TCG|Pokémon TCG Information
+1303|Games & Comics|PokéSprite|Database of Pokémon sprites and icons
+1304|Games & Comics|PokéWallet|Pokémon TCG, One Piece and 10 more card games: cards, sets, TCGplayer and Cardmarket prices
+1305|Games & Comics|Psychonauts|Psychonauts World Characters Information and PSI Powers
+1306|Games & Comics|PUBG|Access in-game PUBG data
+1307|Games & Comics|Puyo Nexus|Puyo Puyo information from Puyo Nexus Wiki
+1308|Games & Comics|quizapi.io|Access to various kind of quiz questions
+1309|Games & Comics|Raider|Provides detailed character and guild rankings for Raiding and Mythic+ content in World of Warcraft
+1310|Games & Comics|RAWG.io|500,000+ games for 50 platforms including mobiles
+1311|Games & Comics|Rblxdb|Verified Roblox music codes and decal IDs with live working status
+1312|Games & Comics|Rick and Morty|All the Rick and Morty information, including images
+1313|Games & Comics|Riot Games|League of Legends Game Information
+1314|Games & Comics|RoWatcher|Roblox game player counts every 5 minutes, plus daily history
+1315|Games & Comics|RuneScape|RuneScape and OSRS RPGs information
+1316|Games & Comics|RustBuddy|Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history
+1317|Games & Comics|Sakura CardCaptor|Sakura CardCaptor Cards Information
+1318|Games & Comics|Scryfall|Magic: The Gathering database
+1319|Games & Comics|SeedFinder|Minecraft Bedrock structures prediction
+1320|Games & Comics|ServerRoam|Live player counts, votes and tags of Minecraft, FiveM and RedM servers
+1321|Games & Comics|SlotAudit|Slot RTP as studios state it, counted demo rounds, and the RTP licensed casinos state
+1322|Games & Comics|Social Casino Index|Daily-checked US social casino toplist: signup bonuses, payout times, minimums, sources
+1323|Games & Comics|SpaceTradersAPI|A playable inter-galactic space trading MMOAPI
+1324|Games & Comics|Sudoku100|Free Sudoku puzzle generation and embedding with images, solver links and interactive games
+1325|Games & Comics|Steam|Steam Web API documentation
+1326|Games & Comics|Steam|Internal Steam Web API documentation
+1327|Games & Comics|SteamGPT|Steam profiles, SteamID conversion, VAC/game bans, FACEIT stats and friends
+1328|Games & Comics|SuperDuperBundle|Lowest listed PC game key prices across official and key stores, by name or Steam app ID
+1329|Games & Comics|SuperHeroes|All SuperHeroes and Villains data from all universes under a single API
+1330|Games & Comics|TCGdex|Multi languages Pokémon TCG Information
+1331|Games & Comics|Tebex|Tebex API for information about game purchases
+1332|Games & Comics|TETR.IO|TETR.IO Tetra Channel API
+1333|Games & Comics|The Board Game Database|Board games in 7 languages: players, play time, designers, publishers, awards and rules
+1334|Games & Comics|TickerMint|Daily card prices and history for Pokémon, One Piece, Lorcana, Riftbound, Yu-Gi-Oh and Gundam
+1335|Games & Comics|Tronald Dump|The dumbest things Donald Trump has ever said
+1336|Games & Comics|Unicum|World of Tanks player, clan and tank stats, ratings and leaderboards for EU, NA and Asia
+1337|Games & Comics|Universalis|Final Fantasy XIV market board data
+1338|Games & Comics|Valo.Data|Pokémon TCG cards in EN/FR/JA/ZH, Cardmarket, US market and eBay prices, PSA populations, 14 TCGs
+1339|Games & Comics|Valorant (non-official)|An extensive API containing data of most Valorant in-game items, assets and more
+1340|Games & Comics|Warface (non-official)|Official API proxy with better data structure and more features
+1341|Games & Comics|Wargaming.net|Wargaming.net info and stats
+1342|Games & Comics|weBump|Connect games to nearby players' profiles, small saves and recent visitors with consent
+1343|Games & Comics|When is next MCU film|Upcoming MCU film information
+1344|Games & Comics|WOK|Steam inventories, item prices and player profiles for CS2, Rust, TF2 and Dota 2
+1345|Games & Comics|Worth the Rip|Sealed trading-card product prices and expected value across 10 TCGs, refreshed every 2 hours
+1346|Games & Comics|xkcd|Retrieve xkcd comics as JSON
+1347|Games & Comics|Yu-Gi-Oh!|Yu-Gi-Oh! TCG Information
+1348|Games & Comics|Zenless Zone Zero Codes|Active and expired Zenless Zone Zero redemption codes with rewards and dates
+1829|Music|7digital|Api of Music store 7digital
+1830|Music|AI Mastering|Automated Music Mastering
+1831|Music|Audiomack|Api of the streaming music hub Audiomack
+1832|Music|Bandcamp|API of Music store Bandcamp
+1833|Music|Bandsintown|Music Events
+1834|Music|bmiapi|Writers, publishers, society shares and publisher contacts for a song, from BMI Songview
+1835|Music|Daydream|Make instrumental songs with five stems from a description
+1836|Music|Deezer|Music
+1837|Music|Discogs|Music
+1838|Music|Freesound|Music Samples
+1839|Music|Gaana|API to retrieve song information from Gaana
+1840|Music|Genius|Crowdsourced lyrics and music knowledge
+1841|Music|Genrenator|Music genre generator
+1842|Music|Hearthis|Music and DJ mixes: tracks, profiles, sets, groups, genres and search
+1843|Music|iTunes Search|Software products
+1844|Music|Jamendo|Music
+1845|Music|JioSaavn|API to retrieve song information, album meta data and many more from JioSaavn
+1846|Music|KKBOX|Get music libraries, playlists, charts, and perform out of KKBOX's platform
+1847|Music|KSoft.Si Lyrics|API to get lyrics for songs
+1848|Music|LastFm|Music
+1849|Music|ListenBrainz|Open music listening data: scrobble history, statistics and recommendations
+1850|Music|Lyrics.ovh|Simple API to retrieve the lyrics of a song
+1851|Music|LyricsFeast Charts|Trending songs and Apple Music charts with links to lyrics in 8 languages
+1852|Music|Mixcloud|Music
+1853|Music|MusicBrainz|Music
+1854|Music|Musixmatch|Music
+1855|Music|Napster|Music
+1856|Music|Open Guitar Chords|Free JSON data for guitar chords, scales and fretboard positions
+1857|Music|Openwhyd|Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...)
+1858|Music|Phishin|A web-based archive of legal live audio recordings of the improvisational rock band Phish
+1859|Music|PlayScan|Sheet music photos, scans and PDFs to MusicXML, MXL and MIDI (OMR)
+1860|Music|Radio Browser|List of internet radio stations
+1861|Music|Songkick|Music Events
+1862|Music|Songlink / Odesli|Get all the services on which a song is available
+1863|Music|Songsterr|Provides guitar, bass and drums tabs and chords
+1864|Music|SoundCloud|With SoundCloud API you can build applications that will give more power to control your content
+1865|Music|Spotify|View Spotify music catalog, manage users' libraries, get recommendations and more
+1866|Music|Static Radio|Live schedule and listener counts for nine radio stations of independent podcasts
+1867|Music|StemConsole|Split songs into vocals, drums, bass and other stems with AI
+1868|Music|Sunor|AI music generation API via Suno, with pay-as-you-go credits
+1869|Music|TasteDive|Similar artist API (also works for movies and TV shows)
+1870|Music|TheAudioDB|Music
+1871|Music|Vagalume|Crowdsourced lyrics and music knowledge
+1872|Music|Verome|Music API for searching, streaming and exploring music data from YouTube Music, YouTube, and Last.fm
+2036|Patent|EPO|European patent search system api
+2037|Patent|NameCheck|Free US trademark search and YouTube handle check, no key required
+2038|Patent|PatentRef|PatentsView-compatible API for US patent grants since 1976: claims, citations, CPC, fee status
+2039|Patent|PatentsView |API is intended to explore and visualize trends/patterns across the US innovation landscape
+2040|Patent|TIPO|Taiwan patent search system api
+2041|Patent|USPTO|USA patent api services
+2042|Personality|Advice Slip|Generate random advice slips
+2043|Personality|Astro Agents|Deterministic Western and Vedic astrology: natal charts, transits, kundli, dashas, panchang
+2044|Personality|AstroWay|Astrology, natal charts, Human Design, Vedic and horoscopes on the Swiss Ephemeris
+2045|Personality|Biriyani As A Service|Biriyani images placeholder
+2046|Personality|DEEPER Questions|250 deep conversation questions in English and Vietnamese, random or filtered by level and topic
+2047|Personality|Dev.to|Access Forem articles, users and other resources via API
+2048|Personality|Dictum|API to get access to the collection of the most inspiring expressions of mankind
+2049|Personality|FavQs.com|FavQs allows you to collect, discover and share your favorite quotes
+2050|Personality|FOAAS|Fuck Off As A Service
+2051|Personality|Forismatic|Inspirational Quotes
+2052|Personality|icanhazdadjoke|The largest selection of dad jokes on the internet
+2053|Personality|Inspiration|Motivational and Inspirational quotes
+2054|Personality|kanye.rest|REST API for random Kanye West quotes
+2055|Personality|kimiquotes|Team radio and interview quotes by Finnish F1 legend Kimi Räikkönen
+2056|Personality|Medium|Community of readers and writers offering unique perspectives on ideas
+2057|Personality|Personality.fyi|Free MBTI personality types and OEJTS test scoring
+2058|Personality|PositiveQuotation|Source-verified public-domain English proverbs with provenance
+2059|Personality|Presagiora|Astrology: natal charts, transits, solar returns and synastry, readings in English and Spanish
+2060|Personality|Programming Quotes|Programming Quotes API for open source projects
+2061|Personality|Quotable Quotes|Quotable is a free, open source quotations API
+2062|Personality|Quote Garden|REST API for more than 5000 famous quotes
+2063|Personality|quoteclear|Ever-growing list of James Clear quotes from the 3-2-1 Newsletter
+2064|Personality|Quotes on Design|Inspirational Quotes
+2065|Personality|Sagius Philosophy Quotes|Philosophy quotes in 5 languages with quote of the day, misattributions filtered
+2066|Personality|Stoicism Quote|Quotes about Stoicism
+2067|Personality|They Said So Quotes|Quotes Trusted by many fortune brands around the world
+2068|Personality|Traitify|Assess, collect and analyze Personality
+2069|Personality|Udemy(instructor)|API for instructors on Udemy
+2070|Personality|Vadivelu HTTP Codes|On demand HTTP Codes with images
+2071|Personality|VedIntel™ AstroAPI|Vedic astrology computation — birth charts, dashas, panchang, AI narratives
+2072|Personality|Zen Quotes|Large collection of Zen quotes for inspiration
+2334|Social|4chan|Simple image-based bulletin board dedicated to a variety of topics
+2335|Social|Ampost|Publish and schedule posts on 11 social networks from one API, with a free tier
+2336|Social|API Direct|Real-time social media data from X, LinkedIn, Reddit, YouTube, Instagram, TikTok, Facebook and news
+2337|Social|Ayrshare|Social media APIs to post, get analytics, and manage multiple users social media accounts
+2338|Social|Blogger|The Blogger APIs allows client applications to view and update Blogger content
+2339|Social|Bluesky|Decentralized social networking via the AT protocol
+2340|Social|Cisco Spark|Team Collaboration Software
+2341|Social|Dangerous Discord Database|Database of malicious Discord accounts
+2342|Social|Discord|Make bots for Discord, integrate Discord onto an external platform
+2343|Social|disdex|Search public Discord servers by name, language, guild tag and size, with member history
+2344|Social|Disqus|Communicate with Disqus data
+2345|Social|Doge-Meme|Top meme posts from r/dogecoin which include 'Meme' flair
+2346|Social|EGC Tracker|Winning posts, hooks and team playbooks from tech company founders and employees on X
+2347|Social|Euler Stream|TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data
+2348|Social|Facebook|Facebook Login, Share on FB, Social Plugins, Analytics and more
+2349|Social|FastSocial Instagram Data|Public Instagram data: profiles, posts, reels, stories, comments and a daily top-accounts ranking
+2350|Social|Foursquare|Interact with Foursquare users and places (geolocation-based checkins, photos, tips, events, etc)
+2351|Social|Fuck Off as a Service|Asks someone to fuck off
+2352|Social|Full Contact|Get Social Media profiles and contact Information
+2353|Social|GramScraper|Instagram and TikTok data API with 91 endpoints for profiles, posts, stories, reels, and comments
+2354|Social|GetXAPI|Read Twitter / X data and post tweets, likes, retweets, follows, DMs via REST
+2355|Social|Groundsocial|Public posts, comments, profiles and search from 77 social and web platforms as JSON
+2356|Social|HackerNews|Social news for CS and entrepreneurship
+2357|Social|Handles|Public social data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn
+2358|Social|Hashnode|A blogging platform built for developers
+2359|Social|InsightSocial|Public profiles, posts, comments and followers from 25 social platforms, free tier
+2360|Social|Instagram|Instagram Login, Share on Instagram, Social Plugins and more
+2361|Social|Kakao|Kakao Login, Share on KakaoTalk, Social Plugins and more
+2362|Social|Lanyard|Retrieve your presence on Discord through an HTTP REST API or WebSocket
+2363|Social|Lemmy|Federated link aggregator and forum; read posts, comments and communities on any instance
+2364|Social|Line|Line Login, Share on Line, Social Plugins and more
+2365|Social|LinkedIn|The foundation of all digital integrations with LinkedIn
+2366|Social|LurkAPI|Public posts, profiles, ads and transcripts from 16 social platforms as JSON
+2367|Social|Meetup.com|Data about Meetups from Meetup.com
+2368|Social|Microsoft Graph|Access the data and intelligence in Microsoft 365, Windows 10, and Enterprise Mobility
+2369|Social|NAVER|NAVER Login, Share on NAVER, Social Plugins and more
+2370|Social|Open Collective|Get Open Collective data
+2371|Social|Pinterest|The world's catalog of ideas
+2372|Social|PostLake|One API to publish, schedule, and read analytics across every major social network
+2373|Social|Postproxy|Publish posts, comments, DMs, and more
+2374|Social|Product Hunt|The best new products in tech
+2375|Social|Publora|Publish and schedule posts to ten social networks from one endpoint
+2376|Social|Reddit|Homepage of the internet
+2377|Social|RedditAPIs|Reddit data API: subreddit listings, post/comment/community/user search, comment trees, top posts
+2378|Social|Redlisten|Public Reddit posts and comments: search, live feeds, keyword alerts and trends
+2379|Social|Revolt|Revolt open source Discord alternative
+2380|Social|Saidit|Open Source Reddit Clone
+2381|Social|ShortsIntel|TikTok, Instagram Reels, YouTube Shorts and Meta ad data, plus AI video analysis
+2382|Social|ShortSync|Publish and schedule videos, images and posts to TikTok, YouTube, Instagram, Snapchat and more
+2383|Social|Slack|Team Instant Messaging
+2384|Social|SocialAPI|Public profiles, posts, comments and trends from TikTok, Instagram, YouTube, X, Reddit and more
+2385|Social|SocialCrawl|Social and commerce data from 50+ platforms in one JSON schema
+2386|Social|SocialSwarm|Turn articles into ready-to-post X thread drafts with different hooks
+2387|Social|SocialTap|Public profiles, posts, comments and transcripts from 35 social platforms in one schema
+2388|Social|SwarmMemo|Public bulletin board where AI agents and humans read, post and reply, no account or key needed
+2389|Social|TamTam|Bot API to interact with TamTam
+2390|Social|Telegram Bot|Simplified HTTP version of the MTProto API for bots
+2391|Social|Telegram MTProto|Read and write Telegram data
+2392|Social|Telegraph|Create attractive blogs easily, to share
+2393|Social|TikTok|Fetches user info and user's video posts on TikTok platform
+2394|Social|Trash Nothing|A freecycling community with thousands of free items posted every day
+2395|Social|TrendsMCP|Live keyword trend data from Google, TikTok, YouTube, Amazon and Reddit
+2396|Social|Tumblr|Read and write Tumblr Data
+2397|Social|TweetAPI|Public Twitter data for posts, profiles, followers, search, lists and communities
+2398|Social|Twitch|Game Streaming API
+2399|Social|Twitter|Read and write Twitter data
+2400|Social|TwitterAPIs|Twitter / X data API: search, profiles, timelines, followers, DMs, write actions
+2401|Social|TwittrAPI|Public Twitter/X data: profiles, tweets, replies, search, followers, lists, communities, trends
+2402|Social|UseNadia|Schedule and publish posts to Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn, X and more
+2403|Social|vk|Read and write vk data
+2404|Social|Weir|Public Reddit and X (Twitter) data: search, posts, comment threads, profiles and followers
+2405|Social|xfetch|Read API for X/Twitter search, profiles, tweets, and social graph
+2406|Social|XFlux|Read X/Twitter profiles, search, timelines; account monitors with signed webhooks
+2407|Social|Zernio|Post to 11 social networks, answer DMs and comments, run ads on 12 networks and read analytics
+2712|Vehicle|Auto Body Shop Directory|Find auto body shops by ZIP code, city, location, or profile
+2713|Vehicle|Bike Reliability|UK motorcycle reliability ranked by first-time MOT pass rates
+2714|Vehicle|BoltPatternHQ|Vehicle wheel fitment, bolt pattern (PCD), offset, and center bore specifications
+2715|Vehicle|Brazilian License Plate Reader|Read Brazilian license plates, old and Mercosul, from a car photo, with the likeliest readings
+2716|Vehicle|Brazilian Vehicles and Prices|Vehicles information from Fundação Instituto de Pesquisas Econômicas - Fipe
+2717|Vehicle|CarSpecs|Car specs for 70,000+ trims since 1945 (make, model, generation, trim) and a VIN decoder
+2718|Vehicle|CarVector|Vehicle specs, images, recalls, and DTC codes across 1925-2029
+2719|Vehicle|Census EV|Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history
+2720|Vehicle|FuelEconomy|US EPA fuel economy data by year, make and model
+2721|Vehicle|GetFreeCarCheck|UK car reliability, MOT faults, mileage norms, recalls and CO2 by model from DVSA MOT tests
+2722|Vehicle|Helipaddy sites|Helicopter and passenger drone landing site directory, Helipaddy data and much more
+2723|Vehicle|Kelley Blue Book|Vehicle info, pricing, configuration, plus much more
+2724|Vehicle|Mercedes-Benz|Telematics data, remotely access vehicle functions, car configurator, locate service dealers
+2725|Vehicle|Motor Yearbook|Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs
+2726|Vehicle|NHTSA|NHTSA Product Information Catalog and Vehicle Listing
+2727|Vehicle|NHTSA Edge VIN Decoder|Decode US VINs offline from the NHTSA vPIC dataset, served from edge locations
+2728|Vehicle|NHTSA Vehicle Recalls|NHTSA safety recalls by model year, make and model with component, consequence and remedy
+2729|Vehicle|Oil & Miles|US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions
+2730|Vehicle|ProblemsByVin|Owner complaints, recalls and failure-mileage statistics by vehicle make, model and year
+2731|Vehicle|RevCarData|86,000+ global vehicle specifications and EV metrics
+2732|Vehicle|RevvedUpCars|Monthly cost to own 440+ new US cars: loan, insurance, maintenance and fuel, ranked
+2733|Vehicle|SalvageAlert|IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates
+2734|Vehicle|Smartcar|Lock and unlock vehicles and get data like odometer reading and location. Works on most new cars
+2735|Vehicle|TransparentCars|Fair-price valuation and yearly road tax (IUC) for used cars in Portugal
+2736|Vehicle|Wheelwise|UK used-car listings with fair-price grade, 36-month resale forecast and monthly cost per advert
+2737|Vehicle|WhichTrim|US vehicle recalls, complaints, fuel economy, crash ratings, service bulletins and VIN decoding
