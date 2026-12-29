@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>浏览全部 API — 公共 API 大全</title>
+<meta name="description" content="浏览并筛选 2,859 个免费公共 API：按分类、鉴权方式、HTTPS 与 CORS 组合过滤，支持中文关键词搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235e6ad2'/%3E%3Cpath d='M32 14 47 22.5v17L32 48 17 39.5v-17Z' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='31' r='5' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<!-- 吸顶导航 -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="公共 API 大全 · 首页">
+      <svg class="logo" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false">
+        <rect x="2" y="2" width="60" height="60" rx="14" fill="#5e6ad2"/>
+        <path d="M32 14 47 22.5v17L32 48 17 39.5v-17Z" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>
+        <circle cx="32" cy="31" r="4.6" fill="#fff"/>
+        <path d="M32 35.6V44" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+      </svg>
+      <span>公共 API 大全</span>
+    </a>
+    <nav id="navMenu" class="nav-menu" aria-label="站点导航">
+      <a href="index.html">首页</a>
+      <a href="browse.html" aria-current="page">全部 API</a>
+      <a href="#mcp">MCP 服务器</a>
+      <a href="https://github.com/EzraX21/public-apis-chinese" target="_blank" rel="noopener noreferrer">GitHub 原仓库 ↗</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="index.html">返回首页</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 页头 -->
+  <section class="page-head">
+    <div class="container">
+      <span class="kicker">全部 API</span>
+      <h1>浏览全部公共 API</h1>
+      <p>按分类、鉴权方式、HTTPS 与 CORS 任意组合筛选，或直接搜索名称、描述与分类关键词。</p>
+      <form class="search search-page" id="searchForm" role="search">
+        <svg class="search-ico" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/>
+        </svg>
+        <input type="search" id="q" placeholder="搜索 API 名称、描述或分类，支持中英文…" autocomplete="off" aria-label="搜索 API">
+        <button class="btn btn-primary" type="submit">搜索</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="browse-main">
+    <p id="dataNote" class="noscript container" hidden>数据文件加载失败，请刷新页面重试。</p>
+    <div class="container browse-layout">
+
+      <!-- 左侧粘性分类侧栏（窄屏折叠为横向 chips） -->
+      <aside class="side">
+        <p class="side-title">浏览分类</p>
+        <nav id="catList" class="side-list" aria-label="按分类筛选"></nav>
+      </aside>
+
+      <!-- 结果区 -->
+      <section class="results" aria-label="API 列表">
+        <div class="toolbar" id="resultsTop">
+          <label class="field"><span class="f-label">鉴权方式</span>
+            <span class="select"><select id="fAuth">
+              <option value="">全部</option>
+              <option value="no-key">无需鉴权</option>
+              <option value="key">需要密钥</option>
+              <option value="oauth">OAuth</option>
+            </select></span>
+          </label>
+          <label class="field"><span class="f-label">HTTPS</span>
+            <span class="select"><select id="fHttps">
+              <option value="">全部</option>
+              <option value="yes">支持</option>
+              <option value="no">不支持</option>
+            </select></span>
+          </label>
+          <label class="field"><span class="f-label">CORS</span>
+            <span class="select"><select id="fCors">
+              <option value="">全部</option>
+              <option value="yes">是</option>
+              <option value="no">否</option>
+              <option value="unknown">未知</option>
+            </select></span>
+          </label>
+          <button id="clearBtn" class="btn-link" type="button" hidden>清除全部筛选</button>
+        </div>
+
+        <div class="results-head">
+          <p id="resultCount" class="result-count" aria-live="polite">正在加载…</p>
+        </div>
+
+        <div id="resultGrid" class="card-grid"></div>
+
+        <div id="empty" class="empty" hidden>
+          <span class="empty-ico" aria-hidden="true">🔍</span>
+          <h3>没有找到匹配的 API</h3>
+          <p>试试更短的关键词，或者放宽筛选条件。</p>
+          <button id="emptyClear" class="btn btn-ghost" type="button">清除筛选</button>
+        </div>
+
+        <div id="moreWrap" class="more">
+          <button id="moreBtn" class="btn btn-ghost" type="button">加载更多</button>
+          <p id="moreDone" class="more-done" hidden></p>
+        </div>
+
+        <noscript><p class="noscript">列表浏览与筛选需要启用 JavaScript。</p></noscript>
+      </section>
+
+    </div>
+
+    <!-- MCP 服务器（全部） -->
+    <section id="mcp" class="mcp-band mcp-band-page">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">MCP 服务器</span>
+          <h2>面向 AI 代理的 MCP 服务器</h2>
+          <p>共 <span data-stat="mcp">126</span> 个，可安装到 Claude、Cursor、VS Code 等客户端中，把公共 API 变成 AI 可调用的工具。下方列出各自的传输方式与安装渠道。</p>
+        </div>
+        <div id="mcpGrid" class="mcp-grid mcp-grid-compact"></div>
+        <noscript><p class="noscript">MCP 列表需要启用 JavaScript 后才能展示。</p></noscript>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="footer">
+  <div class="container foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="index.html">
+        <svg class="logo" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="#5e6ad2"/>
+          <path d="M32 14 47 22.5v17L32 48 17 39.5v-17Z" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>
+          <circle cx="32" cy="31" r="4.6" fill="#fff"/>
+        </svg>
+        <span>公共 API 大全</span>
+      </a>
+      <p>公共 API 大全是 public-apis 开源项目的中文镜像与导航站，收录 <span data-stat="apis">2,859</span> 个免费公共 API、<span data-stat="categories">51</span> 个分类与 <span data-stat="mcp">126</span> 个 MCP 服务器，全部说明由社区翻译为简体中文。</p>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/EzraX21/public-apis-chinese" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+    </div>
+    <nav class="foot-col" aria-label="快速链接">
+      <h3>快速链接</h3>
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="browse.html">全部 API</a></li>
+        <li><a href="#mcp">MCP 服务器</a></li>
+        <li><a href="https://github.com/EzraX21/public-apis-chinese" target="_blank" rel="noopener noreferrer">GitHub 原仓库</a></li>
+        <li><a href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener noreferrer">public-apis 原项目</a></li>
+      </ul>
+    </nav>
+    <nav class="foot-col" aria-label="分类速览">
+      <h3>分类速览</h3>
+      <ul id="footCats"></ul>
+    </nav>
+    <div class="foot-col">
+      <h3>关于数据</h3>
+      <p>数据更新于 <span class="foot-updated">—</span>，由构建脚本与上游仓库同步生成；鉴权、HTTPS 与 CORS 信息沿用原表标注。</p>
+    </div>
+  </div>
+  <div class="container foot-base">
+    <p class="disclaimer">本站为 public-apis 开源项目的中文镜像，仅供学习交流。各 API 的版权与可用性归原服务方所有。</p>
+    <p class="copyright">© <span id="year">2026</span> 公共 API 大全 · 基于 MIT 许可开源 · 数据更新于 <span class="foot-updated">—</span></p>
+  </div>
+</footer>
+</body>
+</html>
