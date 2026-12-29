@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公共 API 大全 — 发现并接入海量免费公共 API</title>
+<meta name="description" content="公共 API 大全：收录 2,859 个免费公共 API 与 126 个 MCP 服务器，覆盖 51 个分类，全部中文说明，支持按鉴权、HTTPS、CORS 筛选。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235e6ad2'/%3E%3Cpath d='M32 14 47 22.5v17L32 48 17 39.5v-17Z' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='31' r='5' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<!-- 吸顶导航 -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="公共 API 大全 · 首页">
+      <svg class="logo" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" focusable="false">
+        <rect x="2" y="2" width="60" height="60" rx="14" fill="#5e6ad2"/>
+        <path d="M32 14 47 22.5v17L32 48 17 39.5v-17Z" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>
+        <circle cx="32" cy="31" r="4.6" fill="#fff"/>
+        <path d="M32 35.6V44" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+      </svg>
+      <span>公共 API 大全</span>
+    </a>
+    <nav id="navMenu" class="nav-menu" aria-label="站点导航">
+      <a href="index.html" aria-current="page">首页</a>
+      <a href="browse.html">全部 API</a>
+      <a href="#mcp">MCP 服务器</a>
+      <a href="https://github.com/EzraX21/public-apis-chinese" target="_blank" rel="noopener noreferrer">GitHub 原仓库 ↗</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="browse.html">浏览 API</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="badge-glow rise" style="--i:0">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false">
+          <path d="M12 2l2.2 5.8L20 10l-5.8 2.2L12 18l-2.2-5.8L4 10l5.8-2.2z"/>
+        </svg>
+        社区人工精选 · 全站汉化
+      </span>
+      <h1 class="rise" style="--i:1">发现并接入<em>海量公共 API</em></h1>
+      <p class="hero-sub rise" style="--i:2">免费开放的接口宝库，覆盖天气、金融、AI、地理编码等 <span data-stat="categories">51</span> 个领域；每一条都配有中文说明与鉴权标注，找到即可调用。</p>
+      <form class="search rise" style="--i:3" role="search" action="browse.html" method="get">
+        <svg class="search-ico" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/>
+        </svg>
+        <input type="search" name="q" placeholder="搜索 API 名称、功能或分类，如：天气、汇率、机器学习" autocomplete="off" aria-label="搜索 API">
+        <button class="btn btn-primary" type="submit">搜索 API</button>
+      </form>
+      <div class="hot rise" style="--i:4">
+        <span class="hot-label">热门搜索</span>
+        <a class="chip chip-hot" href="browse.html?q=天气">天气</a>
+        <a class="chip chip-hot" href="browse.html?q=加密货币">加密货币</a>
+        <a class="chip chip-hot" href="browse.html?q=地理编码">地理编码</a>
+        <a class="chip chip-hot" href="browse.html?q=机器学习">机器学习</a>
+        <a class="chip chip-hot" href="browse.html?q=新闻">新闻</a>
+        <a class="chip chip-hot" href="browse.html?q=游戏">游戏</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="stats rise" style="--i:5">
+        <div class="stat"><span class="stat-n" data-stat="apis">2,859</span><span class="stat-l">个公共 API</span></div>
+        <div class="stat"><span class="stat-n" data-stat="categories">51</span><span class="stat-l">个分类</span></div>
+        <div class="stat"><span class="stat-n" data-stat="mcp">126</span><span class="stat-l">个 MCP 服务器</span></div>
+        <div class="stat"><span class="stat-n">100%</span><span class="stat-l">中文说明</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 按分类浏览 -->
+  <section id="categories" class="section">
+    <div class="container">
+      <div class="head-row">
+        <div class="section-head">
+          <span class="kicker">分类</span>
+          <h2>按分类浏览</h2>
+          <p>从 <span data-stat="categories">51</span> 个精心整理的领域里，快速定位你需要的接口，点击任意分类查看全部收录。</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="browse.html">查看全部 API →</a>
+      </div>
+      <div id="catGrid" class="cat-grid"></div>
+      <noscript><p class="noscript">分类列表需要启用 JavaScript 后才能展示。</p></noscript>
+    </div>
+  </section>
+
+  <!-- 精选推荐 -->
+  <section id="featured" class="section section-tint">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">精选推荐</span>
+        <h2>社区精选 · 新手友好的 12 个 API</h2>
+        <p>免费额度充足、文档完善、社区活跃，适合作为你接入的第一个接口。</p>
+      </div>
+      <div id="featGrid" class="card-grid"></div>
+      <noscript><p class="noscript">精选列表需要启用 JavaScript 后才能展示。</p></noscript>
+    </div>
+  </section>
+
+  <!-- MCP 服务器 -->
+  <section id="mcp" class="mcp-band">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">MCP 服务器</span>
+        <h2>让 AI 代理直接使用这些 API</h2>
+        <p>模型上下文协议（MCP）服务器可安装到 Claude、Cursor、VS Code 等客户端中，把公共 API 变成 AI 可调用的工具——无需自己写请求代码。</p>
+      </div>
+      <div id="mcpGrid" class="mcp-grid"></div>
+      <div class="mcp-more">
+        <a class="btn btn-ghost btn-sm" href="browse.html#mcp">查看全部 <span data-stat="mcp">126</span> 个 →</a>
+      </div>
+      <noscript><p class="noscript">MCP 列表需要启用 JavaScript 后才能展示。</p></noscript>
+    </div>
+  </section>
+
+  <!-- 为什么用本站 -->
+  <section id="why" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">为什么用本站</span>
+        <h2>为中文开发者整理的 API 宝库</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/>
+            </svg>
+          </div>
+          <h3>完全免费</h3>
+          <p>收录的全部为免费公共 API，站点本身也无广告、无注册门槛，打开即用。</p>
+        </div>
+        <div class="why-card">
+          <div class="why-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>人工精选</h3>
+          <p>由社区成员逐条筛选维护，持续剔除失效与低质量项目，只留下值得用的接口。</p>
+        </div>
+        <div class="why-card">
+          <div class="why-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/>
+            </svg>
+          </div>
+          <h3>中文说明</h3>
+          <p>标题、描述与鉴权说明全部翻译为简体中文，不用再对照英文文档逐行理解。</p>
+        </div>
+        <div class="why-card">
+          <div class="why-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="m23 4 0 6-6 0"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+            </svg>
+          </div>
+          <h3>持续同步</h3>
+          <p>与上游 public-apis 仓库保持同步，数据每日构建，收录与分类始终新鲜。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>准备好接入第一个 API 了吗？</h2>
+          <p>从 <span data-stat="apis">2,859</span> 个免费接口中，找到最适合你下一个项目的那一个。</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="browse.html">立即浏览全部 API</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="footer">
+  <div class="container foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="index.html">
+        <svg class="logo" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="#5e6ad2"/>
+          <path d="M32 14 47 22.5v17L32 48 17 39.5v-17Z" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/>
+          <circle cx="32" cy="31" r="4.6" fill="#fff"/>
+        </svg>
+        <span>公共 API 大全</span>
+      </a>
+      <p>公共 API 大全是 public-apis 开源项目的中文镜像与导航站，收录 <span data-stat="apis">2,859</span> 个免费公共 API、<span data-stat="categories">51</span> 个分类与 <span data-stat="mcp">126</span> 个 MCP 服务器，全部说明由社区翻译为简体中文。</p>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/EzraX21/public-apis-chinese" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+    </div>
+    <nav class="foot-col" aria-label="快速链接">
+      <h3>快速链接</h3>
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="browse.html">全部 API</a></li>
+        <li><a href="browse.html#mcp">MCP 服务器</a></li>
+        <li><a href="https://github.com/EzraX21/public-apis-chinese" target="_blank" rel="noopener noreferrer">GitHub 原仓库</a></li>
+        <li><a href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener noreferrer">public-apis 原项目</a></li>
+      </ul>
+    </nav>
+    <nav class="foot-col" aria-label="分类速览">
+      <h3>分类速览</h3>
+      <ul id="footCats"></ul>
+    </nav>
+    <div class="foot-col">
+      <h3>关于数据</h3>
+      <p>数据更新于 <span class="foot-updated">—</span>，由构建脚本与上游仓库同步生成；鉴权、HTTPS 与 CORS 信息沿用原表标注。</p>
+    </div>
+  </div>
+  <div class="container foot-base">
+    <p class="disclaimer">本站为 public-apis 开源项目的中文镜像，仅供学习交流。各 API 的版权与可用性归原服务方所有。</p>
+    <p class="copyright">© <span id="year">2026</span> 公共 API 大全 · 基于 MIT 许可开源 · 数据更新于 <span class="foot-updated">—</span></p>
+  </div>
+</footer>
+</body>
+</html>
